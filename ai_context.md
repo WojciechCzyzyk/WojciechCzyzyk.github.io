@@ -1885,3 +1885,7 @@ Status Pacjenta
 
 3. **Samopoczucie po Odstawieniu Sterydów (`28.11.2026`):**
    * Po 48 godzinach tzw. „zjazdu” po odstawieniu `Dexamethasone` (czwartek–piątek) energia w sobotę wyraźnie wróciła, czkawka ustąpiła niemal całkowicie, jelita wróciły do normy (dwa naturalne wypróżnienia), a podrażnione dziąsło przy górnej piątce (`5`) jest bez ropnia i spokojnie łagodnieje.
+
+
+   * **Wygenerowano dokument pomocniczy:** **`Harmonogram_i_Lista_Dokumentow_PFRON_APEX.pdf`** (przejrzysta 4-etapowa oś czasu oraz pełna checklista 12 dokumentów do wniosku `Wn-O` w PUP Jelenia Góra).
+   * **Plan na niedzielę `29.11.2026`:** Rozpisanie na spokojnie obecnych obwodów domowej skrzynki elektrycznej (ul. Gajowa 9A, Jeżów Sudecki) w celu przygotowania listy brakujących modułów (`B16`/`B10`, `RCD`, `SPD`), schematu okablowania i opisu rozdzielnicy pod przyszły odbiór budowlany.

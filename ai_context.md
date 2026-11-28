@@ -1867,3 +1867,21 @@ Status Pacjenta
 
 5. **Sprawy Domowe / Techniczne:**
    * Zamówiono świeżą baterię do **Samsunga Galaxy S8 (`SM-G950F`)** w serwisie **Goldmar Serwis Telefonów** w Jeleniej Górze (`ul. 1 Maja 38`) — wymiana po dostawie części w przyszłym tygodniu.
+
+
+#### 📅 Wpis: 28.11.2026 (Popołudnie — Analiza Histopatologii Nr 03533/26, Chimeryzm 100%, Ujemne MRD i Hipotezy Leczenia Celowanego przed Wizytą 01.12.2026)
+
+1. **Kluczowe Fakty Kliniczne i Badania Wyjściowe (do zabrania na wierzchu teczki na 01.12.2026):**
+   * **Chimeryzm dawcy (Katowice, ok. `20.09.2026`):** **`100%` chimeryzmu dawcy**.
+   * **Minimalna Choroba Resztkowa (MRD, ok. `20.10.2026` — 3 dni przed pierwszą operacją `Th6–Th8`):** **`MRD ujemne`** (szpik kostny wolny od choroby na poziomie molekularnym).
+   * **Wniosek diagnostyczny:** Obraz odpowiada **izolowanej wznowie pozaszpikowej (*isolated myeloid sarcoma*, `ICD-10: C92.3`)** przy zachowanym, w pełni zdrowym szpiku dawcy (potwierdzonym także bieżącą wzorową morfologią krwi po operacjach i radioterapii).
+
+2. **Profil Immunohistochemiczny (`IHC`) z Badania Nr `03533/26` (Wersja nr 2 z `22.11.2026`) & Oczekiwane Opcje Terapii Celowanej:**
+   * **Potwierdzone markery IHC:** `CD34+`, `MPO+`, `CD117+/-`, `TdT-`, **silna ekspresja `BCL2+`**, współekspresja markerów limfoidalnych (`CD19 słabo+`, `CD79a słabo+`, `PAX5+`), wysoka aktywność proliferacyjna (`Ki67` do `80%`, `>20 mitoz/10 HPFs`), wywiad genetyczny: `AML z t(8;21) RUNX1::RUNX1T1` i `del(7q)` po `alloHSCT`.
+   * **Główne ścieżki leczenia celowanego do weryfikacji po wynikach szpiku z Poznania (`01.12.2026`):**
+     1. **Inhibitor białka BCL-2 (*Wenetoklaks* / *Venetoclax*)** — bezpośrednio celuje w wykazaną ekspresję `BCL2+` (często w skojarzeniu z lekiem hipometylującym, np. azacytydyną, w trybie ambulatoryjnym; wymaga monitorowania w pierwszych dniach przy wysokim `Ki67`).
+     2. **Inhibitor kinaz tyrozynowych (*KIT / FLT3*, np. dazatynib / midostauryna / gilterytynib)** — do rozważenia w zależności od wykrytych mutacji molekularnych w badaniu z Poznania przy profilach `t(8;21)` / `CD117+/-`.
+     3. **Wsparcie immunologiczne po przeszczepie (`DLI` — infuzja limfocytów dawcy)** lub wykorzystanie ścieżek antygenowych przy koekspresji `CD19`/`CD79a` — w dalszej kolejności jako utrwalenie efektu po radioterapii odcinka `Th6–Th8`.
+
+3. **Samopoczucie po Odstawieniu Sterydów (`28.11.2026`):**
+   * Po 48 godzinach tzw. „zjazdu” po odstawieniu `Dexamethasone` (czwartek–piątek) energia w sobotę wyraźnie wróciła, czkawka ustąpiła niemal całkowicie, jelita wróciły do normy (dwa naturalne wypróżnienia), a podrażnione dziąsło przy górnej piątce (`5`) jest bez ropnia i spokojnie łagodnieje.

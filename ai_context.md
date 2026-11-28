@@ -1845,3 +1845,25 @@ Status Pacjenta
      * Wysłano w e-Urzędzie Skarbowym pismo przewodnie ze stanem wyjściowym ksiąg (`Wyjasnienia_US_DAC7_2023_Natalia_Gieczonis_Czyzyk-v3.pdf`) oraz kompletem załączników.
      * Wysłano z `wFirma.pl` **wszystkie 12 korekt `JPK_V7M` za `01–12.2023`** — łączna kwota VAT do rozliczenia wyniosła **`10 888,00 zł`** (do wysyłki pozostała wyłącznie wygenerowana korekta `PIT-36` na `0,00 zł`).
      * Przygotowano gotowe pliki PDF: `Zawiadomienie_po_Korektach_i_Ewidencja_Allegro_PLN_2023.pdf` oraz `Wniosek_Raty_VAT_10888zl_Art67a_US_Jelenia_Gora-v2.pdf` (wniosek o rozłożenie kwoty `10 888,00 zł` na **24 raty** po ok. `453,67 zł`/mies. i umorzenie odsetek na podstawie `art. 67a § 1 pkt 2 i 3 OP` + obniżone odsetki 50% z `art. 56a OP`).
+
+
+#### 📅 Wpis: 28.11.2026 (Sobota — Powrót Jelit do Normy, Zamknięcie Formalności ZUS Z-15A/Z-3b, Aktualizacja Stron APEX & Olusi, Kosztorys PFRON v25 z Maszyną Texi Ballerina oraz Sesja Tech English #11)
+
+1. **Status Medyczny (`Th6–Th8`, Sterydy, Jelita, Dziąsło przy Górnej Piątce `5`) — stan na `16:20`:**
+   * **Jelita wróciły do normy:** Po porannym nawodnieniu ciepłą/letnią wodą przy `Lactulosum` i lekkim śniadaniu nastąpiły **dwa naturalne wypróżnienia** bez stosowania silnych środków przeczyszczających i bez parcia (ochrona kręgosłupa `Th6–Th8`).
+   * **Bez sterydów (`Dexamethasone` wstrzymany do wtorku `01.12.2026`):** Czkawka ustąpiła niemal całkowicie, powrócił spokojny sen; zalecane regularne przerwy na leżenie na płasko bez gorsetu w ciągu dnia.
+   * **Dziąsło przy górnej piątce (`5`):** Brak ropnia ani obrzęku — występuje jedynie powierzchowne podrażnienie dziąsła po 3-tygodniowej sterydoterapii i radioterapii; stosowane łagodne płukanki (letni rumianek / szałwia / sól fizjologiczna) i miękka szczoteczka do kontroli na wizycie w Wałbrzychu we wtorek **`01.12.2026`**.
+
+2. **Zamknięcie Zasiłków Opiekuńczych ZUS dla Natalki (`Z-15A` + `Z-3b`):**
+   * Nad ranem wysłano z konta Natalki na PUE ZUS komplet formularzy **`Z-15A`** (opieka nad zdrowym dzieckiem do lat 8 — Olusią, ur. w 2022 r., w związku z pobytem szpitalnym współmałżonka stale opiekującego się dzieckiem) oraz **`Z-3b`** za wszystkie okresy pobytów szpitalnych: **`23–29.10.2026`**, **`02–16.11.2026`** oraz **`23–24.11.2026`**.
+
+3. **Aktualizacja Kosztorysu PFRON (`v25`) — Maszyna do Szycia dla Natalki:**
+   * Wygenerowano zaktualizowaną teczkę kosztorysowo-ofertową **`Kompletna_Teczka_Kosztorys_i_Oferty_PFRON_APEX-v25.pdf`** (na bazie dokładnego zestawienia `v23`), dodając **Pozycję nr 9 (`1 700,00 zł`)**: stanowisko warsztatowe *E-Textiles / Wearables* — komputerową maszynę do szycia z wbudowanym alfabetem, stolikiem `50×38 cm` oraz przyciskiem `START/STOP` i suwakiem prędkości do obsługi bez pedału nożnego (**`Texi Ballerina` ~`1 589,00 zł`** + pakiet nici przewodzących i diod LED) oraz korygując odpowiednio pozycję nr 1 (samochód osobowy: `46 001,00 zł` przy bazie `100 000 zł` / `56 001,00 zł` przy wariancie `110 000 zł`).
+
+4. **Rozwój Witryn GitHub (`ola/` oraz `sarenka/`) & Tech English #11:**
+   * **Strona Olusi (`wojciechczyzyk.github.io/ola/`):** Wygenerowano i dodano 3 nowe grafiki/komiksy z życia ekipy R&D (`naroznik_rd.jpg`, `komiks_etextiles.jpg`, `komiks_miau_enter.jpg`) z opisami IT oraz dodano stopkę Akademii APEX z działającym, czystym czarno-białym kodem QR prowadzącym do strony szkoły.
+   * **Strona Akademii APEX (`wojciechczyzyk.github.io/sarenka/`):** Rozbudowano sekcję `#laboratorium-rd` o 4. kafelek (**`E-Textiles & Wearables`**), zaktualizowano w `#faq` odpowiedź o zapewnieniu przez Akademię własnych laptopów i sprzętu na miejscu oraz dodano nowe pytanie FAQ o mądre wykorzystanie AI jako wsparcia myślenia ucznia.
+   * **Tech English (`tech_english_log.md`):** Ukończono i zalogowano **Sesję #11 (100% KPI)** na temat *Tech Founder Pitch, E-Textiles & Responsible AI in Education*.
+
+5. **Sprawy Domowe / Techniczne:**
+   * Zamówiono świeżą baterię do **Samsunga Galaxy S8 (`SM-G950F`)** w serwisie **Goldmar Serwis Telefonów** w Jeleniej Górze (`ul. 1 Maja 38`) — wymiana po dostawie części w przyszłym tygodniu.

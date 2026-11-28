@@ -29,14 +29,25 @@
       if (plik.includes("tablica.html")) initCanvas();
     });
 
-    // Obsługa tablicy do rysowania palcem dla Olusi
+       // Obsługa tablicy do rysowania palcem dla Olusi
     let brushColor = "#ec4899";
+    let currentSize = 6;
     let brushSize = 6;
 
-    function setColor(c, size = 6) {
+    function setColor(c, customSize = null) {
       brushColor = c;
-      brushSize = size;
+      brushSize = customSize !== null ? customSize : currentSize;
     }
+
+    function setBrushSize(size) {
+      currentSize = size;
+      brushSize = size;
+      if (brushColor === "#ffffff") {
+        brushColor = "#ec4899";
+      }
+    }
+
+
 
     function clearCanvas() {
       const c = document.getElementById("ola-canvas");

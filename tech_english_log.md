@@ -176,3 +176,29 @@
   - `runs stably` / `monitor system stability` — działa stabilnie / monitorować stabilność systemu
   - `In the end, ...` — na koniec / w rezultacie (pisownia, zamiast *In the and*)
   - `Does that sound clear?` / `Does that make sense?` — naturalne zamknięcie wypowiedzi (zamiast *is it sound cleat*)
+
+
+---
+
+### Sesja #11 (28.11.2026) — Tech Founder Pitch, E-Textiles & Responsible AI in Education (Akademia APEX)
+* **Wynik KPI słownictwa:** 5 / 5 pojęć (**100%** — zaliczone wszystkie: `hands-on learning`, `from scratch`, `conductive thread`, `sewable LEDs`, `electronic circuit` + naturalne użycie łączników `First of all`, `Moreover`, `For example`, `Finally`).
+* **Pytania konwersacyjne / B2B (3-etapowy pitch projektu):**
+  1. *"What is your APEX Academy about and what new equipment are you adding to your R&D lab?"*
+  2. *"How will your students combine sewing with coding and electronics?"*
+  3. *"How do you use AI tools in your daily work and with your kids at home?"*
+* **Wersja „Pro” (Do utrwalenia):**
+  > **1. Misja Akademii APEX & nowy sprzęt:**
+  > *"First of all, my APEX Academy introduces a new style of learning—practical, useful experience where students practice **hands-on learning from scratch**. Intriguing projects motivate them to attend classes and build real-life prototypes. Moreover, we are investing in new equipment to make lessons even more enjoyable, such as a 3D printer and a computerized sewing machine. This allows us to create diverse, out-of-the-box projects for our students."*
+  >
+  > **2. Moduł E-Textiles & Wearables:**
+  > *"First of all, this new sewing machine gives us a lot of opportunities to introduce projects on the border between wearable items, like a T-shirt, and electronics. For example, **conductive thread** creates an electrical path that we can sew onto **felt** or clothing fabric. We can connect it with **sewable LEDs** to build a working **electronic circuit**. Does that sound intriguing to you?"*
+  >
+  > **3. Mądre wykorzystanie AI w edukacji:**
+  > *"Finally, let me share a secret with you about AI tools. Those tools give me more opportunities to work efficiently—they help me solve complex problems in a simple way so I can focus on the core challenge and implement my ideas into real projects. I pass this exact approach on to the students at my school: I teach them how to use AI smartly, not to do the work for them, but strictly as a support tool. Using AI wisely builds students' confidence and helps me manage the whole group smoothly during lessons. Does that sound clear?"*
+* **Słownictwo i zwroty do utrwalenia (Feedback Loop):**
+  - `hands-on learning from scratch` — praktyczna nauka przez działanie od kompletnego zera
+  - `conductive thread` & `sewable LEDs` — nić przewodząca prąd i przyszywalne diody LED
+  - `opportunities` — możliwości / szanse (pisownia: podwójne `p`, zamiast *oportunity*; po *a lot of* zawsze liczba mnoga)
+  - `solve complex problems` — rozwiązywać złożone problemy (zamiast *resolve complex issues in simple way* bez przedimka *a*)
+  - `Finally, let me share a secret...` — naturalne przejście do podsumowania (zamiast *At the end I give you this secrect*)
+  - `3. osoba l.poj. (-s)` — pamiętaj o końcówce `-s` w czasie *Present Simple* (*it give**s***, *it help**s***) oraz operatorze `Does` w pytaniach (*Does that sound...* zamiast *is it sounds*)

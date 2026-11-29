@@ -1926,3 +1926,23 @@ Status Pacjenta
 
 4. **Status Pacjenta (Jeżów Sudecki — 14:41):**
    * Niedzielne popołudnie w domu z rodziną; utrzymywany stały reżim odciążania kręgosłupa piersiowego (`Th6–Th8` — odpoczynek na płasko bez gorsetu, sztywny gorset przy pionizacji) przed wtorkową wizytą na oddziale hematologii w Wałbrzychu (`01.12.2026`).
+  
+   * #### 📅 Wpis: 29.11.2026 (Niedziela — Pilna Interwencja Stomatologiczna Przed Hematologią, Dokumentacja/BOM Rozdzielnicy Hager 4×18, Ilustracje Olusi & TechEnglish)
+
+1. **Status Pacjenta & Pilna Konsultacja Stomatologiczna (Jeżów Sudecki — 18:57):**
+   * **Interwencja stomatologiczna (górna czwórka):** W związku z bólem zęba w okolicy górnej czwórki (zapalenie miazgi pod starym wypełnieniem) odbyto dziś po południu wizytę w domowym gabinecie stomatologicznym mamy. Wykonano w znieczuleniu (czysta lignokaina) amputację miazgi oraz opracowanie pierwszego z dwóch kanałów; na ujście drugiego, silnie reagującego kanału założono tymczasowo preparat dewitalizujący (*Devipast*).
+   * **Plan na jutro (`30.11.2026` wieczorem) i wtorek (`01.12.2026`):** Jutro wieczorem zaplanowano dokończenie opracowania i przepłukanie obu kanałów z założeniem antybakteryjnego opatrunku wewnątrzkanałowego z **wodorotlenku wapnia**, aby ząb był bezpiecznie zabezpieczony i wolny od ostrego stanu zapalnego na wtorkową wizytę na oddziale hematologii w Wałbrzychu (istotne przed rozpoczęciem leczenia celowanego i ewentualnej terapii antyresorpcyjnej kości).
+   * **Reżim kręgosłupa (`Th6–Th8`):** Podczas wyjazdu stosowano sztywny gorset ortopedyczny; po powrocie utrzymywany odpoczynek na płasko bez gorsetu (w razie dolegliwości bólowych po ustąpieniu znieczulenia wyłącznie paracetamol).
+
+2. **Inżynieria Budowlana & Elektryczna (Dom w Jeżowie Sudeckim — ul. Gajowa 9A):**
+   * Wygenerowano ostateczną dokumentację wykonawczą oraz graficzny schemat połączeń dla głównej rozdzielnicy domowej **Hager 4×18 (72 moduły)** zredukowanej do **3× RCD 4P** + **3× RCBO 1P+N** + bloku rozdzielczego **ETI EDB-407** (11 wolnych modułów rezerwy).
+   * Dobrano iskiernikowo-warystorowy ochronnik przepięć **Simet SIMTEC SI50 B+C 4P 50kA (`85205003`)** (produkcja w Jeleniej Górze) oraz zaplanowano pełną ekwipotencjalizację (spięcie uziomu fundamentowego/odgromowego z bednarką przyłącza na GSW + linka `LgY 16 mm²` do SPD).
+   * Zweryfikowano skrzynkę sterującą pompy wody w kotłowni (`ETI ETIMAT 6 B16` + czujnik faz `F&F CKF-B` + stycznik `ETI R25-40`) i potwierdzono selektywność z zabezpieczeniem `3P C16` w rozdzielnicy głównej.
+   * **Optymalizacja zakupowa (BOM — oszczędność ponad 1 000 zł):** Przeprowadzono analizę rynkową (Eltimex vs Elektrohurt24) dla serii domowej **Eaton xPole Home (`HNC-40/4/003-A`, `HNB-B16/1N/003-A`, `HN`)** + **Simet**, wygenerowano zapasową listę `lista_zakupowa_aparatury_eltimex.pdf` (`2 252,02 zł brutto`) oraz wysłano zapytanie ofertowe B2B z przewodami `LgY 16 mm² / 10 mm²` i tulejkami.
+
+3. **Strefa Kreatywna Olusi (`wojciechczyzyk.github.io/ola/`) & Malowanki:**
+   * Wygenerowano nowe ilustracje zespołowe oraz opisy IT do pliku `ola/sekcje/galeria.html`: `ola/sekcje/drugie_sniadanie.jpg`, `ola/sekcje/zimowy_sprint.jpg` (wraz z czarno-białymi wersjami malowanek do druku) oraz `ola/sekcje/stress_test_pilka.jpg` (*Stress-Test Wielowarstwowy & Wyścig o Zasób `Race Condition` na Parkiecie*).
+
+4. **Nauka Języka (`TechEnglish` — `tech_english_log.md`):**
+   * Zalogowano **Sesję #12** (wynik KPI: **100%**, zwroty: `trade-off`, `Bill of Materials (BOM)`, `single point of failure (SPOF)`, `background process`, `drop-in replacement`); zaplanowano wieczorny trening czytania na głos z wybranej sesji.
+

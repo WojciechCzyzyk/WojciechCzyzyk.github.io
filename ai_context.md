@@ -1956,3 +1956,12 @@ Status Pacjenta
 6. **Wsparcie IT & Nauka Języka (`TechEnglish` — `tech_english_log.md`):**
    * Wyłączono procesy działające w tle (*Startup Boost* / aplikacje w tle) w przeglądarce Microsoft Edge.
    * Zalogowano **Sesję #12** (wynik KPI: **100%**, zwroty: `trade-off`, `Bill of Materials (BOM)`, `single point of failure (SPOF)`, `background process`, `drop-in replacement`).
+
+#### 📅 Uzupełnienie wieczorne: 29.11.2026 (23:20 — Postęp Neurologiczny, Wyłączenie VoLTE & Schemat Ideowy Rozdzielnicy)
+
+1. **Status Pacjenta (Jeżów Sudecki — 23:20):**
+   * **Wyraźna poprawa objawowa przed wizytą w Wałbrzychu (`01.12.2026`):** Uporczywa czkawka całkowicie ustąpiła, ból leczonej kanałowo górnej czwórki całkowicie minął, a kończyny dolne są dziś wyraźnie mniej odrętwiałe (efekt konsekwentnego odciążania odcinka piersiowego `Th6–Th8` w pozycji leżącej na płasko i zmniejszania się podrażnienia/obrzęku). Informacje do przekazania lekarzowi prowadzącemu we wtorek na oddziale hematologii.
+
+2. **Inżynieria Elektryczna & Wsparcie IT:**
+   * Wygenerowano zaktualizowany schemat wykonawczy z tabelą obwodów i bilansem fazowym (`schemat_rozdzielnicy_hager_4x18-v3.pdf`) oraz blokowo-przewodowy schemat ideowy połączeń wewnętrznych z oznaczeniem miejsc użycia szyn widełkowych `Simet SW3F(3P+N)` (`schemat_ideowy_polaczen_hager_4x18.pdf`).
+   * Wyłączono funkcję **VoLTE** w ustawieniach sieci komórkowej smartfona w celu wyeliminowania problemu braku dźwięku wychodzącego przy odbieraniu połączeń przychodzących (do weryfikacji przy najbliższej rozmowie z mamą).

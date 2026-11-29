@@ -202,3 +202,18 @@
   - `solve complex problems` — rozwiązywać złożone problemy (zamiast *resolve complex issues in simple way* bez przedimka *a*)
   - `Finally, let me share a secret...` — naturalne przejście do podsumowania (zamiast *At the end I give you this secrect*)
   - `3. osoba l.poj. (-s)` — pamiętaj o końcówce `-s` w czasie *Present Simple* (*it give**s***, *it help**s***) oraz operatorze `Does` w pytaniach (*Does that sound...* zamiast *is it sounds*)
+
+---
+
+### Sesja #12 (29.11.2026) — Hardware BOM Optimization, Fault Tolerance & System Architecture (`Hager 4×18` / IT Engineering)
+* **Wynik KPI słownictwa:** 5 / 5 pojęć (**100%** — zaliczone wszystkie: `trade-off`, `Bill of Materials (BOM)`, `single point of failure (SPOF)`, `background process`, `drop-in replacement`).
+* **Kontekst treningowy (Inżynieria Systemowa & Optymalizacja Kosztów):**
+  > Praktyczne zastosowanie słownictwa inżynieryjnego i IT przy projektowaniu oraz optymalizacji zestawienia materiałowego (*BOM*) dla głównej rozdzielnicy domowej, eliminacji pojedynczych punktów awarii (*SPOF*) oraz zarządzaniu procesami w tle w systemie Windows.
+* **Wersja „Pro” (Do utrwalenia):**
+  > *"First of all, reducing the number of RCDs from five to three while keeping critical circuits like the boiler and fridge on dedicated RCBOs is a smart **trade-off** that eliminates a **single point of failure (SPOF)**. Moreover, choosing a Simet busbar as a **drop-in replacement** for the original part allowed us to optimize the entire **Bill of Materials (BOM)** without sacrificing safety or compatibility. Finally, on the software side, disabling unnecessary **background processes** keeps the workstation clean and responsive. Does that make sense?"*
+* **Słownictwo i zwroty do utrwalenia (Feedback Loop):**
+  - `trade-off` — kompromis techniczny / kosztowy (pisownia z łącznikiem)
+  - `drop-in replacement` — zamiennik 1:1 bez przeróbek (pisownia: *replacement* przez `a`, z łącznikiem w przymiotniku złożonym)
+  - `Bill of Materials (BOM)` — zestawienie materiałowe / lista części
+  - `single point of failure (SPOF)` — pojedynczy punkt awarii (element, którego usterka kładzie cały system)
+  - `background process` — proces działający w tle

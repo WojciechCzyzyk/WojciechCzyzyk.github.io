@@ -1927,22 +1927,29 @@ Status Pacjenta
 4. **Status Pacjenta (Jeżów Sudecki — 14:41):**
    * Niedzielne popołudnie w domu z rodziną; utrzymywany stały reżim odciążania kręgosłupa piersiowego (`Th6–Th8` — odpoczynek na płasko bez gorsetu, sztywny gorset przy pionizacji) przed wtorkową wizytą na oddziale hematologii w Wałbrzychu (`01.12.2026`).
   
-   * #### 📅 Wpis: 29.11.2026 (Niedziela — Pilna Interwencja Stomatologiczna Przed Hematologią, Dokumentacja/BOM Rozdzielnicy Hager 4×18, Ilustracje Olusi & TechEnglish)
+#### 📅 Wpis: 29.11.2026 (Niedziela — Aktualizacja Teczki PFRON v29, Pilna Wizyta Stomatologiczna, BOM Rozdzielnicy Hager 4×18, Ilustracje Olusi & TechEnglish)
 
-1. **Status Pacjenta & Pilna Konsultacja Stomatologiczna (Jeżów Sudecki — 18:57):**
-   * **Interwencja stomatologiczna (górna czwórka):** W związku z bólem zęba w okolicy górnej czwórki (zapalenie miazgi pod starym wypełnieniem) odbyto dziś po południu wizytę w domowym gabinecie stomatologicznym mamy. Wykonano w znieczuleniu (czysta lignokaina) amputację miazgi oraz opracowanie pierwszego z dwóch kanałów; na ujście drugiego, silnie reagującego kanału założono tymczasowo preparat dewitalizujący (*Devipast*).
+1. **Projekt Biznesowy „APEX” & Dotacja PFRON (Powiat Karkonoski / PUP Jelenia Góra):**
+   * Zaktualizowano kompletną teczkę kosztorysowo-ofertową do wersji **`v29`** (`Kompletna_Teczka_Kosztorys_i_Oferty_PFRON_APEX-v29.pdf`) z zachowaniem równego bilansu **100 000,00 zł brutto** (oraz **110 000,00 zł brutto** w wariancie rozszerzonym):
+     * **Pozycja nr 6 (`6 541,00 zł`):** Zredukowano liczbę stacjonarnych mikrofonów dynamicznych **Mozos / Fifine TAM8** z 2 szt. do **1 szt.** oraz urealniono cenę po weryfikacji rynkowej do **279,00 zł** (zamówienie egzemplarza do własnego treningu mowy/nagrań przed podpisaniem umowy PFRON); dodano kompaktowy **mikser / interfejs audio USB/XLR** (`Fifine AmpliGame SC3` / `Maono G1 Neo` — **300,00 zł**) oraz dwukanałowy bezprzewodowy system **2× mikroport krawatowy Boya BY-WM4 Pro-K2** (**400,00 zł**) współpracujący z mikserem i mobilnym zestawem nagłośnieniowym.
+     * **Pozycja nr 5 (`9 619,00 zł`):** Rozbudowano pakiet startowy filamentów PLA/PETG przy drukarce 3D z 6 do 8 szpul (`+169,00 zł`).
+     * **Pozycja nr 1 (`45 260,00 zł` w bazie `100 000 zł` / `55 260,00 zł` w wariancie `110 000 zł`):** Uwzględniono oszczędność na mikrofonie (`+190,00 zł`) i korektę pod mikroporty (`-400,00 zł`); przyjęto strategię sukcesywnego wyszukiwania realnych promocji dla kolejnych pozycji kosztorysu przed złożeniem wniosku w celu dalszego zwiększenia puli dotacji na zakup samochodu.
+
+2. **Status Pacjenta & Pilna Konsultacja Stomatologiczna (Jeżów Sudecki — 19:17):**
+   * **Interwencja stomatologiczna (górna czwórka):** W związku z bólem górnej czwórki (zapalenie miazgi pod starym wypełnieniem) odbyto dziś po południu wizytę w domowym gabinecie stomatologicznym mamy. Wykonano w znieczuleniu (czysta lignokaina) amputację miazgi oraz opracowanie pierwszego z dwóch kanałów; na ujście drugiego, silnie reagującego kanału założono tymczasowo preparat dewitalizujący (*Devipast*).
    * **Plan na jutro (`30.11.2026` wieczorem) i wtorek (`01.12.2026`):** Jutro wieczorem zaplanowano dokończenie opracowania i przepłukanie obu kanałów z założeniem antybakteryjnego opatrunku wewnątrzkanałowego z **wodorotlenku wapnia**, aby ząb był bezpiecznie zabezpieczony i wolny od ostrego stanu zapalnego na wtorkową wizytę na oddziale hematologii w Wałbrzychu (istotne przed rozpoczęciem leczenia celowanego i ewentualnej terapii antyresorpcyjnej kości).
-   * **Reżim kręgosłupa (`Th6–Th8`):** Podczas wyjazdu stosowano sztywny gorset ortopedyczny; po powrocie utrzymywany odpoczynek na płasko bez gorsetu (w razie dolegliwości bólowych po ustąpieniu znieczulenia wyłącznie paracetamol).
+   * **Reżim kręgosłupa (`Th6–Th8`):** Podczas wyjazdu stosowano sztywny gorset ortopedyczny; w domu utrzymywany stały odpoczynek na płasko bez gorsetu (w razie dolegliwości bólowych po ustąpieniu znieczulenia wyłącznie paracetamol).
 
-2. **Inżynieria Budowlana & Elektryczna (Dom w Jeżowie Sudeckim — ul. Gajowa 9A):**
+3. **Inżynieria Budowlana & Elektryczna (Dom w Jeżowie Sudeckim — ul. Gajowa 9A):**
    * Wygenerowano ostateczną dokumentację wykonawczą oraz graficzny schemat połączeń dla głównej rozdzielnicy domowej **Hager 4×18 (72 moduły)** zredukowanej do **3× RCD 4P** + **3× RCBO 1P+N** + bloku rozdzielczego **ETI EDB-407** (11 wolnych modułów rezerwy).
-   * Dobrano iskiernikowo-warystorowy ochronnik przepięć **Simet SIMTEC SI50 B+C 4P 50kA (`85205003`)** (produkcja w Jeleniej Górze) oraz zaplanowano pełną ekwipotencjalizację (spięcie uziomu fundamentowego/odgromowego z bednarką przyłącza na GSW + linka `LgY 16 mm²` do SPD).
+   * Dobrano lokalny ogranicznik przepięć iskiernikowo-warystorowy **Simet SIMTEC SI50 B+C 4P 50kA (`85205003`)** (produkcja w Jeleniej Górze) oraz zaplanowano pełną ekwipotencjalizację (spięcie uziomu fundamentowego/odgromowego z bednarką przyłącza na GSW + linka `LgY 16 mm²` do SPD).
    * Zweryfikowano skrzynkę sterującą pompy wody w kotłowni (`ETI ETIMAT 6 B16` + czujnik faz `F&F CKF-B` + stycznik `ETI R25-40`) i potwierdzono selektywność z zabezpieczeniem `3P C16` w rozdzielnicy głównej.
-   * **Optymalizacja zakupowa (BOM — oszczędność ponad 1 000 zł):** Przeprowadzono analizę rynkową (Eltimex vs Elektrohurt24) dla serii domowej **Eaton xPole Home (`HNC-40/4/003-A`, `HNB-B16/1N/003-A`, `HN`)** + **Simet**, wygenerowano zapasową listę `lista_zakupowa_aparatury_eltimex.pdf` (`2 252,02 zł brutto`) oraz wysłano zapytanie ofertowe B2B z przewodami `LgY 16 mm² / 10 mm²` i tulejkami.
+   * **Optymalizacja zakupowa (BOM — oszczędność ponad 1 000 zł):** Przeprowadzono analizę rynkową (Eltimex vs Elektrohurt24) dla serii domowej **Eaton xPole Home (`HNC-40/4/003-A`, `HNB-B16/1N/003-A`, `HN`)** + **Simet**, wygenerowano zapasową listę `lista_zakupowa_aparatury_eltimex.pdf` (`2 252,02 zł brutto`) oraz przygotowano zapytanie ofertowe B2B z przewodami `LgY 16 mm² / 10 mm²` i tulejkami.
 
-3. **Strefa Kreatywna Olusi (`wojciechczyzyk.github.io/ola/`) & Malowanki:**
+4. **Strefa Kreatywna Olusi (`wojciechczyzyk.github.io/ola/`) & Malowanki:**
    * Wygenerowano nowe ilustracje zespołowe oraz opisy IT do pliku `ola/sekcje/galeria.html`: `ola/sekcje/drugie_sniadanie.jpg`, `ola/sekcje/zimowy_sprint.jpg` (wraz z czarno-białymi wersjami malowanek do druku) oraz `ola/sekcje/stress_test_pilka.jpg` (*Stress-Test Wielowarstwowy & Wyścig o Zasób `Race Condition` na Parkiecie*).
 
-4. **Nauka Języka (`TechEnglish` — `tech_english_log.md`):**
-   * Zalogowano **Sesję #12** (wynik KPI: **100%**, zwroty: `trade-off`, `Bill of Materials (BOM)`, `single point of failure (SPOF)`, `background process`, `drop-in replacement`); zaplanowano wieczorny trening czytania na głos z wybranej sesji.
+5. **Wsparcie IT & Nauka Języka (`TechEnglish` — `tech_english_log.md`):**
+   * Wyłączono procesy działające w tle (*Startup Boost* / aplikacje w tle) w przeglądarce Microsoft Edge.
+   * Zalogowano **Sesję #12** (wynik KPI: **100%**, zwroty: `trade-off`, `Bill of Materials (BOM)`, `single point of failure (SPOF)`, `background process`, `drop-in replacement`); zaplanowano trening czytania na głos na docelowym mikrofonie **Mozos TAM8**.
 

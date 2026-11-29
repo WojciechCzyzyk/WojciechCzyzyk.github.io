@@ -1889,3 +1889,22 @@ Status Pacjenta
 
    * **Wygenerowano dokument pomocniczy:** **`Harmonogram_i_Lista_Dokumentow_PFRON_APEX.pdf`** (przejrzysta 4-etapowa oś czasu oraz pełna checklista 12 dokumentów do wniosku `Wn-O` w PUP Jelenia Góra).
    * **Plan na niedzielę `29.11.2026`:** Rozpisanie na spokojnie obecnych obwodów domowej skrzynki elektrycznej (ul. Gajowa 9A, Jeżów Sudecki) w celu przygotowania listy brakujących modułów (`B16`/`B10`, `RCD`, `SPD`), schematu okablowania i opisu rozdzielnicy pod przyszły odbiór budowlany.
+
+
+#### 📅 Wpis: 29.11.2026 (Niedziela — Dokumentacja Rozdzielnicy Elektrycznej Hager 4×18, Uziemienie & Nowe Ilustracje/Malowanki dla Olusi)
+
+1. **Inżynieria Budowlana & Elektryczna (Dom w Jeżowie Sudeckim — ul. Gajowa 9A):**
+   * Opracowano kompletną dokumentację wykonawczą, bilans fazowy (`L1 / L2 / L3`) oraz wizualny schemat połączeń wewnętrznych dla głównej rozdzielnicy domowej **Hager 4×18 (72 moduły)** pod kątem montażu i odbioru budowlanego (`dokumentacja_rozdzielnicy_hager_ostateczna.pdf` + schemat graficzny).
+   * **Optymalizacja architektury zabezpieczeń i kosztów:**
+     * Zredukowano liczbę wyłączników różnicowoprądowych z 5 do **3× Eaton CFI6 4P 40A 30mA Typ A** (z osobnymi, izolowanymi listwami `N1–N3`) + **3 niezależne RCBO Eaton PKNM B16 30mA Typ A** dla obwodów krytycznych (piec CO, lodówka, strych/rekuperator) oraz blok rozdzielczy **ETI EDB-407** — uwolniono 11 modułów rezerwy i obniżono koszt podzespołów.
+     * Dobrano iskiernikowo-warystorowy ochronnik przepięć **Simet SI50B+C 4P (Typ 1+2, 4×12,5 kA = 50 kA, nr kat. `85205003`)** produkowany lokalnie w Jeleniej Górze oraz zaplanowano pełną ekwipotencjalizację (połączenie uziomu fundamentowego/odgromowego z bednarką przyłącza kablowego na GSW + przewód `LgY min. 16 mm²` do SPD).
+     * Zweryfikowano istniejącą skrzynkę sterującą pompy wody w kotłowni (`ETI ETIMAT 6 B16` + czujnik kolejności faz `F&F CKF-B` + stycznik `ETI R25-40`) i ustalono zachowanie pełnego zabezpieczenia `3P` (zalecane `Eaton CLS6-C16/3` dla selektywności z lokalnym `B16`) oraz `RCD-1` na początku linii `5×2,5 mm²`.
+
+2. **Rozwój Strefy Kreatywnej Olusi (`wojciechczyzyk.github.io/ola/`) & Malowanki:**
+   * Wygenerowano 2 nowe ilustracje zespołowe (Bata, Ys, Olusia oraz koci dział QA: Szczerbi i Banan) wraz z odpowiadającymi im **wersjami czarno-białymi do druku (malowankami dla Olusi)**:
+     * `ola/sekcje/drugie_sniadanie.jpg` (*Przerwa Konserwacyjna & Ładowanie Baterii Zespołu*) + malowanka.
+     * `ola/sekcje/zimowy_sprint.jpg` (4-kadrowy komiks *Zimowy Sprint Produkcyjny: Bałwan v1.0, Debugowanie Igloo & Stress-Test Śnieżek*) + malowanka.
+   * Przygotowano i wdrożono bloki HTML/CSS do pliku `ola/sekcje/galeria.html` z humorystycznymi opisami IT zachowującymi pseudonimy (`Bata`, `Ys`, `Olusia`).
+
+3. **Status Pacjenta (Jeżów Sudecki — 12:12):**
+   * Niedzielna sesja zrealizowana w pełnym komforcie w domu w towarzystwie rodziny; utrzymywany stały reżim ochrony odcinka piersiowego kręgosłupa (`Th6–Th8` — odpoczynek na płasko bez gorsetu, sztywny gorset przy pionizacji) przed wtorkową wizytą kontrolną i planem leczenia celowanego na hematologii w Wałbrzychu (`01.12.2026`).

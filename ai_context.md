@@ -1908,3 +1908,21 @@ Status Pacjenta
 
 3. **Status Pacjenta (Jeżów Sudecki — 12:12):**
    * Niedzielna sesja zrealizowana w pełnym komforcie w domu w towarzystwie rodziny; utrzymywany stały reżim ochrony odcinka piersiowego kręgosłupa (`Th6–Th8` — odpoczynek na płasko bez gorsetu, sztywny gorset przy pionizacji) przed wtorkową wizytą kontrolną i planem leczenia celowanego na hematologii w Wałbrzychu (`01.12.2026`).
+
+#### 📅 Wpis: 29.11.2026 (Niedziela — Finalizacja Dokumentacji i BOM Rozdzielnicy Hager 4×18, Ilustracje/Malowanki dla Olusi & TechEnglish)
+
+1. **Inżynieria Budowlana & Elektryczna (Dom w Jeżowie Sudeckim — ul. Gajowa 9A):**
+   * Wygenerowano kompletną dokumentację wykonawczą oraz graficzny schemat połączeń dla rozdzielnicy **Hager 4×18 (72 moduły)** zredukowanej do **3× RCD 4P** + **3× RCBO 1P+N** + bloku rozdzielczego **ETI EDB-407** (11 wolnych modułów rezerwy).
+   * Dobrano lokalny ogranicznik przepięć iskiernikowo-warystorowy **Simet SIMTEC SI50 B+C 4P 50kA (`85205003`)** (produkcja w Jeleniej Górze) oraz zaplanowano pełną ekwipotencjalizację (spięcie uziomu fundamentowego/odgromowego z bednarką przyłącza na GSW + linka `LgY 16 mm²` do SPD).
+   * Zweryfikowano skrzynkę sterującą pompy wody w kotłowni (`ETI ETIMAT 6 B16` + czujnik faz `F&F CKF-B` + stycznik `ETI R25-40`) i potwierdzono selektywność z zabezpieczeniem `3P C16` w rozdzielnicy głównej.
+   * **Optymalizacja zakupowa (BOM — oszczędność ponad 1 000 zł):** Przeprowadzono analizę rynkową (Eltimex vs Elektrohurt24) dla serii domowej **Eaton xPole Home (`HNC-40/4/003-A`, `HNB-B16/1N/003-A`, `HN`)** + **Simet**, wygenerowano gotowy plik zapasowy `lista_zakupowa_aparatury_eltimex.pdf` (`2 252,02 zł brutto`) oraz przygotowano zapytanie ofertowe B2B wraz z przewodami `LgY 16 mm² / 10 mm²` i tulejkami.
+
+2. **Strefa Kreatywna Olusi (`wojciechczyzyk.github.io/ola/`) & Malowanki:**
+   * Wygenerowano dwie nowe ilustracje zespołowe oraz ich czarno-białe wersje do druku (malowanki): `ola/sekcje/drugie_sniadanie.jpg` oraz `ola/sekcje/zimowy_sprint.jpg` wraz z opisami IT do pliku `ola/sekcje/galeria.html`.
+
+3. **Wsparcie IT & Nauka Języka (`TechEnglish`):**
+   * Wyłączono procesy działające w tle (*Startup Boost* / aplikacje w tle) w przeglądarce Microsoft Edge.
+   * Przećwiczono 5 pojęć z zakresu inżynierii i IT: `trade-off`, `Bill of Materials (BOM)`, `single point of failure (SPOF)`, `background process` oraz `drop-in replacement` (poprawne zastosowanie w zdaniu o szynie Simet).
+
+4. **Status Pacjenta (Jeżów Sudecki — 14:41):**
+   * Niedzielne popołudnie w domu z rodziną; utrzymywany stały reżim odciążania kręgosłupa piersiowego (`Th6–Th8` — odpoczynek na płasko bez gorsetu, sztywny gorset przy pionizacji) przed wtorkową wizytą na oddziale hematologii w Wałbrzychu (`01.12.2026`).

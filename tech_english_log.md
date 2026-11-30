@@ -225,3 +225,7 @@
   * Gdy szum spada, **SNR rośnie** (*noise is reduced, so SNR improves*).
   * `microphone` (pisownia przez *ph*), `speaker` (zamiast *lector*), `Does it sound` (bez `-s` po *Does*).
   * `Preamp` wzmacnia sygnał analogowy, a za konwersję na cyfrę odpowiada `ADC`.
+
+ Wersja „Clean Code” (Gotowa do powtórzenia na głos):
+
+"First of all, a dynamic microphone with a moving-coil transducer has a cardioid pattern, which means it gathers sounds directly from the speaker rather than the whole room. Because of that, background noise is reduced and the signal-to-noise ratio (SNR) naturally improves. Moreover, this transducer has higher inertia, so it suppresses ambient noise even without acoustic treatment in the room. In the end, our microphone also has a built-in preamp to boost the weak signal and an ADC to convert it directly to digital. Does it sound clear and comprehensive to you?"

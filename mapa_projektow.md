@@ -156,7 +156,7 @@
   - `quizy/biologia/test_z_bud_komorek.html` / `komorki_obrazki.html` — aplikacje treningowe z biologii
   - `quizy/geografia/test_geografia.html` / `geografia_pytania.js` + 6 grafik `geo_*.jpg` — modułowy trener geografii Polski
   - `quizy/biologia/test_z_bud_komorek.html` / `komorki_obrazki.html` / `bata_rysuje_bilogia.jpg` — aplikacje treningowe i grafika wizytówki z biologii
- * `quizy/matematyka/test_matematyka.html` *(nowy)*
+  * `quizy/matematyka/test_matematyka.html` *(nowy)*
    - `quizy/matematyka/matematyka_pytania.js` *(nowy)*
    - `quizy/matematyka/nauka_matematyka.jpg` *(nowy)*
    - `quizy/index.html` *(zaktualizowany — 8 aktywnych aplikacji)*

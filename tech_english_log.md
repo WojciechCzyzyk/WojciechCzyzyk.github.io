@@ -217,3 +217,11 @@
   - `Bill of Materials (BOM)` — zestawienie materiałowe / lista części
   - `single point of failure (SPOF)` — pojedynczy punkt awarii (element, którego usterka kładzie cały system)
   - `background process` — proces działający w tle
+
+### Sesja #13 (30.11.2026) — Audio Hardware & Physics (Dynamic vs Condenser Microphones)
+* **Temat:** Fizyka przetworników elektroakustycznych na przykładzie wyboru mikrofonu Mozos TAM8 V2 (cewka w polu magnetycznym vs kondensator).
+* **Wynik KPI:** **5 / 5 (100%)** (`transducer`, `cardioid pattern`, `preamp`, `signal-to-noise ratio (SNR)`, `acoustic treatment`) + bonus (`inertia`, `ADC`).
+* **Kluczowe wnioski do utrwalenia:**
+  * Gdy szum spada, **SNR rośnie** (*noise is reduced, so SNR improves*).
+  * `microphone` (pisownia przez *ph*), `speaker` (zamiast *lector*), `Does it sound` (bez `-s` po *Does*).
+  * `Preamp` wzmacnia sygnał analogowy, a za konwersję na cyfrę odpowiada `ADC`.

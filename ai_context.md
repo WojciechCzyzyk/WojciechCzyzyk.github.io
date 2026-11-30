@@ -1965,3 +1965,24 @@ Status Pacjenta
 2. **Inżynieria Elektryczna & Wsparcie IT:**
    * Wygenerowano zaktualizowany schemat wykonawczy z tabelą obwodów i bilansem fazowym (`schemat_rozdzielnicy_hager_4x18-v3.pdf`) oraz blokowo-przewodowy schemat ideowy połączeń wewnętrznych z oznaczeniem miejsc użycia szyn widełkowych `Simet SW3F(3P+N)` (`schemat_ideowy_polaczen_hager_4x18.pdf`).
    * Wyłączono funkcję **VoLTE** w ustawieniach sieci komórkowej smartfona w celu wyeliminowania problemu braku dźwięku wychodzącego przy odbieraniu połączeń przychodzących (do weryfikacji przy najbliższej rozmowie z mamą).
+
+
+#### 📅 Wpis: 30.11.2026 (Popołudnie w Jeżowie Sudeckim — Trener Matematyki Baty: Ułamki Zwykłe 32 Pytania & Aktualizacja Centrum Quizów)
+
+1. **Nowy Moduł Edukacyjny w Portfolio Baty (`BartekCzyzyk.github.io/quizy/matematyka/`):**
+   * Zaprojektowano i wdrożono kompletny, **32-pytaniowy trener z matematyki dla klasy 5** obejmujący dział **Ułamki zwykłe** (bez mnożenia i dzielenia ułamków), w pełni zintegrowany ze wspólnym silnikiem `quiz_silnik.js`, stylami `quiz_style.css` oraz stopką `quiz_stopka.js`.
+   * **Podział na 4 moduły po 8 pytań + Wielki Test (32 pytania):**
+     1. *Ułamek jako iloraz (1–8)* — kreska ułamkowa jako dzielenie, wyłączanie całości, zamiana liczby mieszanej na ułamek niewłaściwy, ułamki jednostek czasu i masy.
+     2. *Porównywanie ułamków (9–16)* — skracanie i rozszerzanie ułamków, porównywanie przy jednakowych licznikach lub mianownikach, sprowadzanie do wspólnego mianownika.
+     3. *Dodawanie i odejmowanie: te same mianowniki (17–24)* — przekraczanie całości, skracanie wyników i pożyczanie całości przy odejmowaniu.
+     4. *Dodawanie i odejmowanie: różne mianowniki (25–32)* — wyznaczanie najmniejszego wspólnego mianownika, pożyczanie całości przy różnych mianownikach oraz zadania tekstowe.
+   * Wygenerowano dopasowaną stylistycznie ilustrację banerową **`quizy/matematyka/nauka_matematyka.jpg`** (Bata przy biurku z planszami ułamków i pucharem *Mistrz Matematyki SP2*) oraz zaktualizowano hub przedmiotowy **`quizy/index.html`** (dodany kafelek matematyki na 1. pozycji, licznik aktywnych aplikacji podbity do **8**).
+
+2. **Nowe / Zmodyfikowane Pliki w Repozytorium `BartekCzyzyk.github.io` (do dopisania w `mapa_projektow.md`):**
+   * `quizy/matematyka/test_matematyka.html` *(nowy)*
+   * `quizy/matematyka/matematyka_pytania.js` *(nowy)*
+   * `quizy/matematyka/nauka_matematyka.jpg` *(nowy)*
+   * `quizy/index.html` *(zaktualizowany — 8 aktywnych aplikacji)*
+
+3. **Status Pacjenta & Plan na Wieczór (`30.11.2026`):**
+   * Popołudniowa sesja w domu zrealizowana w pełnym komforcie; wieczorem zaplanowane dokończenie opracowania kanałów górnej czwórki z założeniem opatrunku z wodorotlenku wapnia u mamy przed jutrzejszym porannym wyjazdem na Oddział Hematologii w Wałbrzychu (`01.12.2026`). Pamiętać o sztywnym gorsecie przy każdej pionizacji i odpoczynku na płasko w domu.

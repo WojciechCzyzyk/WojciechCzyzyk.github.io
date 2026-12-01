@@ -172,3 +172,8 @@
 * **Strona WWW:** `wojciechczyzyk.github.io/smart-school-ai/`
 * **Pliki w repozytorium:**
   - `index.html` — interaktywna prezentacja kokpitu świetlicy (Drag & Drop, strefy UHF RFID / NFC, radiowęzeł TTS, alerty AI) oraz powiązane moduły CSS/JS
+
+## 6. `WojciechCzyzyk/apex-quiz` (SaaS EdTech — Kreator Quizów i Ściągawek PDF)
+* `index.html` — Landing Page i interaktywny konfigurator Pakietu 2 w 1 (ścieżka z opisu tematu lub zdjęć podręcznika do 10 stron + cennik).
+* `style.css` — Responsywny arkusz stylów Dark Mode spójny z ekosystemem APEX.
+* `app.js` — Obsługa zakładek trybu wejścia i asynchroniczna wysyłka zgłoszeń (AJAX).

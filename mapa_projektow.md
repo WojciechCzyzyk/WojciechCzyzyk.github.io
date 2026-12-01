@@ -24,7 +24,8 @@
   - `zalety_systemu.md` — rejestr przewag konkurencyjnych, metafor sprzedażowych („telewizor z pilotem”) i obserwacji z oddziału dla systemu Smart Ward Board
   - `ekosystem_rodzinny.jpg` — zbiorcza ilustracja zespołu rodzinnego (Bartek, Krzyś, Olusia i dwa koty w akcji).
   - `olusia_studio.jpg` — ilustracja Działu Kreatywnego & UX (Olusia rysująca na podłodze w towarzystwie dwóch kotów).
-
+  - `kreator_quizow_koncepcja.md` — Koncepcja biznesowo-produktowa SaaS prostego Kreatora Quizów i Trenerów Nauki ze zdjęć/tematu (pakiet 2 w 1: quiz online + karta PDF A4, cennik 9,90 zł/mies. / 49,90 zł/rok, usługa Quiz VIP na zamówienie).
+  
 * **Podkatalog `living-ai/` (Architektura Samodoskonalących się Systemów AI):**
   - `living-ai/index.html` — dedykowana podstrona prezentująca koncepcję *Living AI Systems* (*Continual Learning & Context Engineering*), 4-etapową pętlę adaptacji, porównanie z systemami Enterprise oraz 3 żywe wdrożenia
 
@@ -78,6 +79,9 @@
   * `krzys/sekcje/powitanie.html` — blok powitalny i baner.
   * `krzys/sekcje/minecraft.html` — pierwsza recenzja gry i werdykt testera.
   * `krzys/sekcje/wyzwania.html` — interaktywna lista wyzwań (+100 XP).
+  * `krzys/sekcje/aktualnosci.html` — Moduł dziennika pokładowego i bieżących raportów QA w strefie Krzysia (Ys).
+  * `krzys/sekcje/terapia_qa_ys.jpg` — Ilustracja komiksowa do wpisu „Terapia Grą: Testy Obciążeniowe z Łóżka” (Ys z Bananem i Szczerbim).
+  * `krzys/sekcje/rodzina.html` — Moduł Rodzinnej Ekipy R&D w strefie Krzysia z linkami krzyżowymi do Taty, Baty, Olusi i Akademii APEX.
 
 * **Podkatalog `ola/` (Strefa CEO & UX Designer — architektura modułowa *1 sekcja = 1 plik*):**
   - `ola/index.html` — główny szkielet kontenera ładujący dynamicznie sekcje z podkatalogu `sekcje/`

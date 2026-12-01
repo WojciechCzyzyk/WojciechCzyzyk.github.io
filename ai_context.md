@@ -2007,3 +2007,14 @@ Status Pacjenta
 2. **Ekosystem Rodzinny & Szturm Wizytówkowy Baty:**
    * Bata rozdał dziś na świetlicy szkolnej ponad **30 wizytówek** Akademii APEX (wywołując zabawne przerażenie Natalki skalą zainteresowania — pełen bufor bezpieczeństwa dzięki formularzowi online i limitom grup 5-osobowych).
    * Ys (Krzyś) zobaczył już na swojej stronie (`krzys/sekcje/aktualnosci.html`) komiksową kartę **„Terapia Grą: Testy Obciążeniowe z Łóżka”** (`terapia_qa_ys.jpg`) i przyjął ją z dużym uśmiechem.
+  
+   * #### 📅 Uzupełnienie nocne: 01.12.2026 (22:25 — Wdrożenie MVP `apex-quiz` & Rozbudowa Portfolio)
+
+1. **Nowe Repozytorium & MVP SaaS (`WojciechCzyzyk/apex-quiz`):**
+   * Założono i uruchomiono produkcyjnie w chmurze GitHub Pages (`https://github.io`) działające MVP Kreatora Quizów i Ściągawek PDF (`index.html`, `style.css`, `app.js` — wybór Ścieżki A: z opisu tematu lub Ścieżki B: ze zdjęć podręcznika do 10 stron, cennik `0 zł / 9,90 zł / 49,90 zł / 39 zł VIP`, asynchroniczna wysyłka AJAX przez Formspree).
+   * Odnotowano dodatkowy atut lokalny dla Akademii APEX i Kreatora Quizów: coroczną rotację 3–5 nowych klas w SP nr 2 oraz zaufanych przedstawicieli w największej szkole w Jeleniej Górze (SP nr 11).
+2. **Aktualizacja Portfolio Głównego (`WojciechCzyzyk.github.io/index.html`):**
+   * Dodano kafelek **„APEX Quiz — Kreator Trenerów Nauki & Ściągawek PDF”** z linkami do żywej wersji MVP i repozytorium GitHub.
+3. **Status Pacjenta (Wałbrzych — 22:25):**
+   * Po wieczornej rozmowie na korytarzu ze znajomymi pacjentami powrót do łóżka na płasko w celu regeneracji szyi po wkłuciu centralnym i odcinka `Th6–Th8` przed jutrzejszym startem 5-dniowej chemioterapii o godz. `8:00`.
+

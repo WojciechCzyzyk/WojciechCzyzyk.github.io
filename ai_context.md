@@ -1998,3 +1998,12 @@ Status Pacjenta
    * **Gabinet Stomatologiczny Mamy (`mMedica` / `KSeF`):** Zdiagnozowano i naprawiono pomieszanie pary certyfikatów (`Typ I` do komunikacji online vs `Typ II` offline) na nowym laptopie Dell Latitude 7430; system w pełni sprawny.
    * **ZUS DRA Natalki za listopad 2026:** Wysłane w pełnej wysokości zgodnie z ustaloną kolejnością (płatność standardowego DRA do `21.12.2026`; korekta obniżająca składki dopiero po wpływie przelewu zasiłku opiekuńczego z ZUS). W puli na 2026 r. pozostało **20 dni** zasiłku opiekuńczego `Z-15A` do wykorzystania za okres `01.12–20.12.2026` (od `01.01.2027` otwiera się nowa pula 60 dni).
    * **Wniosek o rentę ZUS (komisja zaoczna `13.12.2026`):** Wysłano elektronicznie przez **eZUS (`POG`)** komplet najnowszych kart informacyjnych (`Th6–Th8` X i XI 2026, wynik patomorfologiczny `C92.3`, radioterapia `23–24.11.2026`) wraz z informacją o rozpoczęciu chemioterapii szpitalnej od `01.12.2026`.
+
+
+#### 📅 Uzupełnienie wieczorne: 01.12.2026 (20:15 — Koncepcja SaaS Kreatora Quizów, Akcja Wizytówkowa Baty & Reakcja Ys)
+
+1. **Walidacja Rynkowa & Nowy Plik Koncepcyjny (`kreator_quizow_koncepcja.md`):**
+   * Po godzinnej rozmowie z sąsiadem (który podwiózł Wojciecha do szpitala w Wałbrzychu) utworzono dedykowany dokument `kreator_quizow_koncepcja.md` (zaktualizowany również w `mapa_projektow.md`) opisujący prosty Kreator Quizów i Trenerów Nauki dla uczniów klas 1–8 (2 ścieżki wejścia: zdjęcia podręcznika do 10 stron z audytem jakości AI lub krótki opis tematu z wywiadem doprecyzowującym ➔ pakiet 2 w 1: quiz online + karta PDF A4; model cenowy: 1. quiz za `0 zł`, abonament `9,90 zł/mies.` lub `49,90 zł/rok szkolny` + usługa indywidualna `Quiz VIP` na zamówienie).
+2. **Ekosystem Rodzinny & Szturm Wizytówkowy Baty:**
+   * Bata rozdał dziś na świetlicy szkolnej ponad **30 wizytówek** Akademii APEX (wywołując zabawne przerażenie Natalki skalą zainteresowania — pełen bufor bezpieczeństwa dzięki formularzowi online i limitom grup 5-osobowych).
+   * Ys (Krzyś) zobaczył już na swojej stronie (`krzys/sekcje/aktualnosci.html`) komiksową kartę **„Terapia Grą: Testy Obciążeniowe z Łóżka”** (`terapia_qa_ys.jpg`) i przyjął ją z dużym uśmiechem.

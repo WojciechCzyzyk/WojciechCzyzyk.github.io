@@ -1986,3 +1986,15 @@ Status Pacjenta
 
 3. **Status Pacjenta & Plan na Wieczór (`30.11.2026`):**
    * Popołudniowa sesja w domu zrealizowana w pełnym komforcie; wieczorem zaplanowane dokończenie opracowania kanałów górnej czwórki z założeniem opatrunku z wodorotlenku wapnia u mamy przed jutrzejszym porannym wyjazdem na Oddział Hematologii w Wałbrzychu (`01.12.2026`). Pamiętać o sztywnym gorsecie przy każdej pionizacji i odpoczynku na płasko w domu.
+
+
+#### 📅 Wpis: 01.12.2026 (Popołudnie w Wałbrzychu — Przyjęcie na Oddział Hematologii, Plan 5-Dniowej Chemioterapii & Zamknięcie Formalności NFZ/ZUS)
+
+1. **Status Medyczny & Plan Leczenia (Oddział Hematologii w Wałbrzychu):**
+   * Przyjęcie na oddział z zachowanym dobrym stanem ogólnym; poprawa czucia w nogach po odciążaniu odcinka `Th6–Th8` na płasko, całkowite ustąpienie czkawki posterydowej oraz bezpieczne zabezpieczenie kanałowe górnej czwórki opatrunkiem z wodorotlenku wapnia.
+   * **Decyzja terapeutyczna:** Zamiast monoterapii celowanej wdrożony zostaje **5-dniowy cykl chemioterapii systemowej** (start **środa `02.12.2026` o godz. `8:00`**, wlewy do ok. `16:00` z 2-godzinną przerwą), a następnie około **miesięczny pobyt szpitalny na regenerację parametrów krwi** pod pełną osłoną oddziału.
+
+2. **Zamknięcie Spraw Administracyjnych, Podatkowych i Urzędowych (`0 errors, 0 warnings`):**
+   * **Gabinet Stomatologiczny Mamy (`mMedica` / `KSeF`):** Zdiagnozowano i naprawiono pomieszanie pary certyfikatów (`Typ I` do komunikacji online vs `Typ II` offline) na nowym laptopie Dell Latitude 7430; system w pełni sprawny.
+   * **ZUS DRA Natalki za listopad 2026:** Wysłane w pełnej wysokości zgodnie z ustaloną kolejnością (płatność standardowego DRA do `21.12.2026`; korekta obniżająca składki dopiero po wpływie przelewu zasiłku opiekuńczego z ZUS). W puli na 2026 r. pozostało **20 dni** zasiłku opiekuńczego `Z-15A` do wykorzystania za okres `01.12–20.12.2026` (od `01.01.2027` otwiera się nowa pula 60 dni).
+   * **Wniosek o rentę ZUS (komisja zaoczna `13.12.2026`):** Wysłano elektronicznie przez **eZUS (`POG`)** komplet najnowszych kart informacyjnych (`Th6–Th8` X i XI 2026, wynik patomorfologiczny `C92.3`, radioterapia `23–24.11.2026`) wraz z informacją o rozpoczęciu chemioterapii szpitalnej od `01.12.2026`.

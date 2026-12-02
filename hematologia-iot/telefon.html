@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hematologia Mobile — Skaner i Bilans Płynów | APEX IoT</title>
+  <link rel="icon" type="image/png" href="../favicon_wc.png">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://jsdelivr.net"></script>
+</head>
+<body>
+  <div class="mobile-container">
+    <!-- Ekran logowania mobilnego -->
+    <div id="mob-login" class="panel" style="margin-top:20px;">
+      <h2 style="margin-top:0; color:var(--accent);">🩸 Hematologia Mobile</h2>
+      <p style="font-size:0.85rem; color:var(--muted);">Szybki wpis płynów doustnych, diurezy i parametrów przy łóżku pacjenta.</p>
+      <div style="margin-bottom:10px;">
+        <label>Profil dostępu:</label>
+        <select id="mob-user">
+          <option value="dyzurka">Dyżurka Hema (Pielęgniarka)</option>
+          <option value="lekarz">Lek. Prowadzący (Lekarz Hematolog)</option>
+          <option value="opiekun">Opiekun Med. (Opiekun Medyczny)</option>
+        </select>
+      </div>
+      <div style="margin-bottom:14px;">
+        <label>Kod PIN (2222 dyżurka | 1111 lekarz | 3333 opiekun):</label>
+        <input type="password" id="mob-pin" value="2222" placeholder="Wpisz PIN...">
+      </div>
+      <button class="btn" style="width:100%; justify-content:center;" onclick="mobLogin()">🔐 Zaloguj do Skanera</button>
+
+      <div style="margin-top:16px; padding-top:12px; border-top:1px solid var(--border);">
+        <label style="font-size:0.76rem; color:var(--muted);">🔑 Klucz Vision AI (opcjonalnie do zdjęć mierników):</label>
+        <div style="display:flex; gap:6px; align-items:center; margin-top:4px;">
+          <input type="text" id="gemini-api-key" placeholder="Wklej klucz AIza..." style="font-size:0.78rem; padding:6px 8px;" onchange="localStorage.setItem('apex_gemini_key', this.value.trim())">
+          <button type="button" class="btn btn-sm btn-outline" onclick="saveGeminiKey()">💾 Zapisz</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Główny ekran na telefonie -->
+    <div id="mob-app" class="hidden">
+      <div class="top-bar">
+        <div>
+          <h1 style="font-size:1.1rem;">🩸 Hematologia Mobile</h1>
+          <span id="mob-badge" style="font-size:0.78rem; color:var(--accent);">Profil</span>
+        </div>
+        <div style="display:flex; gap:6px;">
+          <a href="index.html" class="btn btn-sm btn-outline">🖥️ Tablica</a>
+          <button class="btn btn-sm btn-outline" onclick="location.reload()">🔒 Wyloguj</button>
+        </div>
+      </div>
+
+      <div class="panel">
+        <!-- Wybór pacjenta / łóżka -->
+        <label>1. Wybierz łóżko / pacjenta lub zeskanuj QR:</label>
+        <div style="display:flex; gap:8px; margin-bottom:8px;">
+          <select id="mob-patient" onchange="updateSelectedInfo()"></select>
+          <button type="button" class="btn btn-green" onclick="simulateQrScan()">📷 QR</button>
+        </div>
+
+        <div id="qr-camera-box" class="hidden" style="position:relative; margin-bottom:10px; border-radius:10px; overflow:hidden; border:2px solid #10b981; background:#000;">
+          <video id="qr-video" autoplay playsinline muted style="width:100%; max-height:190px; object-fit:cover; display:block;"></video>
+          <div style="position:absolute; inset:18% 22%; border:2px solid #34d399; border-radius:8px; box-shadow:0 0 0 9999px rgba(0,0,0,0.45); pointer-events:none;"></div>
+          <div style="position:absolute; bottom:6px; left:0; right:0; text-align:center; font-size:0.75rem; color:#34d399; font-weight:700;">🎯 Nakieruj kamerę na kod QR...</div>
+        </div>
+
+        <div id="mob-pat-info" class="note-box" style="margin-bottom:12px;">Wybierz pacjenta...</div>
+
+        <!-- SZYBKI BILANS PŁYNÓW DOUSTNYCH (1 KLIKNIĘCIE Z TELEFONU) -->
+        <div style="background:rgba(2,132,199,0.12); border:1px solid #0284c7; border-radius:10px; padding:10px; margin-bottom:14px;">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
+            <strong style="color:#38bdf8; font-size:0.88rem;">💧 Płyny Doustne Dziś (1 kliknięcie)</strong>
+            <span id="mob-fluid-badge" style="font-size:0.78rem; font-weight:800; color:#34d399;">IN: 0 ml | OUT: 0 ml</span>
+          </div>
+
+          <div style="display:grid; grid-template-columns: repeat(3, 1fr); gap:6px; margin-bottom:8px;">
+            <button type="button" class="btn btn-sm" style="background:#0284c7; color:#fff; justify-content:center;" onclick="mobQuickFluid('in_oral', 250, '💧 Woda')">💧 +250 Woda</button>
+            <button type="button" class="btn btn-sm" style="background:#0284c7; color:#fff; justify-content:center;" onclick="mobQuickFluid('in_oral', 250, '🍵 Herbata')">🍵 +250 Herbata</button>
+            <button type="button" class="btn btn-sm" style="background:#0284c7; color:#fff; justify-content:center;" onclick="mobQuickFluid('in_oral', 250, '🧃 Sok')">🧃 +250 Sok</button>
+            <button type="button" class="btn btn-sm" style="background:#0284c7; color:#fff; justify-content:center;" onclick="mobQuickFluid('in_oral', 250, '🍒 Kompot')">🍒 +250 Kompot</button>
+            <button type="button" class="btn btn-sm" style="background:#0284c7; color:#fff; justify-content:center;" onclick="mobQuickFluid('in_oral', 200, '☕ Kawa')">☕ +200 Kawa</button>
+            <button type="button" class="btn btn-sm" style="background:#0284c7; color:#fff; justify-content:center;" onclick="mobQuickFluid('in_oral', 300, '🥣 Zupa')">🥣 +300 Zupa</button>
+          </div>
+
+          <div style="display:grid; grid-template-columns: 1fr 90px auto; gap:6px;">
+            <select id="mob-fluid-drink" style="padding:6px 8px; font-size:0.8rem;">
+              <option value="💧 Woda">💧 Woda (IN)</option>
+              <option value="🍵 Herbata">🍵 Herbata (IN)</option>
+              <option value="🧃 Sok">🧃 Sok (IN)</option>
+              <option value="🍒 Kompot">🍒 Kompot (IN)</option>
+              <option value="☕ Kawa">☕ Kawa (IN)</option>
+              <option value="🥣 Zupa">🥣 Zupa (IN)</option>
+              <option value="OUT">🚽 Diureza (OUT)</option>
+            </select>
+            <input type="number" id="mob-fluid-ml" placeholder="ml" min="10" step="10" style="padding:6px 8px; font-size:0.82rem;">
+            <button type="button" class="btn btn-green btn-sm" onclick="mobAddCustomFluid()">➕ Dodaj</button>
+          </div>
+        </div>
+        <!-- 2. Bezdotykowe AI (Głos + Zdjęcie) -->
+        <div style="display:grid; grid-template-columns: 1fr 1fr; gap:8px; margin-bottom:10px;">
+          <button type="button" id="btn-voice-input" class="btn" style="background:#8b5cf6; color:#fff; justify-content:center; font-size:0.84rem; padding:10px 8px;" onclick="startVoiceDictation()">🎙️ Dyktuj wpis</button>
+          <label class="btn" style="background:#0284c7; color:#fff; justify-content:center; cursor:pointer; margin:0; font-size:0.80rem; padding:10px 8px; text-align:center;">
+            📸 Zrób zdjęcie<br><span style="font-size:0.68rem; font-weight:400; opacity:0.9;">(Ciśnieniomierz / Termometr)</span>
+            <input type="file" accept="image/*" capture="environment" style="display:none;" onchange="scanDeviceScreen(this)">
+          </label>
+        </div>
+        <div id="smart-input-status" class="hidden note-box" style="margin-bottom:12px; border-left-color:#8b5cf6;"></div>
+
+        <!-- 3. Parametry z mierników -->
+        <label>2. Parametry z ciśnieniomierza i termometru:</label>
+        <div style="display:grid; grid-template-columns:1fr 1fr; gap:8px; margin-bottom:10px;">
+          <div><label>Ciśnienie Górne (SYS)</label><input type="number" id="in-sys" placeholder="0"></div>
+          <div><label>Ciśnienie Dolne (DIA)</label><input type="number" id="in-dia" placeholder="0"></div>
+          <div><label>Puls (bpm)</label><input type="number" id="in-pulse" placeholder="0"></div>
+          <div><label>Temperatura (°C)</label><input type="number" step="0.1" id="in-temp" placeholder="0.0"></div>
+        </div>
+
+        <div style="margin-bottom:12px;">
+          <label>3. Dodatkowy komentarz / lek / obserwacja:</label>
+          <input id="in-comment" placeholder="np. Zakończono wlew CHT, samopoczucie dobre...">
+        </div>
+
+        <button class="btn btn-green" style="width:100%; justify-content:center; padding:12px; font-size:1rem;" onclick="sendVitals()">📡 Wyślij Pomiar na Tablicę</button>
+        <div id="ai-feedback-banner" class="hidden note-box" style="margin-top:12px; border-left-color:var(--green);"></div>
+
+        <!-- 4. Zadania przy łóżku -->
+        <div style="margin-top:14px; padding-top:12px; border-top:1px solid var(--border);">
+          <label style="color:#fbbf24; font-weight:700; margin-bottom:6px;">📌 Zlecenia przy łóżku (dotknij, aby odhaczyć):</label>
+          <div id="mob-tasks-list" style="display:flex; flex-direction:column; gap:6px;"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="db.js?v=1"></script>
+  <script>
+    let mobUser = null;
+    let mobState = null;
+
+    function nowStamp() {
+      const d = new Date();
+      const pad = n => String(n).padStart(2, "0");
+      return `${pad(d.getDate())}.${pad(d.getMonth() + 1)} ${pad(d.getHours())}:${pad(d.getMinutes())}`;
+    }
+
+    function todayPrefix() {
+      const d = new Date();
+      const pad = n => String(n).padStart(2, "0");
+      return `${pad(d.getDate())}.${pad(d.getMonth() + 1)}`;
+    }
+
+    async function initMobLogin() {
+      const savedKey = localStorage.getItem("apex_gemini_key") || "";
+      const keyInp = document.getElementById("gemini-api-key");
+      if (keyInp && savedKey) keyInp.value = savedKey;
+
+      WardDB.trackVisit("Otwarcie Hematologia Mobile (Telefon)");
+      mobState = await WardDB.load();
+      const sel = document.getElementById("mob-user");
+      if (!sel || !mobState.users) return;
+      sel.innerHTML = Object.entries(mobState.users)
+        .map(([key, u]) => `<option value="${key}">${u.name} (${u.label})</option>`)
+        .join("");
+    }
+
+    window.addEventListener("DOMContentLoaded", initMobLogin);
+
+    async function mobLogin() {
+      if (!mobState) mobState = await WardDB.load();
+      const uKey = document.getElementById("mob-user").value;
+      const pin = document.getElementById("mob-pin").value.trim();
+      const usersMap = mobState.users || USERS;
+      const user = usersMap[uKey];
+      if (!user || user.pin !== pin) return alert("Błędny kod PIN!");
+
+      mobUser = user;
+      WardDB.trackVisit("Logowanie Hematologia Mobile", `${user.name} (${user.label})`);
+
+      document.getElementById("mob-login").classList.add("hidden");
+      document.getElementById("mob-app").classList.remove("hidden");
+      document.getElementById("mob-badge").textContent = `${user.name} (${user.label})`;
+      await loadPatientsList();
+    }
+
+    async function loadPatientsList() {
+      mobState = await WardDB.load();
+      const sel = document.getElementById("mob-patient");
+      sel.innerHTML = mobState.patients.map(p => `<option value="${p.id}">${p.room} / ${p.bed} — ${p.name}</option>`).join("");
+      updateSelectedInfo();
+    }
+    function resetVitalsInputs() {
+      ["in-sys", "in-dia", "in-pulse", "in-temp"].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) el.value = "";
+      });
+    }
+
+    async function updateSelectedInfo() {
+      mobState = await WardDB.load();
+      const id = document.getElementById("mob-patient").value;
+      const pat = mobState.patients.find(p => p.id === id);
+      if (!pat) return;
+      resetVitalsInputs();
+      const fb = calcFluidBalance(pat, todayPrefix());
+      document.getElementById("mob-fluid-badge").textContent = `IN: ${fb.totalIn} ml | OUT: ${fb.outUrine} ml`;
+      const notePreview = pat.generalNote ? `<br><strong>Opis:</strong> <em>${pat.generalNote.slice(-110)}</em>` : "";
+      document.getElementById("mob-pat-info").innerHTML = `<strong>Opaska:</strong> ${pat.qr} • <strong>Zalecenie:</strong> ${pat.alertNote || "brak"}<br><strong>Leki:</strong> ${pat.medications || "brak"}${notePreview}`;
+      renderMobileTasks(pat);
+    }
+
+    async function mobQuickFluid(kind, ml, label) {
+      mobState = await WardDB.load();
+      const id = document.getElementById("mob-patient").value;
+      const pat = mobState.patients.find(p => p.id === id);
+      if (!pat) return;
+      if (!Array.isArray(pat.fluids)) pat.fluids = [];
+      const stamp = nowStamp();
+      pat.fluids.push({ id: `FL-${Date.now()}`, date: stamp, kind, ml, label, author: mobUser.name });
+
+      const tag = kind === "out" ? `🚽 Diureza: -${ml} ml` : `🥤 Płyny (IN): +${ml} ml (${label})`;
+      pat.history.push({ date: stamp, type: "plyny", author: mobUser.name, comment: tag });
+      mobState.logs.unshift({ time: stamp, text: `${pat.name} (${pat.room}): ${tag}`, alert: false });
+
+      await WardDB.save(mobState);
+      const fb = calcFluidBalance(pat, todayPrefix());
+      document.getElementById("mob-fluid-badge").textContent = `IN: ${fb.totalIn} ml | OUT: ${fb.outUrine} ml`;
+      showSmartStatus(`✅ <strong>Zapisano płyny:</strong> ${tag} (Dziś IN: ${fb.totalIn} ml)`, "#10b981");
+    }
+
+    async function mobAddCustomFluid() {
+      const selVal = document.getElementById("mob-fluid-drink").value;
+      const ml = parseInt(document.getElementById("mob-fluid-ml").value, 10);
+      if (!ml || ml <= 0) return alert("Wpisz objętość w mililitrach (np. 250)!");
+      document.getElementById("mob-fluid-ml").value = "";
+      if (selVal === "OUT") await mobQuickFluid("out", ml, "🚽 Diureza (oddany mocz)");
+      else await mobQuickFluid("in_oral", ml, selVal);
+    }
+
+    function renderMobileTasks(pat) {
+      const box = document.getElementById("mob-tasks-list");
+      if (!box) return;
+      if (!Array.isArray(pat.tasks)) {
+        pat.tasks = pat.medications && !pat.medications.startsWith("Oczekuje")
+          ? [{ id: `TSK-${pat.id}-0`, text: pat.medications, status: "todo", author: "Lekarz", updatedBy: "" }]
+          : [];
+      }
+      if (pat.tasks.length === 0) {
+        box.innerHTML = `<div style="font-size:0.78rem; color:var(--muted);">Brak aktywnych zleceń.</div>`;
+        return;
+      }
+      const styles = {
+        todo: { label: "🔴 Do zrobienia", bg: "rgba(239,68,68,0.18)", border: "#ef4444", color: "#f87171" },
+        progress: { label: "🟡 W trakcie", bg: "rgba(245,158,11,0.18)", border: "#f59e0b", color: "#fbbf24" },
+        done: { label: "🟢 Zrobione", bg: "rgba(16,185,129,0.22)", border: "#10b981", color: "#34d399" }
+      };
+      box.innerHTML = pat.tasks.map(t => {
+        const s = styles[t.status] || styles.todo;
+        return `<div onclick="toggleMobileTask('${pat.id}', '${t.id}')" style="cursor:pointer; background:${s.bg}; border:1px solid ${s.border}; border-radius:8px; padding:9px 10px; display:flex; justify-content:space-between; align-items:center; gap:8px;"><div><strong style="color:#f8fafc; font-size:0.84rem;">${t.text}</strong></div><span style="color:${s.color}; font-weight:800; font-size:0.76rem; white-space:nowrap;">${s.label}</span></div>`;
+      }).join("");
+    }
+
+    async function toggleMobileTask(patId, taskId) {
+      mobState = await WardDB.load();
+      const pat = mobState.patients.find(p => p.id === patId);
+      if (!pat || !Array.isArray(pat.tasks)) return;
+      const task = pat.tasks.find(t => t.id === taskId);
+      if (!task) return;
+
+      const nextMap = { todo: "progress", progress: "done", done: "todo" };
+      const labelMap = { todo: "🔴 Do zrobienia", progress: "🟡 W trakcie", done: "🟢 Zrobione" };
+      task.status = nextMap[task.status] || "todo";
+      const stamp = nowStamp();
+      task.updatedBy = `${mobUser.name} (${stamp})`;
+
+      const msg = `📱 Przy łóżku [${task.text}] ➔ ${labelMap[task.status]}`;
+      pat.history.push({ date: stamp, type: "zlecenie", author: mobUser.name, comment: msg });
+      mobState.logs.unshift({ time: stamp, text: `${mobUser.name} (${pat.room}): ${msg}`, alert: false });
+
+      renderMobileTasks(pat);
+      await WardDB.save(mobState);
+      showSmartStatus(`✅ <strong>Zaktualizowano:</strong> ${task.text} ➔ <strong>${labelMap[task.status]}</strong>`, "#10b981");
+    }
+
+    async function sendVitals() {
+      mobState = await WardDB.load();
+      const id = document.getElementById("mob-patient").value;
+      const pat = mobState.patients.find(p => p.id === id);
+      if (!pat) return alert("Nie znaleziono pacjenta!");
+
+      const sys = parseInt(document.getElementById("in-sys").value, 10) || 0;
+      const dia = parseInt(document.getElementById("in-dia").value, 10) || 0;
+      const pulse = parseInt(document.getElementById("in-pulse").value, 10) || 0;
+      const temp = parseFloat(document.getElementById("in-temp").value) || 0;
+      const userComment = document.getElementById("in-comment").value.trim();
+      const hasVitals = sys > 0 || dia > 0 || pulse > 0 || temp > 0;
+      const stamp = nowStamp();
+
+      if (!hasVitals && !userComment) return alert("Wpisz parametry albo komentarz!");
+
+      const banner = document.getElementById("ai-feedback-banner");
+      banner.classList.remove("hidden");
+
+      if (!hasVitals && userComment) {
+        const logEntry = `[${stamp} — ${mobUser.name}]: ${userComment}`;
+        pat.generalNote = pat.generalNote ? `${pat.generalNote}\n${logEntry}` : logEntry;
+        pat.history.push({ date: stamp, type: "notatka", author: mobUser.name, comment: `📝 Notatka: ${userComment}` });
+        mobState.logs.unshift({ time: stamp, text: `📝 ${mobUser.name} (${pat.name}): ${userComment}`, alert: false });
+        await WardDB.save(mobState);
+        banner.style.borderLeftColor = "#0284c7";
+        banner.innerHTML = `<strong>📝 Dopisano do dziennika pobytu!</strong><br>${logEntry}`;
+        document.getElementById("in-comment").value = "";
+        await updateSelectedInfo();
+        return;
+      }
+
+      const parts = [];
+      if (sys > 0 && dia > 0) parts.push(`RR ${sys}/${dia} mmHg`);
+      if (pulse > 0) parts.push(`Puls ${pulse} bpm`);
+      if (temp > 0) parts.push(`Temp ${temp}°C`);
+      const isAlert = temp >= 38.0 || sys >= 150 || dia >= 95 || pulse >= 100;
+
+      pat.history.push({ date: stamp, type: "pomiar", sys, dia, pulse, temp, author: mobUser.name, comment: userComment || "✅ Parametry zapisane." });
+      mobState.logs.unshift({ time: stamp, text: `${mobUser.name} (${pat.name}): ${parts.join(", ")}`, alert: isAlert });
+
+      await WardDB.save(mobState);
+      banner.style.borderLeftColor = isAlert ? "var(--red)" : "var(--green)";
+      banner.innerHTML = `<strong>📡 Wysłano pomiar (${parts.join(", ")})!</strong>`;
+      document.getElementById("in-comment").value = "";
+      resetVitalsInputs();
+    }
+
+    function showSmartStatus(html, color = "#8b5cf6") {
+      const box = document.getElementById("smart-input-status");
+      if (!box) return;
+      box.classList.remove("hidden");
+      box.style.borderLeftColor = color;
+      box.innerHTML = html;
+    }
+
+    function saveGeminiKey() {
+      const val = document.getElementById("gemini-api-key").value.trim();
+      localStorage.setItem("apex_gemini_key", val);
+      showSmartStatus(val ? "✅ <strong>Zapisano klucz Vision AI!</strong>" : "ℹ️ Wyczyszczono klucz.", "#10b981");
+    }
+
+    function startVoiceDictation() {
+      const SpeechRec = window.SpeechRecognition || window.webkitSpeechRecognition;
+      if (!SpeechRec) return alert("Użyj Chrome na Androidzie lub Safari na iOS.");
+      const rec = new SpeechRec();
+      rec.lang = "pl-PL";
+      const btn = document.getElementById("btn-voice-input");
+      btn.textContent = "🔴 Słucham...";
+      rec.onresult = (ev) => {
+        const text = ev.results[0][0].transcript;
+        document.getElementById("in-comment").value = `🎙️ ${text}`;
+        showSmartStatus(`<strong>🎙️ Rozpoznano:</strong> „${text}”`, "#8b5cf6");
+      };
+      rec.onend = () => { btn.textContent = "🎙️ Dyktuj wpis"; };
+      rec.start();
+    }
+
+    async function simulateQrScan() {
+      const sel = document.getElementById("mob-patient");
+      if (sel && sel.options.length > 1) {
+        sel.selectedIndex = (sel.selectedIndex + 1) % sel.options.length;
+        await updateSelectedInfo();
+      }
+    }
+
+    async function scanDeviceScreen(input) {
+      input.value = "";
+      showSmartStatus("ℹ️ Wpisz odczyt z miernika lub użyj dyktowania głosowego.", "#0284c7");
+    }
+  </script>
+</body>
+</html>

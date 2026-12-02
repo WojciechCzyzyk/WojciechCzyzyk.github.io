@@ -229,3 +229,16 @@
  Wersja „Clean Code” (Gotowa do powtórzenia na głos):
 
 "First of all, a dynamic microphone with a moving-coil transducer has a cardioid pattern, which means it gathers sounds directly from the speaker rather than the whole room. Because of that, background noise is reduced and the signal-to-noise ratio (SNR) naturally improves. Moreover, this transducer has higher inertia, so it suppresses ambient noise even without acoustic treatment in the room. In the end, our microphone also has a built-in preamp to boost the weak signal and an ADC to convert it directly to digital. Does it sound clear and comprehensive to you?"
+
+---
+
+### Sesja #14 (02.12.2026) — Serverless MVP, Webhooks & Conditional Routing (`APEX Quiz`)
+* **Wynik KPI słownictwa:** 5 / 5 pojęć (**100%** — zaliczone wszystkie: `static hosting`, `asynchronous request`, `webhook`, `conditional routing`, `fallback / backup` + wzorcowe użycie łączników `First of all`, `As a result`, `In the end`).
+* **Pytanie rekrutacyjne:** *"You built an MVP for an educational quiz generator using a static frontend and an automated email workflow. How did you design the data flow to keep infrastructure costs at zero while ensuring reliable delivery?"*
+* **Wersja „Pro” (Do utrwalenia):**
+  > *"First of all, to launch the MVP with zero fixed infrastructure costs, I chose **static hosting** for the web form and a **webhook** on a free-tier Make server. When a user submits the form, an **asynchronous request** sends the payload to the webhook, where **conditional routing** splits the traffic into different paths. Finally, I implemented a **fallback** using a free Formspree endpoint to ensure a reliable **backup** for every submission. Does that make sense?"*
+* **Słownictwo i zwroty do utrwalenia (Feedback Loop):**
+  - `servers` — serwery (pisownia przez `v`, nie `w`)
+  - `transmission` — transmisja / przesył (pisownia przez podwójne `s`)
+  - `different paths` — różne ścieżki (przymiotnik w angielskim nie ma liczby mnogiej bez `-s`)
+  - `free-tier` — darmowy plan / poziom usługi w chmurze (zamiast *free cost*)

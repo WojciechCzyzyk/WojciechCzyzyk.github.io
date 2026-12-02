@@ -928,14 +928,17 @@ function generatePatientDayReport() {
   const eventsRows = events.map(e => `<li><strong>${e.date}</strong> (${e.author}): ${e.comment}</li>`).join("")
     || `<li style="color:var(--muted);">Brak dodatkowych zdarzeń.</li>`;
 
-  document.getElementById("report-content").innerHTML =
-<div style="border-bottom:1px solid var(--border); padding-bottom:10px; margin-bottom:14px;"><strong style="font-size:1.05rem; color:var(--accent);">📄 RAPORT DNIA PACJENTA — HEMATOLOGIA (${nowStamp()})</strong><br><div style="margin-top:4px; font-size:0.86rem;">Pacjent: <strong>${pat.name}</strong> • Lokalizacja: <strong>${pat.room} / ${pat.bed}</strong><br>Sporządził: <strong style="color:var(--green);">${currentUser.name}</strong></div></div> +
-<div style="background:rgba(2,132,199,0.12); border:1px solid #0284c7; border-radius:10px; padding:12px; margin-bottom:10px;"><strong style="color:#38bdf8;">💧 Dobowy Bilans Płynów Doustnych (${today}):</strong><div style="margin:6px 0; font-size:0.88rem;">🥤 Wypite doustnie (IN): <strong>${fb.totalIn} ml</strong> &nbsp;|&nbsp; 🚽 Diureza (OUT): <strong>${fb.outUrine} ml</strong> &nbsp;|&nbsp; ⚖️ Bilans: <strong>${sign}${fb.balance} ml</strong></div><ul style="margin:4px 0 0 18px; font-size:0.82rem;">${fluidRows}</ul></div> +
-<div style="background:var(--card); border:1px solid var(--border); border-radius:10px; padding:12px; margin-bottom:10px;"><strong style="color:#fbbf24;">📌 Leki i Zlecenia:</strong><ul style="margin:6px 0 0 18px; font-size:0.83rem;">${tasksRows}</ul></div> +
-<div style="background:var(--card); border:1px solid var(--border); border-radius:10px; padding:12px; margin-bottom:10px;"><strong style="color:#38bdf8;">💓 Pomiary parametrów życiowych:</strong><ul style="margin:6px 0 0 18px; font-size:0.83rem;">${vitalsRows}</ul></div> +
-<div style="background:var(--card); border:1px solid var(--border); border-radius:10px; padding:12px;"><strong style="color:var(--green);">🕒 Przebieg pobytu i uwagi:</strong><ul style="margin:6px 0 0 18px; font-size:0.83rem;">${eventsRows}</ul></div>;
-document.getElementById("report-modal").classList.remove("hidden");
+    document.getElementById("report-content").innerHTML =
+    `<div style="border-bottom:1px solid var(--border); padding-bottom:10px; margin-bottom:14px;"><strong style="font-size:1.05rem; color:var(--accent);">📄 RAPORT DNIA PACJENTA — HEMATOLOGIA (${nowStamp()})</strong><br><div style="margin-top:4px; font-size:0.86rem;">Pacjent: <strong>${pat.name}</strong> • Lokalizacja: <strong>${pat.room} / ${pat.bed}</strong><br>Sporządził: <strong style="color:var(--green);">${currentUser.name}</strong></div></div>` +
+    `<div style="background:rgba(2,132,199,0.12); border:1px solid #0284c7; border-radius:10px; padding:12px; margin-bottom:10px;"><strong style="color:#38bdf8;">💧 Dobowy Bilans Płynów Doustnych (${today}):</strong><div style="margin:6px 0; font-size:0.88rem;">🥤 Wypite doustnie (IN): <strong>${fb.totalIn} ml</strong> &nbsp;|&nbsp; 🚽 Diureza (OUT): <strong>${fb.outUrine} ml</strong> &nbsp;|&nbsp; ⚖️ Bilans: <strong>${sign}${fb.balance} ml</strong></div><ul style="margin:4px 0 0 18px; font-size:0.82rem;">${fluidRows}</ul></div>` +
+    `<div style="background:var(--card); border:1px solid var(--border); border-radius:10px; padding:12px; margin-bottom:10px;"><strong style="color:#fbbf24;">📌 Leki i Zlecenia:</strong><ul style="margin:6px 0 0 18px; font-size:0.83rem;">${tasksRows}</ul></div>` +
+    `<div style="background:var(--card); border:1px solid var(--border); border-radius:10px; padding:12px; margin-bottom:10px;"><strong style="color:#38bdf8;">💓 Pomiary parametrów życiowych:</strong><ul style="margin:6px 0 0 18px; font-size:0.83rem;">${vitalsRows}</ul></div>` +
+    `<div style="background:var(--card); border:1px solid var(--border); border-radius:10px; padding:12px;"><strong style="color:var(--green);">🕒 Przebieg pobytu i uwagi:</strong><ul style="margin:6px 0 0 18px; font-size:0.83rem;">${eventsRows}</ul></div>`;
+
+  document.getElementById("report-modal").classList.remove("hidden");
 }
+
 function generateDailyWardReport() {
-generateShiftReport();
+  generateShiftReport();
 }
+

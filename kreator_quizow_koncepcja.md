@@ -55,3 +55,13 @@ Większość dostępnych narzędzi (Quizizz, Kahoot, Wordwall) jest projektowana
 * **Front-End & Silnik Quizu:** Rozszerzenie obecnego deterministycznego silnika `quiz_silnik.js` + generator czystego widoku do druku A4 (`@media print` / PDF).
 * **Backend & Automatyzacja:** Lekki potok API (Webhook / serverless + model wizyjny AI zwracający ustrukturyzowany obiekt `JSON` z pytaniami i wyjaśnieniami).
 * **Płatności i Subskrypcje:** Integracja ze **Stripe** (automatyczna obsługa BLIK/kart, subskrypcji i faktur bez ręcznego księgowania).
+
+## 6. Docelowa Architektura Konta Użytkownika (Faza 2 — Prywatny Hub Ucznia)
+
+Zamiast generować setki statycznych plików HTML, system działa w lekkim modelu **Multi-Tenant Hub** opartym na darmowym stosie chmurowym **Google Firebase** (sprawdzonym w *Smart Ward Board*):
+
+1. **Logowanie bez tarcia (`Firebase Authentication`):** Rodzic loguje się jednym kliknięciem przez konto Google lub link e-mail (brak konieczności zapamiętywania haseł).
+2. **Baza Quizów w Chmurze (`Cloud Firestore`):** Każdy utworzony przez AI pakiet (pytania JSON, wyjaśnienia, dane do ściągawki PDF A4) zapisywany jest jako lekki dokument przypisany do konta rodzica.
+3. **Pulpit Ucznia (`dashboard.html` + `player.html?id=...`):**
+   * Po zalogowaniu rodzic/uczeń widzi własną, prywatną listę kafelków ze wszystkimi utworzonymi quizami i kartami PDF (na wzór *Centrum Quizów Baty*) wraz ze statusem postępu.
+   * Jeden uniwersalny odtwarzacz (`player.html`) uruchamia wybrany quiz po identyfikatorze, umożliwiając udostępnienie dziecku bezpośredniego linku na telefon bez konieczności logowania się na urządzeniu dziecka.

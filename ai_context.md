@@ -2039,3 +2039,23 @@ Status Pacjenta
    * Zwalidowano rynkowo (po rozmowie z sąsiadem) i uruchomiono produkcyjnie repozytorium **`WojciechCzyzyk/apex-quiz`** (`https://github.io` — pliki `index.html`, `style.css`, `app.js` + dokument koncepcyjny `kreator_quizow_koncepcja.md` + wpis w głównym portfolio `index.html` i `mapa_projektow.md`).
    * **Automatyzacja `Make.com` + `Gmail` (`0 errors, 0 warnings`):** Skonfigurowano 3. gałąź na Routerze (`{{1.projekt}} = APEX_Quiz_Kreator`) z szeregowym wysyłaniem dwóch e-maili (powiadomienie o zamówieniu do Wojciecha oraz automatyczne potwierdzenie z instrukcją dosłania zdjęć podręcznika do rodzica) oraz przycisk Live Demo kierujący do Centrum Quizów Baty (`bartekczyzyk.github.io/quizy/index.html`).
    * **Docelowa architektura Fazy 2:** Konto użytkownika (`Firebase Auth`) + baza danych quizów JSON (`Cloud Firestore`) + prywatny „Pulpit Ucznia” (`dashboard.html`) z listą kafelków wszystkich utworzonych quizów i ściągawek PDF na wzór podstrony quizów Baty.
+
+---
+
+### 📅 02.12.2026 (Środa) — Oddział Hematologii (Wałbrzych, Dzień 1 CHT) + Wdrożenie Fazy 2 `APEX Quiz` + `Hematologia Ward Board` (`hematologia-iot/`)
+* **Kontekst medyczny (Oddział Hematologii, Sala 9 / Łóżko 1):**
+  - Rano wykonano punkcję lędźwiową i podano chemioterapię dokanałową (odpoczynek na płasko bez podnoszenia głowy), następnie ok. godz. 13:00 wystartował wlew chemioterapii dożylnej przez wkłucie centralne `CVC` (do potwierdzenia dokładne nazwy substancji na obchodzie lekarskim), po czym podłączono nawadniającą „płuczkę”.
+  - Obowiązuje ścisłe nawadnianie doustne, kontrola dobowego bilansu płynów (`IN / OUT`) oraz bezwzględna pionizacja w sztywnym gorsecie ortopedycznym (`Th6–Th8`).
+* **Formalności ZUS i finanse rodzinne:**
+  - **PUE ZUS (`POG` z konta Natalii):** Wysłano oficjalne oświadczenie o braku aktywnego zatrudnienia i wynagrodzenia, zakończeniu świadczenia rehabilitacyjnego z dniem `31.08.2026`, oczekiwaniu na decyzję w sprawie wniosku o rentę z `17.08.2026` oraz sprawowaniu opieki nad córką Aleksandrą (ur. `18.10.2022`) w związku z hospitalizacją ojca (do wniosku o zasiłek opiekuńczy `Z-15A`).
+  - **Świadczenie Cardif Polska (`22 537,76 zł`):** Środki wpłynęły bezpośrednio na rachunek osobisty (wypłata kulancyjna, wolna od podatku PIT). Przeliczono wariant nadpłaty kredytu hipotecznego w BNP Paribas (`623 462,76 zł`, oprocentowanie `6,21%`, `284` raty do `15.08.2050` — pełna nadpłata obniżyłaby kapitał do `600 925,00 zł`, ratę o `-151,64 zł/mies.` i dała `20 528,63 zł` oszczędności odsetkowych), ale podjęto decyzję o **utrzymaniu pełnych `22 537,76 zł` jako płynnej poduszki bezpieczeństwa rodziny** na czas cyklu chemioterapii (powrót do decyzji po wypisie ze szpitala).
+* **Wdrożenie produkcyjne Fazy 2 `APEX Quiz` (`WojciechCzyzyk/apex-quiz`):**
+  - Zbudowano i przetestowano na żywo kompletny stos bezserwerowy Fazy 2: `firebase-config.js` (projekt `apex-quiz-app`, SDK `13.4.0`), `dashboard.html`, `dashboard.css` (Dark Mode + arkusz wydruku A4 `@media print`) oraz `dashboard.js` (`Firebase Auth` Google/E-mail + `Cloud Firestore` z izolacją kont po `ownerUid`).
+  - Dodano przycisk **`👤 Mój Pulpit`** na głównej stronie `index.html` — logowanie Google, zapis przykładowego quizu w chmurze, odtwarzacz pytań i druk ściągawki PDF działają produkcyjnie (`0 errors, 0 warnings`).
+* **Nowa aplikacja kliniczna: `Hematologia Ward Board` (`WojciechCzyzyk.github.io/hematologia-iot/`):**
+  - Sklonowano `dyzurka-iot/` do izolowanego katalogu `hematologia-iot/` (`style.css`, `db.js`, `index.html`, `app.js`, `telefon.html`) z osobnym węzłem Realtime Database **`/hemaData.json`** i topologią 9 sal (**`Sale 1–8` na 2 łóżka + `Sala 9` na 3 łóżka**).
+  - Wdrożono moduł **Dobowego Bilansu Płynów Doustnych (`IN / OUT`)** z szybkimi przyciskami pod standardowy szpitalny kubek **`200 ml`** (`💧 Woda`, `🍵 Herbata`, `🧃 Sok`, `🍒 Kompot`, `☕ Kawa`), **`250 ml`** (`🥣 Zupa`) oraz **`300 ml`** (`🚽 Diureza OUT`), z podsumowaniem na żywo w Raporcie Dnia na obchód.
+* **Tech English & Projekty Rodzinne (Krzysiu i Bato):**
+  - **Tech English — Sesja #14:** Wynik KPI **`5 / 5 (100%)`** (architektura *Serverless MVP, Webhooks & Conditional Routing*), wpis dopisany do `tech_english_log.md`.
+  - **Strona Krzysia (`krzys/sekcje/aktualnosci.html`):** Wygenerowano nową ilustrację (`Ys` głaszczący śpiącego `Bananka` na czarnym fotelu z niebieską piłeczką) i przygotowano kafelek HTML (`+120 XP`).
+  - **Awatar Bata:** Wygenerowano 3 świąteczne przymiarki dla Bata (sweter Minecraft, sweter w pierniczki i pady dopasowany 1:1 do rzeczywistego swetra, zielona koszulka *Merry Christmas and Happy New Game!*).

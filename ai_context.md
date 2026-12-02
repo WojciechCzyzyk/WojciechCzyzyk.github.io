@@ -2018,3 +2018,24 @@ Status Pacjenta
 3. **Status Pacjenta (Wałbrzych — 22:25):**
    * Po wieczornej rozmowie na korytarzu ze znajomymi pacjentami powrót do łóżka na płasko w celu regeneracji szyi po wkłuciu centralnym i odcinka `Th6–Th8` przed jutrzejszym startem 5-dniowej chemioterapii o godz. `8:00`.
 
+#### 📅 Wpis: 01–02.12.2026 (Wałbrzych — Wkłucie Centralne CVC, Plan 5-Dniowej Chemioterapii, Formalności NFZ/ZUS, Ekosystem Rodzinny & Uruchomienie MVP `APEX Quiz`)
+
+1. **Status Medyczny & Plan Leczenia (Oddział Hematologii w Wałbrzychu):**
+   * Przyjęcie na oddział (`01.12.2026`) z zachowanym dobrym stanem ogólnym; poprawa czucia w nogach po odciążaniu odcinka `Th6–Th8` na płasko, całkowite ustąpienie czkawki posterydowej oraz zabezpieczenie kanałowe górnej czwórki opatrunkiem z wodorotlenku wapnia.
+   * **Wkłucie centralne (CVC):** Wieczorem `01.12.2026` założono na sali operacyjnej wkłucie centralne na szyi (przejściowe rozpieranie i podrażnienie w szyi po ustąpieniu znieczulenia miejscowego).
+   * **Plan leczenia:** Wdrożony zostaje **5-dniowy cykl chemioterapii systemowej** (start **środa `02.12.2026` o godz. `8:00`**, wlewy do ok. `16:00` z 2-godzinną przerwą), a następnie około **miesięczny pobyt szpitalny na regenerację parametrów krwi**.
+
+2. **Zamknięcie Spraw Administracyjnych, Podatkowych i Urzędowych (`0 errors, 0 warnings`):**
+   * **Gabinet Stomatologiczny Mamy (`mMedica` / `KSeF`):** Zdiagnozowano i naprawiono pomieszanie pary certyfikatów (`Typ I` online vs `Typ II` offline) na nowym laptopie Dell Latitude 7430; system w pełni sprawny.
+   * **ZUS DRA Natalki za listopad 2026:** Wysłane w pełnej wysokości zgodnie z ustaloną kolejnością (płatność standardowego DRA do `21.12.2026`; korekta obniżająca składki po wpływie zasiłku opiekuńczego z ZUS). W puli na 2026 r. pozostało **20 dni** zasiłku opiekuńczego `Z-15A` do wykorzystania za okres `01.12–20.12.2026` (od `01.01.2027` otwiera się nowa pula 60 dni).
+   * **Wniosek o rentę ZUS (komisja zaoczna `13.12.2026`):** Wysłano elektronicznie przez **eZUS (`POG`)** komplet najnowszych kart informacyjnych (`Th6–Th8` X i XI 2026, wynik patomorfologiczny `C92.3`, radioterapia `23–24.11.2026`) wraz z informacją o rozpoczęciu chemioterapii szpitalnej od `01.12.2026`.
+
+3. **Spójna Architektura Cyfrowego Ekosystemu Rodzinnego (`BartekCzyzyk.github.io`, `krzys/`, `ola/`):**
+   * Na stronie głównej Baty (`BartekCzyzyk.github.io/index.html`) wdrożono sekcję **„Nasza Rodzinna Ekipa R&D”** (`www/ekipa_rd.jpg`) z bezpośrednimi linkami do Taty, Krzysia i Olusi (zaplanowana przyszła refaktoryzacja strony Baty na architekturę modularną `data-plik`). Bata rozdał też na świetlicy szkolnej ponad **30 wizytówek** Akademii APEX (odnotowano również atut lokalny: coroczną rotację 3–5 nowych klas w SP nr 2 oraz zaufanych przedstawicieli w największej szkole w Jeleniej Górze — SP nr 11).
+   * W strefie Ys (`WojciechCzyzyk.github.io/krzys/`) wdrożono moduły `sekcje/aktualnosci.html` (wpis i ilustracja `sekcje/terapia_qa_ys.jpg` — „Terapia Grą: Testy Obciążeniowe z Łóżka” na lekki stan podgorączkowy Krzysia), `sekcje/rodzina.html` oraz uporządkowaną `sekcje/stopka.html`.
+   * W strefie Olusi (`ola/sekcje/powitanie.html`) powiększono nagłówkową pigułkę roli (`font-size: 2.5rem`).
+
+4. **Nowy Produkt SaaS & Wdrożenie Produkcyjne MVP (`WojciechCzyzyk/apex-quiz`):**
+   * Zwalidowano rynkowo (po rozmowie z sąsiadem) i uruchomiono produkcyjnie repozytorium **`WojciechCzyzyk/apex-quiz`** (`https://github.io` — pliki `index.html`, `style.css`, `app.js` + dokument koncepcyjny `kreator_quizow_koncepcja.md` + wpis w głównym portfolio `index.html` i `mapa_projektow.md`).
+   * **Automatyzacja `Make.com` + `Gmail` (`0 errors, 0 warnings`):** Skonfigurowano 3. gałąź na Routerze (`{{1.projekt}} = APEX_Quiz_Kreator`) z szeregowym wysyłaniem dwóch e-maili (powiadomienie o zamówieniu do Wojciecha oraz automatyczne potwierdzenie z instrukcją dosłania zdjęć podręcznika do rodzica) oraz przycisk Live Demo kierujący do Centrum Quizów Baty (`bartekczyzyk.github.io/quizy/index.html`).
+   * **Docelowa architektura Fazy 2:** Konto użytkownika (`Firebase Auth`) + baza danych quizów JSON (`Cloud Firestore`) + prywatny „Pulpit Ucznia” (`dashboard.html`) z listą kafelków wszystkich utworzonych quizów i ściągawek PDF na wzór podstrony quizów Baty.

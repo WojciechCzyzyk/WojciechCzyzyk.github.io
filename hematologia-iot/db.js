@@ -1,5 +1,5 @@
 // === UNIWERSALNY ADAPTER BAZY DANYCH (hematologia-iot/db.js) ===
-const FIREBASE_URL = "https://firebasedatabase.app";
+const FIREBASE_URL = "https://apex-dyzurka-demo-default-rtdb.europe-west1.firebasedatabase.app";
 
 const USERS = {
   "lekarz":  { pin: "1111", name: "Lek. Prowadzący", role: "lekarz", label: "Lekarz Hematolog" },

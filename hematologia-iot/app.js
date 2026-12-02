@@ -436,11 +436,23 @@ function renderChart(pat) {
   const pulsePts = pts.filter(p => Number(p.pulse) > 0).map((p, i) => `${pad + i * xStep},${getY(p.pulse)}`).join(" ");
 
   const labels = pts.map((p, i) => `<text x="${pad + i * xStep}" y="${h - 8}" fill="#94a3b8" font-size="10" text-anchor="middle">${p.date}</text>`).join("");
+
+
   const dots = pts.map((p, i) => `
-${p.sys}
-${p.dia}
-`).join("");
-canvas.outerHTML = <svg id="vitalsChart" viewBox="0 0 ${w} ${h}" style="width:100%; height:auto; display:block;"> <line x1="${pad}" y1="${getY(140)}" x2="${w - pad}" y2="${getY(140)}" stroke="#ef4444" stroke-dasharray="4" stroke-opacity="0.4"/> <polyline fill="none" stroke="#ef4444" stroke-width="2.5" points="${sysPts}"/> <polyline fill="none" stroke="#38bdf8" stroke-width="2.5" points="${diaPts}"/> ${pulsePts ? : ""} ${dots}${labels} </svg> <div style="font-size:0.75rem; color:var(--muted); margin-top:4px;">🔴 SYS (mmHg) &nbsp;|&nbsp; 🔵 DIA (mmHg) &nbsp;|&nbsp; 🟢 Puls (bpm) &nbsp;|&nbsp; Linia: próg 140 mmHg</div>;
+    <circle cx="${pad + i * xStep}" cy="${getY(p.sys)}" r="4" fill="#ef4444"/><text x="${pad + i * xStep}" y="${getY(p.sys) - 7}" fill="#ef4444" font-size="10" text-anchor="middle">${p.sys}</text>
+    <circle cx="${pad + i * xStep}" cy="${getY(p.dia)}" r="4" fill="#38bdf8"/><text x="${pad + i * xStep}" y="${getY(p.dia) + 14}" fill="#38bdf8" font-size="10" text-anchor="middle">${p.dia}</text>
+  `).join("");
+  <!---------------------------------------->
+  
+ canvas.outerHTML = `
+    <svg id="vitalsChart" viewBox="0 0 ${w} ${h}" style="width:100%; height:auto; display:block;">
+      <line x1="${pad}" y1="${getY(140)}" x2="${w - pad}" y2="${getY(140)}" stroke="#ef4444" stroke-dasharray="4" stroke-opacity="0.4"/>
+      <polyline fill="none" stroke="#ef4444" stroke-width="2.5" points="${sysPts}"/>
+      <polyline fill="none" stroke="#38bdf8" stroke-width="2.5" points="${diaPts}"/>
+      ${pulsePts ? `<polyline fill="none" stroke="#10b981" stroke-width="2" stroke-dasharray="3" points="${pulsePts}"/>` : ""}
+      ${dots}${labels}
+    </svg>
+    <div style="font-size:0.75rem; color:var(--muted); margin-top:4px;">🔴 SYS (mmHg) &nbsp;|&nbsp; 🔵 DIA (mmHg) &nbsp;|&nbsp; 🟢 Puls (bpm) &nbsp;|&nbsp; Linia: próg 140 mmHg</div>`;
 }
 let selectedShiftTeam = new Set();
 

@@ -200,7 +200,7 @@
       const pat = mobState.patients.find(p => p.id === id);
       if (!pat) return;
       resetVitalsInputs();
-      const fb = calcFluidBalance(pat, todayPrefix());
+      calcFluidBalance(pat);
       document.getElementById("mob-fluid-badge").textContent = `IN: ${fb.totalIn} ml | OUT: ${fb.outUrine} ml`;
       const notePreview = pat.generalNote ? `<br><strong>Opis:</strong> <em>${pat.generalNote.slice(-110)}</em>` : "";
       document.getElementById("mob-pat-info").innerHTML = `<strong>Opaska:</strong> ${pat.qr} • <strong>Zalecenie:</strong> ${pat.alertNote || "brak"}<br><strong>Leki:</strong> ${pat.medications || "brak"}${notePreview}`;

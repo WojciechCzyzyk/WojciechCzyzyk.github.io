@@ -542,7 +542,7 @@ function generateShiftReport() {
 
   const cardsHtml = wardState.patients.map(p => {
     const v = getLatestNonZeroVitals(p.history);
-    const fb = calcFluidBalance(p, today);
+    const fb = calcFluidBalance(p);
     const isAlert = v && (v.temp >= 38 || v.sys >= 150 || v.dia >= 95);
     const vitalsStr = v ? `${formatVitalsLine(v)} (${v.date})` : "Brak pomiarów na dyżurze";
     const sign = fb.balance > 0 ? "+" : "";

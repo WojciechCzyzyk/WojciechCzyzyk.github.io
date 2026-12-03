@@ -221,7 +221,7 @@
       mobState.logs.unshift({ time: stamp, text: `${pat.name} (${pat.room}): ${tag}`, alert: false });
 
       await WardDB.save(mobState);
-      const fb = calcFluidBalance(pat, todayPrefix());
+      const fb = calcFluidBalance(pat);
       document.getElementById("mob-fluid-badge").textContent = `IN: ${fb.totalIn} ml | OUT: ${fb.outUrine} ml`;
       showSmartStatus(`✅ <strong>Zapisano płyny:</strong> ${tag} (Dziś IN: ${fb.totalIn} ml)`, "#10b981");
     }

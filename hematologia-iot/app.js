@@ -234,32 +234,32 @@ await refreshBoard();
 }
 
 // === MODUŁ BILANSU PŁYNÓW DOUSTNYCH (IN / OUT) ===
+// === MODUŁ BILANSU PŁYNÓW (IN / OUT) — OKRES ZMIANOWY ===
 function renderFluidPanel(pat) {
-  const today = todayPrefix();
-  const fb = calcFluidBalance(pat, today);
+  const fb = calcFluidBalance(pat);
   const badge = document.getElementById("fluid-balance-badge");
   const sign = fb.balance > 0 ? "+" : "";
-  badge.textContent = `Bilans dziś (${today}): ${sign}${fb.balance} ml`;
+  badge.textContent = `Bilans (od ${fb.periodStart}): ${sign}${fb.balance} ml`;
   badge.style.borderColor = fb.totalIn >= 2000 ? "#10b981" : "#38bdf8";
   badge.style.color = fb.totalIn >= 2000 ? "#34d399" : "#38bdf8";
 
   document.getElementById("fluid-summary-cards").innerHTML = `
     <div style="background:#0b1120; border:1px solid var(--border); border-radius:8px; padding:8px 10px;">
-      <div style="font-size:0.72rem; color:var(--muted);">🥤 Wypite doustnie dziś (IN)</div>
+      <div style="font-size:0.72rem; color:var(--muted);">🥤 Przyjęte w okresie (IN)</div>
       <strong style="font-size:1.05rem; color:#38bdf8;">${fb.totalIn} ml</strong>
     </div>
     <div style="background:#0b1120; border:1px solid var(--border); border-radius:8px; padding:8px 10px;">
-      <div style="font-size:0.72rem; color:var(--muted);">🚽 Diureza dziś (OUT)</div>
+      <div style="font-size:0.72rem; color:var(--muted);">🚽 Diureza w okresie (OUT)</div>
       <strong style="font-size:1.05rem; color:#fbbf24;">${fb.outUrine} ml</strong>
     </div>
     <div style="background:#0b1120; border:1px solid var(--border); border-radius:8px; padding:8px 10px;">
-      <div style="font-size:0.72rem; color:var(--muted);">⚖️ Bilans dobowy (IN - OUT)</div>
+      <div style="font-size:0.72rem; color:var(--muted);">⚖️ Bilans okresu (IN - OUT)</div>
       <strong style="font-size:1.05rem; color:#34d399;">${sign}${fb.balance} ml</strong>
     </div>`;
 
   const listEl = document.getElementById("fluid-entries-list");
   if (!fb.entries.length) {
-    listEl.innerHTML = `<div style="font-size:0.78rem; color:var(--muted);">Brak wpisów płynów w dniu dzisiejszym (${today}).</div>`;
+    listEl.innerHTML = `<div style="font-size:0.78rem; color:var(--muted);">Brak wpisów płynów w bieżącym okresie (start: ${fb.periodStart}).</div>`;
     return;
   }
 
@@ -277,6 +277,55 @@ function renderFluidPanel(pat) {
       </div>`;
   }).join("");
 }
+
+async function closeFluidPeriod() {
+  const pat = wardState.patients.find(p => p.id === activePatientId);
+  if (!pat) return;
+  const fb = calcFluidBalance(pat);
+  const stamp = nowStamp();
+  const sign = fb.balance > 0 ? "+" : "";
+
+  const confirmMsg =
+    `Czy zakończyć i podsumować bieżący okres bilansu płynów dla ${pat.name}?\n\n` +
+    `📅 Okres: od ${fb.periodStart} do ${stamp}\n` +
+    `🥤 Przyjęte (IN): ${fb.totalIn} ml (doustnie: ${fb.inOral} ml, i.v.: ${fb.inIv} ml)\n` +
+    `🚽 Diureza (OUT): ${fb.outUrine} ml\n` +
+    `⚖️ Bilans netto: ${sign}${fb.balance} ml\n\n` +
+    `Po potwierdzeniu podsumowanie trafi do logu oraz raportu dnia, a licznik rozpocznie nowy okres od ${stamp}.`;
+
+  if (!confirm(confirmMsg)) return;
+
+  const summaryLine = `⚖️ ZAMKNIĘCIE BILANSU (${fb.periodStart} ➔ ${stamp}): IN ${fb.totalIn} ml | OUT ${fb.outUrine} ml | Bilans: ${sign}${fb.balance} ml`;
+
+  pat.history.push({
+    date: stamp,
+    type: "bilans_zamkniety",
+    author: currentUser.name,
+    comment: summaryLine,
+    summaryData: {
+      from: fb.periodStart,
+      to: stamp,
+      totalIn: fb.totalIn,
+      outUrine: fb.outUrine,
+      balance: fb.balance
+    }
+  });
+
+  wardState.logs.unshift({
+    time: stamp,
+    text: `${pat.name} (${pat.room}): ${summaryLine} [Nowy okres od ${stamp}]`,
+    alert: false
+  });
+
+  pat.fluids = [];
+  pat.fluidPeriodStart = stamp;
+
+  await WardDB.save(wardState);
+  openPatientModal(pat.id);
+  renderRooms();
+  renderLogs();
+}
+
 
 async function quickAddFluid(kind, ml, label) {
   const pat = wardState.patients.find(p => p.id === activePatientId);

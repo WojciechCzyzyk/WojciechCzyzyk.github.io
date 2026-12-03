@@ -242,3 +242,16 @@
   - `transmission` — transmisja / przesył (pisownia przez podwójne `s`)
   - `different paths` — różne ścieżki (przymiotnik w angielskim nie ma liczby mnogiej bez `-s`)
   - `free-tier` — darmowy plan / poziom usługi w chmurze (zamiast *free cost*)
+
+---
+
+### Sesja #15 (03.12.2026) — SaaS Architecture, Seamless Onboarding & State Persistence (`APEX Quiz`)
+* **Wynik KPI słownictwa:** 5 / 5 pojęć (**100%** — zaliczone wszystkie: `sessionStorage / localStorage`, `seamless onboarding`, `persist`, `paywall / tier`, `client-side vs database-backed` + wzorcowe użycie łączników `First of all`, `Moreover`, `As a result`, `In the end`, `Does that make sense?`).
+* **Pytanie rekrutacyjne:** *"In your APEX Quiz app, a guest user can generate and play a quiz immediately without logging in, and then keep it permanently after signing in with Google. How did you design that seamless transition, and how do you enforce usage limits between free and PRO tiers?"*
+* **Wersja „Pro” (Do utrwalenia):**
+  > *"First of all, we encourage users to try our application in the simplest way, so they don't leave our site. Once they generate a quiz on the **client-side**, it is temporarily saved in **`sessionStorage`** and **`localStorage`** as part of a **seamless onboarding** flow. Small, easy steps do not discourage users from going further. Moreover, right after generating the test, we encourage them to create an account and **sign in**. As a result, we **persist** the quiz data to a **database-backed** profile. In the end, we guide the user to a **paywall** based on their **tier**. Does that make sense?"*
+* **Słownictwo i zwroty do utrwalenia (Feedback Loop):**
+  - `sign in` — zalogować się (pisownia przez `g`: *sign*, nie *sing* = śpiewać)
+  - `database` — baza danych (pisownia łącznie, nie *data base*)
+  - `application` / `saved` / `As a result` — pisownia (*application*, *saved*, *result*)
+  - `they / them / their` — naturalny zaimek dla pojedynczego użytkownika zamiast ciężkiego *he/she* i *him/his*

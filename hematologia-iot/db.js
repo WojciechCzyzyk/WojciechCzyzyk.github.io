@@ -43,21 +43,22 @@ const DEFAULT_PATIENTS = [
   }
 ];
 
-function calcFluidBalance(pat, dayPrefix = null) {
+function calcFluidBalance(pat) {
   const list = Array.isArray(pat.fluids) ? pat.fluids : [];
-  const filtered = dayPrefix ? list.filter(f => (f.date || "").startsWith(dayPrefix)) : list;
   let inIv = 0;
   let inOral = 0;
   let outUrine = 0;
-  filtered.forEach(f => {
+  list.forEach(f => {
     const ml = Number(f.ml) || 0;
     if (f.kind === "in_iv") inIv += ml;
     else if (f.kind === "in_oral") inOral += ml;
     else if (f.kind === "out") outUrine += ml;
   });
   const totalIn = inIv + inOral;
-  return { inIv, inOral, totalIn, outUrine, balance: totalIn - outUrine, entries: filtered };
+  const periodStart = pat.fluidPeriodStart || (list[0] ? list[0].date : "początku pobytu");
+  return { inIv, inOral, totalIn, outUrine, balance: totalIn - outUrine, entries: list, periodStart };
 }
+
 
 const WardDB = {
   getDefaultData() {

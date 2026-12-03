@@ -564,7 +564,7 @@ function generateShiftReport() {
           <span style="font-weight:700; color:${isAlert ? "var(--red)" : "var(--green)"};">${isAlert ? "⚠️ PILNA OBSERWACJA" : "✅ Stan stabilny"}</span>
         </div>
         <div style="font-size:0.82rem; margin-bottom:6px;"><strong>Ostatnie parametry:</strong> ${vitalsStr} ${p.alertNote ? `| <span style="color:#fbbf24;">⚠️ ${p.alertNote}</span>` : ""}</div>
-        <div style="font-size:0.82rem; margin-bottom:8px; color:#38bdf8;"><strong>💧 Bilans płynów dziś (${today}):</strong> Wypite IN: <strong>${fb.totalIn} ml</strong> | Diureza OUT: <strong>${fb.outUrine} ml</strong> | Bilans: <strong>${sign}${fb.balance} ml</strong></div>
+        <div style="font-size:0.82rem; margin-bottom:8px; color:#38bdf8;"><strong>💧 Bilans płynów (od ${fb.periodStart}):</strong> Wypite IN: <strong>${fb.totalIn} ml</strong> | Diureza OUT: <strong>${fb.outUrine} ml</strong> | Bilans: <strong>${sign}${fb.balance} ml</strong></div>
         <div style="display:grid; grid-template-columns: 1fr 1fr; gap:12px;">
           <div>
             <strong style="color:var(--green); font-size:0.82rem;">✅ CO ZROBIONO NA DYŻURZE:</strong>

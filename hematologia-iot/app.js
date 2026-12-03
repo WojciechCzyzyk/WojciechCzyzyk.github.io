@@ -176,8 +176,8 @@ function renderRooms() {
             <div class="vital-item"><div class="vital-num">${v.pulse > 0 ? v.pulse : "—"}</div><div class="vital-lbl">Puls</div></div>
             <div class="vital-item"><div class="vital-num">${v.temp > 0 ? `${v.temp}°` : "—"}</div><div class="vital-lbl">Temp</div></div>
           </div>` : `<div style="font-size:0.75rem; color:var(--muted);">Brak pomiarów RR/Temp</div>`}
-          <div style="font-size:0.74rem; background:#0b1120; border:1px solid #0284c7; border-radius:5px; padding:4px 6px; margin-top:4px; color:#38bdf8; display:flex; justify-content:space-between;">
-            <span>🥤 Wypite dziś: <strong>${fb.totalIn} ml</strong></span>
+         <div style="font-size:0.74rem; background:#0b1120; border:1px solid #0284c7; border-radius:5px; padding:4px 6px; margin-top:4px; color:#38bdf8; display:flex; justify-content:space-between;">
+            <span>🥤 IN (od ${fb.periodStart}): <strong>${fb.totalIn} ml</strong></span>
             <span>🚽 Out: <strong>${fb.outUrine} ml</strong></span>
           </div>
           ${p.alertNote ? `<div class="note-box">${p.alertNote}</div>` : ""}

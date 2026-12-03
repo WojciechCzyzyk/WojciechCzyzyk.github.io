@@ -164,7 +164,7 @@ function renderRooms() {
 
     const cards = pats.map(p => {
       const v = getLatestNonZeroVitals(p.history);
-      const fb = calcFluidBalance(p, today);
+      const fb = calcFluidBalance(p);
       const st = !v ? "" : (v.temp >= 38 || v.sys >= 150 || v.dia >= 95 || v.pulse >= 100) ? "status-alert" : (v.temp >= 37.3 || v.sys >= 138) ? "status-warn" : "status-ok";
       return `
         <div class="bed-card ${st}" draggable="${canDrag}" ondragstart="onDragStart(event, '${p.id}')" ondragend="onDragEnd()" ondragover="event.preventDefault()" ondrop="onDropTarget(event, '${room}', '${p.id}')" ondblclick="openPatientModal('${p.id}')" title="2x klik: Karta i Bilans Płynów" style="cursor:${canDrag ? "grab" : "pointer"};">

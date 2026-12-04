@@ -1,1 +1,5 @@
-dsv
+User-agent: *
+Allow: /
+
+Sitemap: https://wojciechczyzyk.github.io/sitemap.xml
+

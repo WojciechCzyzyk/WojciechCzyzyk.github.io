@@ -2059,3 +2059,27 @@ Status Pacjenta
   - **Tech English — Sesja #14:** Wynik KPI **`5 / 5 (100%)`** (architektura *Serverless MVP, Webhooks & Conditional Routing*), wpis dopisany do `tech_english_log.md`.
   - **Strona Krzysia (`krzys/sekcje/aktualnosci.html`):** Wygenerowano nową ilustrację (`Ys` głaszczący śpiącego `Bananka` na czarnym fotelu z niebieską piłeczką) i przygotowano kafelek HTML (`+120 XP`).
   - **Awatar Bata:** Wygenerowano 3 świąteczne przymiarki dla Bata (sweter Minecraft, sweter w pierniczki i pady dopasowany 1:1 do rzeczywistego swetra, zielona koszulka *Merry Christmas and Happy New Game!*).
+
+
+## Podsumowanie Sesji — 04.12.2026 (Wałbrzych, Oddział Hematologii, Dzień 3 CLAG-M)
+
+### 1. Status medyczny i samopoczucie
+* **Etap leczenia:** Dzień 3 chemioterapii ratunkowej **CLAG-M** (po wczorajszym wieczornym mitoksantronie).
+* **Samopoczucie:** Rano lekki ból głowy po wlewach, po nawodnieniu i kawie stabilnie; zalecany odpoczynek na płasko (oszczędzanie odcinka `Th6–Th8`).
+
+### 2. Postęp techniczny — `APEX Quiz` (SaaS)
+* **Dynamiczna liczba pytań:** Zaktualizowano prompty obu modułów **Google Gemini AI** w `Make.com` (obsługa trybu `Auto` oraz konkretnych wartości `10 / 20 / 32 pytania` + dopasowanie trudności do poziomu od podstawówki po studia).
+* **Bramka płatności HotPay (`BLIK / Przelew`):**
+  * Dodano w `apex-config.js` bezpieczny przełącznik `HOTPAY.ENABLED` (*Circuit Breaker*, domyślnie `false` do czasu akceptacji konta po przelewie weryfikacyjnym `10 zł`).
+  * Wyklikano i przetestowano end-to-end nowy scenariusz w **`Make.com`**: `Custom Webhook` ➔ `Filtr (STATUS=SUCCESS & SEKRET)` ➔ `Google Cloud Firestore: Update a Document` (`/users/{UID}` ➔ zmiana `plan` na `monthly`/`yearly`/`pro`). Przetestowano na żywo — pakiet *Rok Szkolny* aktywował się automatycznie w `dashboard.html`.
+* **Przebudowa UX Pulpitu Ucznia (`dashboard.html` + `dashboard.js`):**
+  * Przeniesiono status pakietu, licznik quizów, przycisk `✨ Stwórz nowy quiz AI` oraz rozwijane menu konta (`Nick + Awatar`, `Przedłuż plan`, `Zmień nick i awatar`, `Wyloguj`) do kompaktowego górnego paska (`dash-topbar`).
+  * Dodano przycisk resetu hasła (`sendPasswordResetEmail`) na ekranie logowania oraz ocieplono stronę główną (`index.html`) świątecznym banerem zespołu R&D pod choinką.
+* **Plan na przyszłość:** Po wyjściu ze szpitala separacja konta prywatnego Gmail od infrastruktury firmowej (`Firebase`, `Google Cloud`, `Make.com`, `HotPay` via eksport *Blueprintów*).
+
+### 3. Strony dzieci & Tech English
+* Dodano świąteczny komiks **„Operacja: Święta 2026”** na strony **Oli** i **Krzysia** oraz wpis **Sesja #16** w `tech_english_log.md` (`payload`, `webhook`, `fallback`, `SSOT`, `Edge-to-AI`).
+
+### 4. Przełom B2B / Pilotaż Medyczny (`hematologia-iot`)
+* **Rozmowa z Panią Profesor (Kierownik Oddziału Hematologii w Wałbrzychu):** Przekazano wizytówkę oraz zaprezentowano prototyp `hematologia-iot` na smartfonie przy kawie.
+* **Reakcja i pytanie kluczowe:** Duże zainteresowanie systemem (*„postaramy się Pana tu jakoś wykorzystać”*) oraz pytanie o **certyfikację systemu** (granica między narzędziem organizacyjno-edukacyjnym a wyrobem medycznym MDR / SaMD).

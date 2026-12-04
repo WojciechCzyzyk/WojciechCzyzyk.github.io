@@ -255,3 +255,17 @@
   - `database` — baza danych (pisownia łącznie, nie *data base*)
   - `application` / `saved` / `As a result` — pisownia (*application*, *saved*, *result*)
   - `they / them / their` — naturalny zaimek dla pojedynczego użytkownika zamiast ciężkiego *he/she* i *him/his*
+
+---
+
+### Sesja #16 (04.12.2026) — Multimodal Edge-to-AI Pipeline & Client-Side Compression (`APEX Quiz`)
+* **Kontekst projektowy:** Optymalizacja przesyłu zdjęć podręczników w przeglądarce (`<canvas>`) przed wysłaniem ich przez `Make.com` do modelu Google Gemini Vision.
+* **Kluczowe pojęcia (5):** `payload`, `webhook`, `fallback`, `Single Source of Truth (SSOT)`, `Edge-to-AI`.
+* **Wersja „Pro” (Do utrwalenia):**
+  > *"First of all, we compress and resize textbook photos directly on the client side using an **Edge-to-AI** pipeline to keep the JSON **payload** lightweight. Moreover, keeping all image limits and compression rules in `apex-config.js` gives us a clean **Single Source of Truth (SSOT)** across the entire app. When the user submits the form, an asynchronous request triggers a **webhook** in Make.com to process the files via Gemini Vision. Finally, we always maintain a local **fallback** quiz generator so the user never faces an empty screen if the network is busy. Does that make sense?"*
+* **Słownictwo i zwroty do utrwalenia (Feedback Loop):**
+  - `payload` — właściwy ładunek danych przesyłany w żądaniu (np. JSON ze zdjęciami i parametrami)
+  - `webhook` — automatyczny odbiornik zdarzeń HTTP wyzwalany w czasie rzeczywistym (np. po wysłaniu formularza lub płatności BLIK)
+  - `fallback` — ścieżka zapasowa / plan awaryjny chroniący użytkownika przed pustym ekranem lub błędem
+  - `Single Source of Truth (SSOT)` — jedno autorytatywne źródło prawdy (np. wspólny plik konfiguracyjny `apex-config.js` lub `stopka.html`)
+  - `Edge-to-AI` — wstępne przetwarzanie danych bezpośrednio na urządzeniu użytkownika przed wysłaniem ich do modelu AI w chmurze

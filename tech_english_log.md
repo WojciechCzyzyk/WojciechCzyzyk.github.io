@@ -269,3 +269,17 @@
   - `fallback` — ścieżka zapasowa / plan awaryjny chroniący użytkownika przed pustym ekranem lub błędem
   - `Single Source of Truth (SSOT)` — jedno autorytatywne źródło prawdy (np. wspólny plik konfiguracyjny `apex-config.js` lub `stopka.html`)
   - `Edge-to-AI` — wstępne przetwarzanie danych bezpośrednio na urządzeniu użytkownika przed wysłaniem ich do modelu AI w chmurze
+
+---
+
+### Sesja #17 (05.12.2026) — API Resilience, Exponential Backoff & Customer Discovery (`APEX Quiz` & B2B)
+* **Wynik KPI słownictwa:** 4 / 5 pojęć (**80%** — zaliczone: `exponential backoff`, `retry mechanism`, `overloaded`, `customer discovery`; do utrwalenia: `graceful degradation`, `race condition`).
+* **Pytanie rekrutacyjne / architektoniczne:** *"Your AI quiz generator relies on external LLM APIs that can experience peak-hour throttling or timeouts. How do you ensure system resilience for end users, and how do you validate new B2B features before building them?"*
+* **Wersja „Pro” (Do utrwalenia):**
+  > *"First of all, I implemented an **exponential backoff** **retry mechanism** on the client side because AI servers are sometimes **overloaded** during evening peak hours. Moreover, instead of failing immediately on an **upstream timeout**, the app provides **graceful degradation** by informing the user and automatically retrying the request. On the backend workflow, we also resolved a **race condition** during concurrent pushes using `git pull --rebase`. Finally, before I design a new IT system for a hospital ward, I conduct **customer discovery** to ask the team about their biggest organizational issues. Does that make sense?"*
+* **Słownictwo i zwroty do utrwalenia (Feedback Loop):**
+  - `an exponential backoff mechanism` — mechanizm ponawiania z rosnącym odstępem czasu (pamiętaj o przedimku `an` oraz pisowni `sometimes`)
+  - `servers are sometimes overloaded` — przysłówek częstotliwości (`sometimes`) stawiamy po czasowniku `are`
+  - `before I design a new IT system` — po `before`, `after`, `when` w zdaniu czasowym o przyszłości używamy czasu teraźniejszego (bez `will`)
+  - `biggest organizational issues` — największe problemy organizacyjne (liczba mnoga: `issues`, nie *issueses*)
+  - `graceful degradation` & `upstream timeout` — łagodne pogorszenie działania przy przekroczeniu czasu odpowiedzi serwera nadrzędnego

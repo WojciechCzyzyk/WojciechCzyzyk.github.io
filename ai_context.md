@@ -2083,3 +2083,27 @@ Status Pacjenta
 ### 4. Przełom B2B / Pilotaż Medyczny (`hematologia-iot`)
 * **Rozmowa z Panią Profesor (Kierownik Oddziału Hematologii w Wałbrzychu):** Przekazano wizytówkę oraz zaprezentowano prototyp `hematologia-iot` na smartfonie przy kawie.
 * **Reakcja i pytanie kluczowe:** Duże zainteresowanie systemem (*„postaramy się Pana tu jakoś wykorzystać”*) oraz pytanie o **certyfikację systemu** (granica między narzędziem organizacyjno-edukacyjnym a wyrobem medycznym MDR / SaMD).
+
+### KONTEKST PROJEKTOWY (STAN NA 06.12.2026)
+
+1. **Główny projekt komercyjny: APEX Quiz (SaaS edukacyjny AI)**
+   - **Repozytorium GitHub:** `WojciechCzyzyk/apex-quiz` (obecnie `Public` na czas weryfikacji bramki płatności **HotPay**; link do repozytorium usunięty ze strony portfolio).
+   - **Adresy produkcyjne:**
+     - Główny (aktywny w HotPay): `https://github.io`
+     - Przygotowany mirror na Cloudflare Pages (gotowy do przełączenia repozytorium na `Private` po akceptacji HotPay): `https://pages.dev`
+   - **Architektura plików:**
+     - `index.html` + `app.js`: Strona główna z kreatorem dla gościa (opis tematu lub maks. 2 zdjęcia podręcznika po kompresji po stronie klienta), tymczasowym odtwarzaczem quizu w `sessionStorage` i banerem promocji dla pierwszych 100 testerów.
+     - `dashboard.html` + `dashboard.js`: Pulpit ucznia z autoryzacją Firebase (`./firebase-config.js`), przejmowaniem quizów gościa, generatorem (do 10 zdjęć w planach płatnych/trial), odtwarzaczem quizu oraz wydrukiem 3 formatów PDF A4: **Ściągawka**, **Czysty Test Ucznia**, **Osobny Klucz Odpowiedzi**.
+     - `apex-config.js`: Centralny plik konfiguracyjny (`Single Source of Truth`): limity (`FREE_MAX_QUIZZES`, kompresja zdjęć), cennik, `PRO_INVITE` (prefiks `PRO`), `EARLY_ADOPTERS` (pula **100 darmowych kont na 30 dni** automatycznie przyznawana nowym użytkownikom przy rejestracji bez wpisywania kodów), Circuit Breaker dla bramki **HotPay** (`HOTPAY.ENABLED = false` do czasu weryfikacji), `fetchQuizWithRetry` (3 próby z backoffem) oraz cicha telemetria `sendGenerationTelemetry` do kolekcji `generation_logs`.
+     - `admin.html`: Zabezpieczony Kokpit Administratora (tylko dla `wojciechczyzyk@gmail.com`) z kartami KPI, tabelą użytkowników (zmiana planu `PRO` / `Free` jednym kliknięciem) oraz telemetrią AI na żywo (czas odpowiedzi, Auto-Retry, błędy).
+   - **Baza Firestore & Rules:** Kolekcje `users`, `quizzes`, `generation_logs` zabezpieczone regułami Firestore (odczyt `users` dla zalogowanych do zliczania puli 100 testerów, zapis tylko dla właściciela lub `wojciechczyzyk@gmail.com`).
+   - **Backend AI:** Webhook `Make.com` + `Google Gemini` zwracający ustrukturyzowany JSON (`tytul`, `przedmiot`, `klasa`, `opis`, `pytania[]`, `sciagawka_html`).
+
+2. **Strony rodzinne i edukacyjne (GitHub Pages + Cloudflare Pages):**
+   - **Krzysiu (`Ys` — Junior QA Tester):** `WojciechCzyzyk.github.io/krzys/` — galeria kart projektowych w `krzys/sekcje/aktualnosci.html` (m.in. mikołajkowy komiks `mikolajkowy_sprint_rd.jpg`).
+   - **Bartek (`Bata` — Software Developer):** `BartekCzyzyk/BartekCzyzyk.github.io` + szkolny mirror `https://pages.dev` na Cloudflare Pages.
+   - **Olusia (`CEO & UX Designer`):** `WojciechCzyzyk.github.io/ola/` — interaktywna strona z głosowym liczeniem po angielsku (`Web Speech API`).
+
+3. **Najbliższe kroki po weryfikacji HotPay:**
+   - Wpisanie klucza `SEKRET` i zmiana `HOTPAY.ENABLED = true` w `apex-config.js`.
+   - Dodanie domeny `quiz-apex.pages.dev` w Firebase Authentication (`Authorized domains`), podmiana `RETURN_URL` i przełączenie repozytorium `apex-quiz` na `Private`.

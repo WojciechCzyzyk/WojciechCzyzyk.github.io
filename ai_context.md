@@ -2120,3 +2120,15 @@ Status Pacjenta
    * **Temat:** *Product Engineering, Organic Growth & Launch Strategy* (`APEX Quiz`).
    * **Wynik KPI:** **5 / 5 (100%)** (`user feedback`, `edge cases`, `organic growth`, `iterative improvements`, `social proof`).
    * **Do utrwalenia:** `at this stage` (zamiast *on*), `time for iterative improvements` (zamiast *to*), pisownia `their`, `application`, `anonymous`, `cheaper`, `beginning` oraz zwrot `Does that sound clear to you?`.
+
+---
+
+#### 📅 Wpis: 06.12.2026 (Popołudnie — Test E2E `APEX Quiz` na Zewnętrznym Użytkowniku, Audyt Automotive & Pozycjonowanie ICP)
+
+1. **Test Bojowy E2E & Walidacja Domenowa (Marek Czyżyk — Dräxlmaier / Tier-1 Automotive):**
+   * **Weryfikacja telemetrii i odporności API (`admin.html`):** Przeprowadzono test specjalistycznego quizu inżynierskiego (*projektowanie wiązek samochodowych VW / Dräxlmaier: KSK, PR-Nummern, VEC, CAN FD, LV214*). Mechanizm `fetchQuizWithRetry` pomyślnie obsłużył chwilowe przeciążenie serwera API przy pierwszym wywołaniu (`2 / 3` próby, `36.4 s`, status `✅ OK`).
+   * **Pierwszy zewnętrzny tester w bazie (`marekczyzyk@o2.pl`):** Marek samodzielnie przeszedł pełną ścieżkę rejestracji i wygenerował własny test w trybie `Auto (AI dobierze pod materiał)` w czasie `13.3 s` (`1 / 3` próby, `✅ OK`), oceniając merytorykę wygenerowanych pytań jako bardzo dobrą.
+
+2. **Wnioski Produktowe & Backlog Ulepszeń (`APEX Quiz`):**
+   * **Doprecyzowanie przewagi rynkowej (ICP — rodzice i uczniowie klas 3–8):** Użytkownicy nie płacą za sam dostęp do modelu AI, lecz za **Zero-Prompt UX** (3 zdjęcia ➔ gotowa gra + wydruk PDF A4 testu, klucza i ściągawki na 1 klik) oraz **trwałą bibliotekę powtórek** w chmurze (w przeciwieństwie do ulotnych odpowiedzi w oknie zwykłego czatu).
+   * **Zadanie do backlogu (`dashboard.js`):** Wdrożyć tasowanie kolejności odpowiedzi (`Fisher-Yates`) po stronie klienta, aby AI nie grupowało poprawnych odpowiedzi pod literą `A)` oraz aby ponowne uruchomienie tego samego quizu wymuszało czytanie treści zamiast klikania z pamięci.

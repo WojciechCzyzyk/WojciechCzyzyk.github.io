@@ -2107,3 +2107,16 @@ Status Pacjenta
 3. **Najbliższe kroki po weryfikacji HotPay:**
    - Wpisanie klucza `SEKRET` i zmiana `HOTPAY.ENABLED = true` w `apex-config.js`.
    - Dodanie domeny `quiz-apex.pages.dev` w Firebase Authentication (`Authorized domains`), podmiana `RETURN_URL` i przełączenie repozytorium `apex-quiz` na `Private`.
+
+---
+
+#### 📅 Wpis: 06.12.2026 (Strategia Google Ads dla `APEX Quiz`, Plan 2-Miesięcznych Testów Organicznych & Tech English #18)
+
+1. **Strategia Marketingowa & Formalna (`APEX Quiz` — `WojciechCzyzyk/apex-quiz`):**
+   * **Odroczenie Google Ads o ~2 miesiące (Organic-First MVP):** Podjęto decyzję o wstrzymaniu płatnych kampanii Google Ads do czasu pełnego ustabilizowania produktu i zebrania realnych wskazówek rozwojowych z korytarzy szkolnych poprzez kolegów i znajomych **Baty** oraz **Krzysia** (*Zero-CAC*, naturalny *stress-test* przypadków brzegowych i zebranie autentycznych opinii uczniów/rodziców jako *Social Proof* na stronę WWW).
+   * **Ochrona procedury PFRON & Unit Economics:** Brak zakładania konta Google Ads „na firmę” oraz utrzymanie trybu darmowych testerów (`HOTPAY.ENABLED = false`) przed podpisaniem umowy o dotację z PUP Jelenia Góra chroni przed zarzutem przedwczesnego rozpoczęcia działalności; uruchomienie kampanii Search zbiegnie się z rejestracją JDG w 2027 r. (możliwość rozliczenia faktur w kosztach i wykorzystania bonusu powitalnego dla nowego konta firmowego). Szacowane widełki kosztowe w polskiej niszy EdTech/AI: CPC `0,50–2,50 zł`, koszt pozyskania zarejestrowanego konta Trial PRO `CPA ~10–25 zł`.
+
+2. **Trening Tech English — Sesja #18 zaliczona na 100% KPI (`tech_english_log.md`):**
+   * **Temat:** *Product Engineering, Organic Growth & Launch Strategy* (`APEX Quiz`).
+   * **Wynik KPI:** **5 / 5 (100%)** (`user feedback`, `edge cases`, `organic growth`, `iterative improvements`, `social proof`).
+   * **Do utrwalenia:** `at this stage` (zamiast *on*), `time for iterative improvements` (zamiast *to*), pisownia `their`, `application`, `anonymous`, `cheaper`, `beginning` oraz zwrot `Does that sound clear to you?`.

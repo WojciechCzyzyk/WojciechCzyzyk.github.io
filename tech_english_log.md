@@ -283,3 +283,18 @@
   - `before I design a new IT system` — po `before`, `after`, `when` w zdaniu czasowym o przyszłości używamy czasu teraźniejszego (bez `will`)
   - `biggest organizational issues` — największe problemy organizacyjne (liczba mnoga: `issues`, nie *issueses*)
   - `graceful degradation` & `upstream timeout` — łagodne pogorszenie działania przy przekroczeniu czasu odpowiedzi serwera nadrzędnego
+
+---
+
+### Sesja #18 (06.12.2026) — Product Engineering, Organic Growth & Launch Strategy (`APEX Quiz`)
+* **Wynik KPI słownictwa:** 5 / 5 pojęć (**100%** — zaliczone wszystkie: `user feedback`, `edge cases`, `organic growth`, `iterative improvements`, `social proof` + pełny szkielet `First of all`, `Moreover`, `In the end`, `Does that sound clear to you?`).
+* **Pytanie rekrutacyjne:** *"Why do you prefer launching an organic MVP first and gathering real user feedback before scaling with paid marketing?"*
+* **Wersja „Pro” (Do utrwalenia):**
+  > *"First of all, **at this stage** of the product, **user feedback** is the most important thing. I need to know **their** opinion to improve our **application** and fix **edge cases**. **Anonymous** users acquired through online ads are expensive and usually don't give this valuable feedback. Moreover, **organic growth** is **cheaper** and slower, which gives me time **for iterative improvements** at the **beginning**. In the end, I also get **social proof** confirming the validity of my design assumptions. Does that sound clear to you?"*
+* **Słownictwo i zwroty do utrwalenia (Feedback Loop):**
+  - `at this stage` — na tym etapie (stały przyimek `at`, zamiast *on this stage*)
+  - `time for iterative improvements` — czas na iteracyjne ulepszenia (czas *na* coś = `time for`, zamiast *time to*)
+  - `their` / `application` / `anonymous` / `cheaper` / `beginning` — pisownia do utrwalenia (zamiast *thier*, *aplication*, *anonim*, *cheeper*, *beggining*)
+  - `edge cases` — przypadki brzegowe / nietypowe błędy wychodzące w realnym użyciu
+  - `social proof` — społeczny dowód słuszności (prawdziwe opinie użytkowników budujące zaufanie)
+  - `Does that sound clear to you?` / `Does that make sense?` — naturalne pytanie zamykające wyjaśnienie (zamiast *Does it sound clear for you?*)

@@ -2132,3 +2132,18 @@ Status Pacjenta
 2. **Wnioski Produktowe & Backlog Ulepszeń (`APEX Quiz`):**
    * **Doprecyzowanie przewagi rynkowej (ICP — rodzice i uczniowie klas 3–8):** Użytkownicy nie płacą za sam dostęp do modelu AI, lecz za **Zero-Prompt UX** (3 zdjęcia ➔ gotowa gra + wydruk PDF A4 testu, klucza i ściągawki na 1 klik) oraz **trwałą bibliotekę powtórek** w chmurze (w przeciwieństwie do ulotnych odpowiedzi w oknie zwykłego czatu).
    * **Zadanie do backlogu (`dashboard.js`):** Wdrożyć tasowanie kolejności odpowiedzi (`Fisher-Yates`) po stronie klienta, aby AI nie grupowało poprawnych odpowiedzi pod literą `A)` oraz aby ponowne uruchomienie tego samego quizu wymuszało czytanie treści zamiast klikania z pamięci.
+
+
+---
+
+#### 📅 Wpis: 06.12.2026 (Wieczór — Wdrożenie Tasowania Fisher-Yates, Trybu „Popraw Swoje Błędy” & Morfologia w Fazie Aplazji)
+
+1. **Rozbudowa Funkcjonalna `APEX Quiz` (`dashboard.js` — Faza 3):**
+   * **Krok #1 — Tasowanie odpowiedzi (`prepareShuffledQuiz` — algorytm Fisher-Yates):** Wdrożono na produkcji bezpieczne tasowanie kolejności opcji `A / B / C / D` po stronie klienta przy każdym uruchomieniu testu oraz przy generowaniu wydruku PDF A4 (*Test Ucznia* + zsynchronizowany *Klucz Odpowiedzi*), bez nadpisywania oryginału w bazie Firestore.
+   * **Krok #2 — Inteligentna Dogrywka (`🎯 Popraw swoje błędy`):** Wdrożono zbieranie błędnie odpowiedzianych pytań (`wrongQuestions`) podczas gry oraz dynamiczny przycisk na ekranie podsumowania umożliwiający natychmiastowe powtórzenie wyłącznie trudnych zagadnień.
+   * **Plan na kolejną sesję (Krok #3):** Wdrożenie przycisku **„🔄 Nowy zestaw pytań (Wariant B)”** dla istniejących quizów (przekazanie zapisanego tematu + listy dotychczasowych pytań jako *Negative Context* do webhooka `Make.com`).
+
+2. **Status Medyczny (Oddział Hematologiczny w Wałbrzychu — Morfologia z `06.12.2026`):**
+   * **Oczekiwany efekt cyklu CLAG-M (głęboka aplazja / nadir):** `WBC: 0,10 × 10⁹/l`, `NEU: 0,07 × 10⁹/l` (planowy spadek świadczący o silnym zadziałaniu chemioterapii przed regeneracją przeszczepionego szpiku).
+   * **Bezpieczne parametry czerwonokrwinkowe i płytkowe:** `HGB: 12,3 g/dl`, `PLT: 73 × 10⁹/l`.
+   * **Reżim bezpieczeństwa:** Ścisła profilaktyka infekcji w neutropenii (higiena jamy ustnej, opieka nad wkłuciem `CVC`, natychmiastowe zgłaszanie każdego wzrostu temperatury `≥ 38,0°C` lub dreszczy) oraz pełny odpoczynek na płasko (odciążenie odcinka `Th6–Th8`, sztywny gorset przy każdej pionizacji).

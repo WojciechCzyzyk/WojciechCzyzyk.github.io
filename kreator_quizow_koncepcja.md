@@ -65,3 +65,20 @@ Zamiast generować setki statycznych plików HTML, system działa w lekkim model
 3. **Pulpit Ucznia (`dashboard.html` + `player.html?id=...`):**
    * Po zalogowaniu rodzic/uczeń widzi własną, prywatną listę kafelków ze wszystkimi utworzonymi quizami i kartami PDF (na wzór *Centrum Quizów Baty*) wraz ze statusem postępu.
    * Jeden uniwersalny odtwarzacz (`player.html`) uruchamia wybrany quiz po identyfikatorze, umożliwiając udostępnienie dziecku bezpośredniego linku na telefon bez konieczności logowania się na urządzeniu dziecka.
+
+
+---
+
+## 🚀 Mapa Rozwoju Produktu (Faza 3 — Funkcje Odróżniające od Zwykłego Czatu AI)
+*(Wypracowane po audycie E2E z dnia 06.12.2026 — funkcje niedostępne w zwykłym oknie rozmowy z LLM)*
+
+1. **Tasowanie kolejności odpowiedzi (Algorytm Fisher-Yates w JS):**
+   * Automatyczne mieszanie pozycji opcji `A / B / C / D` po stronie klienta przy każdym uruchomieniu quizu oraz przy generowaniu wydruku PDF A4. Eliminuje grupowanie poprawnych odpowiedzi przez AI pod literą `A)` oraz zapobiega klikaniu z pamięci przy ponownym podejściu.
+2. **Tryb „Popraw swoje błędy” (Inteligentna Dogrywka):**
+   * Po zakończeniu testu przycisk umożliwiający natychmiastowe przejście wyłącznie tych pytań, na które uczeń odpowiedział błędnie.
+3. **Tryb na czas (Stoper / Symulacja Konkursowa):**
+   * Opcjonalny przełącznik przed startem quizu (np. odliczanie czasu na pytanie) przygotowujący uczniów pod presją czasu do konkursów przedmiotowych (np. *Alfik Matematyczny*).
+4. **Udostępnianie testu jednym kliknięciem („📤 Wyślij klasie”):**
+   * Generowanie publicznego linku do konkretnego quizu w chmurze, pozwalającego uczniowi udostępnić gotowy sprawdzian całej klasie przez Messenger/WhatsApp (naturalny silnik wirusowy).
+5. **Generator Wariantu B / C z tego samego materiału („🔄 Nowy zestaw pytań” — Funkcja PRO):**
+   * Wygenerowanie zupełnie nowego zestawu pytań na bazie zapisanego wcześniej tematu/notatek z przekazaniem listy dotychczasowych pytań jako wykluczeń (*Negative Context*), aby AI nie powtarzało tych samych zagadnień przy kolejnej powtórce.

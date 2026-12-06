@@ -2147,3 +2147,12 @@ Status Pacjenta
    * **Oczekiwany efekt cyklu CLAG-M (głęboka aplazja / nadir):** `WBC: 0,10 × 10⁹/l`, `NEU: 0,07 × 10⁹/l` (planowy spadek świadczący o silnym zadziałaniu chemioterapii przed regeneracją przeszczepionego szpiku).
    * **Bezpieczne parametry czerwonokrwinkowe i płytkowe:** `HGB: 12,3 g/dl`, `PLT: 73 × 10⁹/l`.
    * **Reżim bezpieczeństwa:** Ścisła profilaktyka infekcji w neutropenii (higiena jamy ustnej, opieka nad wkłuciem `CVC`, natychmiastowe zgłaszanie każdego wzrostu temperatury `≥ 38,0°C` lub dreszczy) oraz pełny odpoczynek na płasko (odciążenie odcinka `Th6–Th8`, sztywny gorset przy każdej pionizacji).
+
+---
+
+#### 📅 Wpis: 06.12.2026 (Późny wieczór — Strategia Ekspansji Szkolnej „Win-Win” na Bazie SP nr 2 w Jeleniej Górze)
+
+1. **Zintegrowany Model Wejścia do Szkół (SP nr 2 im. Bolesława Chrobrego — Najlepsza Szkoła w Jeleniej Górze):**
+   * **Pakiet dla Dyrekcji (Zero kosztów dla szkoły):** Nieodpłatne wdrożenie pilotażowe systemu świetlicowego (`Smart School RFID/NFC + AI`) połączone z kołem R&D dla grupy 8–10 najzdolniejszych uczniów szkoły (odcięcie oporu rodziców i kadry dzięki formule projektu uczniowskiego) oraz 6 miesięcy darmowego dostępu do aplikacji **`APEX Quiz`** dla wszystkich uczniów i nauczycieli SP nr 2 (z rozwojem funkcji pod potrzeby nauczycieli).
+   * **Świadczenia wzajemne szkoły:** Bezpłatne udostępnienie szkolnej pracowni komputerowej na zajęcia Akademii APEX oraz oficjalna informacja / rekomendacja aplikacji `APEX Quiz` dla rodziców i uczniów przez dziennik elektroniczny.
+   * **Kapitał zaufania i skalowanie regionalne:** Oparcie rozmów na wzorowych wynikach i pozycji Bartka w SP nr 2 oraz wsparciu jego wychowawcy (prawej ręki Pani Dyrektor), a po sukcesie pilotażu — powielenie modelu na kolejne szkoły w Jeleniej Górze i powiecie karkonoskim z wykorzystaniem SP nr 2 jako placówki referencyjnej (z zachowaniem formuły nieodpłatnego R&D do czasu podpisania umowy o dotację PFRON w 2027 r.).

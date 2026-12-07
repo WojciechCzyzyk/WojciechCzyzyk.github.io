@@ -139,3 +139,27 @@ Zamiast generować setki statycznych plików HTML, system działa w lekkim model
   * `obrazek_url` *(string, opcjonalny)* — link do schematu (Wikimedia / Firebase Storage) lub skompresowany DataURL.
   * `obrazek_podpis` *(string, opcjonalny)* — krótki opis ilustracji lub wskazówka (np. *„Przyjrzyj się elementowi oznaczonemu na schemacie”*).
 
+---
+
+## 🌐 Moduł Fazy 6: Publiczna Strona Quizów Twórcy (`profil.html`) z Modułowymi Ramkami `sekcje/`
+*(Koncepcja wypracowana 07.12.2026 — łącząca automatyczną bibliotekę quizów z modułowym systemem kart HTML znanym ze stron Oli i Krzysia)*
+
+### 1. Cel i zastosowanie
+* Umożliwienie każdemu twórcy (uczniowi takiemu jak Bartek, rodzicowi lub nauczycielowi w SP nr 2) posiadania **jednego stałego adresu strony z własnymi quizami** (`profil.html?uid=...`), bez konieczności wysyłania za każdym razem osobnych linków do pojedynczych testów.
+* Pełna kontrola prywatności: quiz pojawia się na publicznej stronie dopiero po zaznaczeniu przez autora checkboxa **`🌐 Publiczny`** na kafelku w pulpicie.
+* Możliwość łatwej personalizacji wizualnej i tekstowej strony twórcy za pomocą **niezależnych ramek HTML (`data-plik="sekcje/..."`)** umieszczonych wewnątrz `profil.html` (nad i/lub pod listą quizów), bez ingerencji w kod JavaScript obsługujący bazę.
+
+### 2. Architektura i kroki wdrożenia
+1. **Reguły bezpieczeństwa Firestore (`quizzes`):**
+   * Dopisanie reguły odczytu listy wyłącznie dla dokumentów oznaczonych flagą publiczną:
+     `allow list: if resource.data.isPublic == true;`
+   * Dzięki temu zapytanie `where("ownerUid", "==", uid)` + `where("isPublic", "==", true)` zwraca wyłącznie opublikowane zestawy danego twórcy, przy pełnej ochronie jego prywatnych quizów.
+2. **Pulpit Twórcy (`dashboard.js`):**
+   * Dodanie na każdym kafelku quizu przełącznika/checkboxa **`🌐 Publiczny`** (zapisującego pole `isPublic: true/false` w `quizzes/{quizId}`).
+   * Dodanie w górnym pasku pulpitu przycisku **`🔗 Moja strona quizów`**, kopiującego stały adres `profil.html?uid=...` (gotowy do podpięcia np. na prywatnej stronie Baty lub w dzienniku elektronicznym nauczyciela).
+3. **Publiczna Strona Twórcy (`profil.html`) + Folder `sekcje/`:**
+   * Lekka strona ładująca profil autora z `users/{uid}` (awatar, imię/nick) oraz listę jego publicznych quizów (`isPublic == true`) z filtrem po przedmiocie i przyciskami **`🚀 Rozwiąż quiz`** oraz **`📄 Ściągawka PDF`**.
+   * Wbudowany mechanizm modułowych ramek HTML (`data-plik="sekcje/..."` ładowanych dynamicznie przez `fetch()`):
+     * Górna sekcja powitalna/wizytówka: `<section class="card" data-plik="sekcje/powitanie.html"></section>`
+     * Dolna sekcja dodatkowa/ogłoszeniowa: `<section class="card" data-plik="sekcje/dodatek.html"></section>`
+   * Aby rozbudować stronę o kolejny blok personalny (np. baner, linki do innych stron twórcy lub instrukcję dla klasy), wystarczy skopiować jedną linijkę `<section class="card" data-plik="sekcje/..."></section>` i wrzucić prosty plik HTML do folderu `sekcje/`.

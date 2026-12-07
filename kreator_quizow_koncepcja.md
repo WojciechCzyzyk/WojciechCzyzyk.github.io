@@ -114,3 +114,28 @@ Zamiast generować setki statycznych plików HTML, system działa w lekkim model
 * **Struktura Firestore:**
   * Kolekcja `live_rooms/{pin}` (stan gry: `lobby` / `question` / `leaderboard` / `finished`, `quizId`, `currentQIndex`, `questionStartedAtMs`, `timeLimitSec`).
   * Podkolekcja `live_rooms/{pin}/players/{playerId}` (`nick`, `score`, `streak`, `lastAnswerIdx`, `lastEarned`).
+ 
+  * ---
+
+## 🖼️ Moduł Fazy 5: Quizy Obrazkowe, Schematy i Mapy (Visual Learning)
+*(Koncepcja wypracowana 07.12.2026 — rozszerzenie wzorowane na quizie biologicznym o komórkach autorstwa Bartka)*
+
+### 1. Cel i zastosowanie dydaktyczne
+* W przedmiotach takich jak **biologia** (budowa komórki, układy narządów), **geografia** (mapy konturowe, strefy klimatyczne), **historia** (zabytki, mapy bitew), **matematyka/fizyka** (bryły, wykresy, obwody elektryczne) oraz **języki obce (klasy 1–3)** sama treść tekstowa nie wystarcza.
+* Celem modułu jest wzbogacenie pytań o czytelne ilustracje i schematy, wyświetlane spójnie we wszystkich kanałach: **Odtwarzacz Ucznia (`dashboard.js`)**, **Link publiczny (`quiz.html`)**, **Turniej Klasowy (`APEX Live`)** oraz **Arkusz Testu PDF (`openTestSheet`)**.
+
+### 2. Trzy poziomy wdrożenia (od najbezpieczniejszego merytorycznie do pełnego AI)
+1. **Poziom 1 — Własna ilustracja / wycinek schematu z podręcznika ( Priorytet MVP):**
+   * Możliwość dodania przez autora quizu własnego obrazka do konkretnego pytania (ikonka `🖼️ Dodaj obrazek` przy pytaniu lub wklejenie ze schowka `Ctrl+V` / z pliku) z automatyczną kompresją po stronie przeglądarki.
+   * **Zaleta:** 100% zgodności z podręcznikiem ucznia (brak ryzyka, że AI przekręci podpisy na schemacie komórki lub mapie).
+2. **Poziom 2 — Automatyczne schematy z Wikimedia Commons / Wikipedii (0 zł kosztów API):**
+   * AI w `Make.com` zwraca przy wybranych pytaniach dodatkowe krótkie hasło wyszukiwania (np. `"image_query": "plant cell diagram"`), a aplikacja w locie pobiera zweryfikowany schemat edukacyjny z otwartego API Wikimedia Commons (z możliwością zmiany lub ukrycia jednym kliknięciem przez nauczyciela/rodzica).
+   * **Zaleta:** Prawdziwe ryciny encyklopedyczne bez kosztów generowania grafiki i bez halucynacji tekstowych na rysunkach.
+3. **Poziom 3 — Autorskie ilustracje generowane przez AI (Firebase Storage + Imagen / Gemini Image):**
+   * Dedykowane dla młodszych klas (1–3) i nauki słówek (np. obrazki przedmiotów, zwierząt, scenek rodzajowych), przechowywane w **Firebase Storage** pod adresem `pytanie.obrazek_url`.
+
+### 3. Model danych w Firestore (`quizzes/{quizId}`)
+* Rozszerzenie obiektu pytania w tablicy `pytania[]` o dwa opcjonalne pola (pełna kompatybilność wsteczna ze starymi quizami):
+  * `obrazek_url` *(string, opcjonalny)* — link do schematu (Wikimedia / Firebase Storage) lub skompresowany DataURL.
+  * `obrazek_podpis` *(string, opcjonalny)* — krótki opis ilustracji lub wskazówka (np. *„Przyjrzyj się elementowi oznaczonemu na schemacie”*).
+

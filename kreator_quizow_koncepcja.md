@@ -82,3 +82,35 @@ Zamiast generować setki statycznych plików HTML, system działa w lekkim model
    * Generowanie publicznego linku do konkretnego quizu w chmurze, pozwalającego uczniowi udostępnić gotowy sprawdzian całej klasie przez Messenger/WhatsApp (naturalny silnik wirusowy).
 5. **Generator Wariantu B / C z tego samego materiału („🔄 Nowy zestaw pytań” — Funkcja PRO):**
    * Wygenerowanie zupełnie nowego zestawu pytań na bazie zapisanego wcześniej tematu/notatek z przekazaniem listy dotychczasowych pytań jako wykluczeń (*Negative Context*), aby AI nie powtarzało tych samych zagadnień przy kolejnej powtórce.
+
+---
+
+## 🎮 Moduł Fazy 4: `APEX Live` — Turniej Klasowy na Żywo (Tryb Lekcyjny ala Kahoot)
+*(Koncepcja wypracowana 07.12.2026 — kluczowa funkcja dla nauczycieli oraz ekspansji w szkołach typu SP nr 2)*
+
+### 1. Idea i przewaga nad klasycznym Kahootem
+* **Zero żmudnego wpisywania pytań przez nauczyciela:** Nauczyciel robi telefonem zdjęcie strony z podręcznika (lub wybiera gotowy quiz ze swojej biblioteki), klika **„🎮 Gra na żywo (Klasa)”** i w 20 sekund uruchamia turniej na tablicy multimedialnej.
+* **Brak sztucznych limitów darmowego planu:** Cała klasa (25–35 uczniów) dołącza jednym kliknięciem przez **6-cyfrowy kod PIN** lub **kod QR** na smartfonach, bez zakładania kont.
+
+### 2. Zasady rozgrywki (Mechanika Kahoot + APEX)
+1. **Poczekalnia (Lobby — Tablica Multimediów `live-host.html`):**
+   * Na dużym ekranie wyświetla się 6-cyfrowy kod PIN (np. `482 910`), kod QR oraz na bieżąco pojawiają się imiona/nicki dołączających uczniów (z wbudowanym filtrem wulgaryzmów / możliwością usunięcia niewłaściwego nicku przez nauczyciela jednym kliknięciem).
+2. **Runda pytania (Stoper + Kolorowe Kafelki):**
+   * Nauczyciel kliknięciem uruchamia pytanie. Na tablicy wyświetla się treść pytania, odliczanie czasu (np. `20 s` lub `30 s`) oraz 4 wyraźne opcje oznaczone kolorami i kształtami:
+     * **Czerwony ▲ (`A`)** | **Niebieski ◆ (`B`)** | **Żółty ● (`C`)** | **Zielony ■ (`D`)**
+   * Na telefonach uczniów (`live.html`) wyświetlają się 4 duże, wygodne przyciski na cały ekran (odporne na przypadkowe kliknięcie) — po oddaniu głosu telefon pokazuje ekran oczekiwania, aż wszyscy odpowiedzą lub skończy się czas.
+3. **System punktacji za poprawność i refleks (0 – 1000 pkt):**
+   * Błędna odpowiedź lub brak odpowiedzi = **`0 pkt`** (reset serii *Streak*).
+   * Poprawna odpowiedź = **`500 – 1000 pkt`** w zależności od szybkości kliknięcia (np. `Math.round(1000 * (1 - (czasOdpowiedzi / limitCzasu) / 2))`) + drobny bonus za serię poprawnych odpowiedzi z rzędu (**🔥 Streak**).
+4. **Tabela liderów po każdym pytaniu + Podium (1–2–3 miejsce):**
+   * Po zamknięciu rundy tablica pokazuje prawidłową odpowiedź, wykres słupkowy jak głosowała klasa oraz **Top 5 uczniów** (a każdy uczeń widzi na swoim telefonie swoją pozycję i stratę punktów do osoby przed nim).
+   * Na koniec wyświetla się uroczyste **Podium (1., 2., 3. miejsce)** oraz opcja zapisu raportu wyników dla nauczyciela.
+
+### 3. Lekka architektura techniczna (Zero dodatkowych kosztów serwera)
+* **Silnik czasu rzeczywistego:** Firebase Firestore (`onSnapshot`) — pełna synchronizacja tablicy nauczyciela ze smartfonami 30 uczniów bez własnego serwera WebSocket.
+* **Izolacja plików (Separation of Concerns):**
+  * `live-host.html` + `live-host.js` — panel prowadzącego na tablicę multimedialną / rzutnik.
+  * `live.html` + `live.js` — lekki kontroler gracza na telefon ucznia (`PIN + Nick`).
+* **Struktura Firestore:**
+  * Kolekcja `live_rooms/{pin}` (stan gry: `lobby` / `question` / `leaderboard` / `finished`, `quizId`, `currentQIndex`, `questionStartedAtMs`, `timeLimitSec`).
+  * Podkolekcja `live_rooms/{pin}/players/{playerId}` (`nick`, `score`, `streak`, `lastAnswerIdx`, `lastEarned`).

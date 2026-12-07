@@ -2156,3 +2156,21 @@ Status Pacjenta
    * **Pakiet dla Dyrekcji (Zero kosztów dla szkoły):** Nieodpłatne wdrożenie pilotażowe systemu świetlicowego (`Smart School RFID/NFC + AI`) połączone z kołem R&D dla grupy 8–10 najzdolniejszych uczniów szkoły (odcięcie oporu rodziców i kadry dzięki formule projektu uczniowskiego) oraz 6 miesięcy darmowego dostępu do aplikacji **`APEX Quiz`** dla wszystkich uczniów i nauczycieli SP nr 2 (z rozwojem funkcji pod potrzeby nauczycieli).
    * **Świadczenia wzajemne szkoły:** Bezpłatne udostępnienie szkolnej pracowni komputerowej na zajęcia Akademii APEX oraz oficjalna informacja / rekomendacja aplikacji `APEX Quiz` dla rodziców i uczniów przez dziennik elektroniczny.
    * **Kapitał zaufania i skalowanie regionalne:** Oparcie rozmów na wzorowych wynikach i pozycji Bartka w SP nr 2 oraz wsparciu jego wychowawcy (prawej ręki Pani Dyrektor), a po sukcesie pilotażu — powielenie modelu na kolejne szkoły w Jeleniej Górze i powiecie karkonoskim z wykorzystaniem SP nr 2 jako placówki referencyjnej (z zachowaniem formuły nieodpłatnego R&D do czasu podpisania umowy o dotację PFRON w 2027 r.).
+
+
+---
+
+#### 📅 Wpis: 07.12.2026 (Poranny Sprint — `APEX Quiz`: Ręczne Tasowanie, Wersje `v2/v3`, Udostępnianie Linkiem `quiz.html`, Google Analytics 4 & Koncepcja `APEX Live`)
+
+1. **Wdrożone Funkcje w `APEX Quiz` (`WojciechCzyzyk/apex-quiz` — Produkcja `main`):**
+   * **Kontrolowane tasowanie (`dashboard.js`):** Usunięto automatyczne tasowanie w locie (eliminacja rozjazdu między wydrukami *Test PDF* i *Klucz PDF*). Wprowadzono jednorazowe tasowanie przy pierwszym zapisie nowego quizu do bazy oraz dedykowany przycisk **`🔀 Przetasuj odpowiedzi i klucze`** na kafelku (trwały zapis nowego układu w Firestore + ostrzeżenie o dopasowaniu klucza PDF).
+   * **Generator alternatywnych zestawów (`🔄 Kolejna wersja` w `dashboard.js`):** Wdrożono funkcję generowania kolejnych wariantów pytań (`(v2)`, `(v3)`...) do istniejącego testu na bazie zapisanej ściągawki i wykluczeń starych pytań (*Negative Context*), z oknem wpisania wskazówek dla AI (funkcja zablokowana dla planu darmowego `free`, odblokowana dla testerów PRO/abonamentów).
+   * **Udostępnianie quizów kolegom z klasy (`quiz.html` + przycisk `📤 Udostępnij` + reguła Firestore `allow get: if true;`):** Zbudowano lekki, samodzielny odtwarzacz publiczny `quiz.html?id=...` działający bez logowania, wyposażony w tryb *„🎯 Popraw swoje błędy”*, rozwijaną ściągawkę i zaproszenie do rejestracji (silnik wirusowy dla Baty i Krzysia).
+   * **Analityka ruchu (`Google Analytics 4`):** Założono usługę GA4 (identyfikator pomiaru **`G-8ZZ8DQK28Y`**, z wyłączonym Google Signals pod kątem ochrony prywatności uczniów) i podpięto skrypt śledzący w `index.html`, `dashboard.html` oraz `quiz.html` (z dynamicznym składaniem URL odpornym na skracanie przez parsery).
+
+2. **Architektura Kolejnego Modułu (`kreator_quizow_koncepcja.md` — Faza 4):**
+   * **Koncepcja `APEX Live` (Turniej Klasowy na Żywo ala Kahoot):** Zaprojektowano mechanikę rozgrywek lekcyjnych w czasie rzeczywistym na bazie Firestore `onSnapshot` (`live_rooms/{pin}` + `players/{playerId}`), z ekranem prowadzącego na tablicę multimedialną (`live-host.html` — PIN + QR + 4 kolorowe kafelki + punktacja za czas i serię *Streak* + podium) oraz lekkim kontrolerem gracza na smartfon ucznia (`live.html` bez rejestracji).
+
+3. **Status Medyczny & Ustalony Standard Pracy:**
+   * **Regeneracja po cyklu CLAG-M (Wałbrzych):** Oczekiwane odbicie neutrofili (`NEU ≥ 0,5 × 10⁹/l`) przypada statystycznie ok. 14–21 dni po zakończeniu wlewów (okno ~20–27 grudnia — realna szansa na wyjście przed Wigilią przy zachowaniu pełnej profilaktyki infekcji w fazie aplazji i oszczędzaniu `Th6–Th8` na płasko).
+   * **Standard *Poka-Yoke Code Diff*:** Małe zmiany (1–2 linie) podawane z kontekstem *przed/po* i komentarzem; większe przebudowy podawane zawsze jako kompletne funkcje od nagłówka do klamry zamykającej `}` (max 1 plik na turę).

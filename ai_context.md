@@ -2174,3 +2174,21 @@ Status Pacjenta
 3. **Status Medyczny & Ustalony Standard Pracy:**
    * **Regeneracja po cyklu CLAG-M (Wałbrzych):** Oczekiwane odbicie neutrofili (`NEU ≥ 0,5 × 10⁹/l`) przypada statystycznie ok. 14–21 dni po zakończeniu wlewów (okno ~20–27 grudnia — realna szansa na wyjście przed Wigilią przy zachowaniu pełnej profilaktyki infekcji w fazie aplazji i oszczędzaniu `Th6–Th8` na płasko).
    * **Standard *Poka-Yoke Code Diff*:** Małe zmiany (1–2 linie) podawane z kontekstem *przed/po* i komentarzem; większe przebudowy podawane zawsze jako kompletne funkcje od nagłówka do klamry zamykającej `}` (max 1 plik na turę).
+
+---
+
+#### 📅 Wpis: 07.12.2026 (Popołudniowy Sprint — Wdrożenie Turnieju Klasowego `APEX Live`, Dokumentacja ZUS & Karta Porównawcza Kahoot)
+
+1. **Wdrożony Moduł Turnieju Klasowego na Żywo (`APEX Live` — Produkcja `main`):**
+   * **Reguły bezpieczeństwa Firestore (`live_rooms/{pin}` + `players/{playerId}`):** Skonfigurowano publiczne dołączanie graczy po znanym 6-cyfrowym PIN-ie (`allow get: if true;` dla pokoju oraz `read/create/update` dla podkolekcji graczy) przy pełnej izolacji sterowania rozgrywką wyłącznie dla zalogowanego prowadzącego (`hostUid`).
+   * **Ekran Tablicy Prowadzącego (`live-host.html`):** Zbudowano pełnoekranowy widok na tablicę multimedialną / rzutnik z generatorem 6-cyfrowego kodu PIN i kodu QR, poczekalnią na żywo (`onSnapshot` z możliwością usunięcia niewłaściwego nicku), wyborem czasu rundy (`15–45 s`), paskiem odliczania, 4 kolorowymi kafelkami (`▲ ◆ ● ■`), licznikiem odpowiedzi, rankingiem Top 5 po rundzie oraz finałowym Podium 1–2–3.
+   * **Kontroler Ucznia (`live.html`):** Zbudowano lekki, bezrejestracjowy kontroler na smartfon (auto-wypełnianie PIN-u z kodu QR, 4 duże przyciski odpowiedzi na cały ekran, punktacja za poprawność i refleks `500–1000 pkt` + bonus za serię `🔥 Streak` oraz końcowe miejsce w rankingu klasy).
+   * **Integracja w UI (`dashboard.js` + `index.html`):** Dodano przycisk **`🎮 Gra na żywo`** na każdym kafelku quizu w pulpicie oraz przycisk **`🎮 Dołącz do gry (PIN)`** w górnym pasku strony głównej `index.html` (zastosowano pancerne dynamiczne importy `fbBase + ...` odporne na skracanie URL).
+
+2. **Dokumentacja Strategiczna & Sprzedażowa (PDF):**
+   * Wygenerowano kartę porównawczą A4 **`Porownanie_APEX_Quiz_vs_Kahoot.pdf`** (5 przewag: 1 zdjęcie podręcznika vs ręczne klepanie pytań, brak limitu graczy w klasie, generatory Testu/Klucza/Wersji B, utrwalanie błędów i 100% polskiego ekosystemu).
+   * Zaplanowano test terenowy Baty w SP nr 2 po szkole (`07.12.2026`, ok. 15:00) weryfikujący przepustowość szkolnych filtrów dla domeny `*.pages.dev` oraz połączeń z bazą Firebase.
+
+3. **Sprawy Medyczne & ZUS (Oddział Hematologiczny w Wałbrzychu):**
+   * **Objawy śluzówkowe & wymaz:** Zgłoszono na obchodzie wczesne podrażnienie w jamie ustnej (typowa reakcja w fazie aplazji po CLAG-M przy `NEU 0,07`) — na jutro rano (`08.12.2026`) zaplanowano wymaz z gardła **na czczo** (bez jedzenia, picia, mycia zębów i smarowania śluzówek przed pobraniem).
+   * **Dokumenty do ZUS (przed komisją rentową):** Wygenerowano jednostronicowe zaświadczenie lekarskie PDF **`Zaswiadczenie_Hospitalizacja_ZUS_Wojciech_Czyzyk.pdf`** do podbicia przez lekarza na oddziale oraz przygotowano treść pisma przewodniego **POG** do wysyłki przez PUE ZUS wraz z wynikiem morfologii z `06.12.2026`.

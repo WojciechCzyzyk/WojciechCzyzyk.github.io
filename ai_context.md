@@ -2241,3 +2241,13 @@ Baza Danych w Chmurze (Serwer) — przechowuje quizy i synchronizuje punkty na �
 Dwa przygotowane warianty tematyczne do pokazu:
 Wariant A (szkolny): Program Paint — narzędzia, skróty klawiszowe i formaty plików graficznych (Klasa 5) + zapasowy zapisany quiz na wypadek wolnego szkolnego Wi-Fi.
 Wariant B (świąteczny): Zabawny Turniej Mikołajkowy dla całej klasy.
+
+#### 📅 Wpis: 08.12.2026 (Wieczór — Komplet Schematów Blokowych Architektury & Ściągawka Prezentacyjna dla Bartka)
+
+1. **Materiały na Lekcję Informatyki (Prezentacja `APEX Quiz` + `APEX Live` w SP nr 2):**
+   * Wygenerowano zestaw **5 czytelnych, polskojęzycznych schematów blokowych architektury** do ręcznego przerysowania przez Bartka na duży brystol (1. Ogólny przepływ + obejście blokady GitHub przez Cloudflare Pages na szkolnym Firewallu, 2. Uwierzytelnianie `Firebase Auth` i bilet `UID`, 3. Tworzenie quizu przez `Make.com` + `Gemini AI`, 4. Odczyt gotowego testu z `Cloud Firestore` bez udziału Make/AI, 5. Tryb klasowy na żywo `APEX Live` — bezpośrednia synchronizacja komputera tablicy i smartfonów uczniów z bazą).
+   * Wygenerowano jednostronicową ściągawkę A4 do wydruku **`Sciagawka_Prezentacja_APEX_Quiz_Bartek.pdf`** z kompletną, 3-minutową wypowiedzią ustną oraz wskazówkami, na który plakat wskazać w trakcie wystąpienia.
+   * *(Do dopisania w `mapa_projektow.md` po zapisaniu pliku w repozytorium: `inne/bartek/Sciagawka_Prezentacja_APEX_Quiz_Bartek.pdf`).*
+
+2. **Status Pacjenta & Regeneracja (Wałbrzych — Oddział Hematologii):**
+   * Zakończenie wieczornej sesji koncepcyjnej; przejście w tryb odpoczynku nocnego na płasko (odciążenie odcinka `Th6–Th8`, gorset ortopedyczny przy każdej pionizacji oraz dalsza profilaktyka śluzówek i wkłucia `CVC` w fazie regeneracji po cyklu `CLAG-M`).

@@ -2216,3 +2216,28 @@ Status Pacjenta
 
 ### 2. Kolejny zaplanowany krok (gdy autor wypocznie)
 * **Edytor wizytówki z poziomu pulpitu (bez edycji HTML):** Dodanie w okienku edycji profilu w `dashboard.html` pola tekstowego na opis/powitanie oraz uploadu baneru graficznego (kompresowanego przez `resizeSingleImage`), wyświetlanego automatycznie w górnej karcie na `profil.html`.
+
+Kontekst Projektu: APEX Quiz & Strony Edukacyjne (Aktualizacja: 08.12.2026)
+1. Architektura i domeny produkcyjne
+Główna domena produkcyjna (działa w sieciach szkolnych z blokadą github.io): `https://quiz-apex.pages.dev` (Cloudflare Pages podpięte do repozytorium `WojciechCzyzyk/apex-quiz`).
+Kopia zapasowa / repozytorium źródłowe: `https://wojciechczyzyk.github.io/apex-quiz/`.
+Strona Bartka: `https://bartekczyzyk.github.io/` (z podpiętą publiczną biblioteką `https://quiz-apex.pages.dev/profil?nick=BartekC` oraz nowym quizem obrazkowym `quizy/biologia/cudzozywnosc_obrazki.html`).
+Uwaga dot. routingu na Cloudflare Pages: Nie używać pliku `_redirects` z regułą ogólną `/*` (powoduje przechwycenie strony głównej `/` lub pętle z Pretty URLs). Stabilne adresy publicznych bibliotek twórców działają przez `profil.html?nick=WojciechC` oraz `profil.html?nick=BartekC`.
+2. Kluczowe funkcje wdrożone w APEX Quiz
+Kompresja obrazów (`apex-config.js`): 4-stopniowy kompresor adaptacyjny `resizeSingleImage(file)` (`1024px / 0.78` -> `1024px / 0.65` -> `880px / 0.62` -> `780px / 0.55`). Limity paczek: `MAX_TOTAL_BATCH_MB: 2` (plan darmowy) oraz `PRO_MAX_BATCH_MB: 5` (plan PRO / płatny).
+Izolowany silnik wydruku A4 (`dashboard.js` i `profil.html`): Ukryta ramka `<iframe>` tworzona dynamicznie przy kliknięciu `#btn-print-cheatsheet` — drukuje Ściągawkę A4, Test PDF oraz Klucz PDF bez pustych stron.
+Publiczna Biblioteka Twórcy (`profil.html`) + Wizytówka z Pulpitu (`dashboard.html` / `dashboard.js`):
+Publikacja pojedynczych quizów checkboxem `isPublic: true` w `quizzes/{quizId}`.
+Unikalny `nick_slug` w `users/{uid}` oraz edycja wizytówki (`bio_text` + kompresowane zdjęcie `bio_photo` 480px JPEG) z poziomu modalu profilu w `dashboard.html`, z podglądem na żywo na `dashboard.html` i wyświetlaniem na `profil.html`.
+Na `profil.html` dostępne są przyciski: `Uruchom`, `Gra na żywo` (z parametrem `&from=profil`, dzięki czemu `live-host.html` wraca na profil twórcy), `Udostępnij`, `Ściągawka`, `Test PDF`, `Klucz PDF`.
+W odtwarzaczu udostępnionego quizu (`quiz.html`) usunięto rozwijaną ściągawkę spod pytań (aby nie kusiła uczniów w trakcie rozwiązywania) oraz dodano przyciski powrotu bezpośrednio do profilu twórcy.
+3. Plan na poniedziałkową prezentację Bartka z Informatyki (ocena celująca 6)
+Cel: Bartek prezentuje na lekcji informatyki działanie platformy `APEX Quiz` + `APEX Live` (tryb klasowy na PIN/QR) i przeprowadza turniej na żywo dla całej klasy oraz nauczycielki.
+Poziom narracji (11 lat, bez żargonu programistycznego): Wyjaśnienie systemu jako 4 współpracujących klocków:
+Strona WWW (Przeglądarka) — formularz tematu/zdjęć i automatyczne zmniejszanie zdjęć.
+Łącznik / Automatyzacja (Make) — „cyfrowy listonosz” przekazujący dane między stroną a AI.
+Sztuczna Inteligencja (AI) — układa pytania, 4 odpowiedzi, wyjaśnienia i ściągawkę.
+Baza Danych w Chmurze (Serwer) — przechowuje quizy i synchronizuje punkty na żywo w trybie `Gra na żywo`.
+Dwa przygotowane warianty tematyczne do pokazu:
+Wariant A (szkolny): Program Paint — narzędzia, skróty klawiszowe i formaty plików graficznych (Klasa 5) + zapasowy zapisany quiz na wypadek wolnego szkolnego Wi-Fi.
+Wariant B (świąteczny): Zabawny Turniej Mikołajkowy dla całej klasy.

@@ -2192,3 +2192,27 @@ Status Pacjenta
 3. **Sprawy Medyczne & ZUS (Oddział Hematologiczny w Wałbrzychu):**
    * **Objawy śluzówkowe & wymaz:** Zgłoszono na obchodzie wczesne podrażnienie w jamie ustnej (typowa reakcja w fazie aplazji po CLAG-M przy `NEU 0,07`) — na jutro rano (`08.12.2026`) zaplanowano wymaz z gardła **na czczo** (bez jedzenia, picia, mycia zębów i smarowania śluzówek przed pobraniem).
    * **Dokumenty do ZUS (przed komisją rentową):** Wygenerowano jednostronicowe zaświadczenie lekarskie PDF **`Zaswiadczenie_Hospitalizacja_ZUS_Wojciech_Czyzyk.pdf`** do podbicia przez lekarza na oddziale oraz przygotowano treść pisma przewodniego **POG** do wysyłki przez PUE ZUS wraz z wynikiem morfologii z `06.12.2026`.
+
+---
+
+## ✅ Aktualizacja Contextu (`08.12.2026` — Popołudnie): Domena Produkcyjna `quiz-apex.pages.dev` & Publiczna Biblioteka Twórcy (`profil.html`)
+
+### 1. Nowe wdrożenia i naprawione błędy
+* **Domena produkcyjna Cloudflare Pages (`https://pages.dev`):**
+  * Podpięta do repozytorium `apex-quiz` i dopisana w **Firebase Authentication ➔ Authorized domains**, dzięki czemu logowanie Google, gra na żywo (`APEX Live`) oraz udostępnianie linków działają w sieciach szkolnych z blokadą `github.io` (np. SP nr 2).
+* **Adaptacyjna kompresja zdjęć w `apex-config.js` + limit paczki PRO:**
+  * Rozdzielono limity paczek na `MAX_TOTAL_BATCH_MB: 2` (plan darmowy) oraz `PRO_MAX_BATCH_MB: 4.5` (plan PRO — etykieta i walidacja w `dashboard.js`).
+  * Wprowadzono 4-stopniowy kompresor adaptacyjny w `resizeSingleImage(file)` (`1024px / 0.78` ➔ `1024px / 0.65` ➔ `880px / 0.62` ➔ `780px / 0.55`), dzięki czemu 9 gęstych stron z mapami geograficznymi przeszło za 1. razem i wygenerowało quiz w `13,9 s`.
+* **Izolowany silnik wydruku A4 (`dashboard.js`):**
+  * Zastąpiono problematyczne ukrycie CSS `@media print` dynamiczną, ukrytą ramką `<iframe>` przy kliknięciu `#btn-print-cheatsheet` — **Test PDF**, **Klucz PDF** oraz **Ściągawka A4** startują teraz idealnie od 1. linijki i nie generują pustych stron w żadnej przeglądarce.
+* **Jakość pytań ze zdjęć w `Make.com`:**
+  * Dopisano w prompcie Gemini zakaz odwoływania się do położenia elementów na mapie/ilustracji (np. „widocznych na mapie powyżej”) oraz zakaz zapisu dolarowego LaTeX (`$X$`), aby każdy **Test PDF** i quiz był w 100% samodzielny bez dostępu do zdjęcia.
+* **Publiczna Strona Biblioteki Twórcy (`profil.html`) + Unikalny `nick_slug`:**
+  * Dodano w `dashboard.html` i `dashboard.js` checkbox **`🌐 Widoczny na mojej stronie publicznej`** (`isPublic: true/false` w `quizzes/{quizId}`) oraz przyciski kopiowania i podglądu strony twórcy.
+  * W `users/{uid}` zapisywany jest unikalny `nick_slug` (z walidacją duplikatów przy zapisie nicku w pulpicie).
+  * Zaktualizowano reguły Firestore: `allow read: if true;` w `users/{userId}` oraz `allow list: if resource.data.isPublic == true || ...;` w `quizzes/{quizId}` (przy pełnym zachowaniu uprawnień admina `wojciechczyzyk@gmail.com` i `generation_logs`).
+  * W `profil.html` wbudowano modułowe sekcje `data-plik="sekcje/..."` (z ochroną `!/<!doctype\s+html/i.test(html)` przed SPA fallbackiem Cloudflare).
+  * **Ważna lekcja dot. Cloudflare Pages:** Nie należy używać agresywnego `_redirects` z `/*` (powoduje przechwycenie strony głównej `/` lub pętle z *Pretty URLs*); stabilny routing działa przez `profil.html?nick=WojciechC` (oraz czysty adres `https://pages.dev` po zapisaniu `nick_slug` w pulpicie).
+
+### 2. Kolejny zaplanowany krok (gdy autor wypocznie)
+* **Edytor wizytówki z poziomu pulpitu (bez edycji HTML):** Dodanie w okienku edycji profilu w `dashboard.html` pola tekstowego na opis/powitanie oraz uploadu baneru graficznego (kompresowanego przez `resizeSingleImage`), wyświetlanego automatycznie w górnej karcie na `profil.html`.

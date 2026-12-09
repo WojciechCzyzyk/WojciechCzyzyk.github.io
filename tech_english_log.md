@@ -298,3 +298,19 @@
   - `edge cases` — przypadki brzegowe / nietypowe błędy wychodzące w realnym użyciu
   - `social proof` — społeczny dowód słuszności (prawdziwe opinie użytkowników budujące zaufanie)
   - `Does that sound clear to you?` / `Does that make sense?` — naturalne pytanie zamykające wyjaśnienie (zamiast *Does it sound clear for you?*)
+
+---
+
+### Sesja #19 (09.12.2026) — API Security, TLS In Transit vs RAM & Server-Side Proxy (`APEX Quiz` & Make.com)
+* **Wynik KPI słownictwa:** 5 / 5 pojęć (**100%** — zaliczone wszystkie: `attack surface`, `in transit vs at rest`, `obfuscation`, `server-side proxy`, `volatile memory (RAM)`).
+* **Pytanie rekrutacyjne / architektoniczne:** *"Why shouldn't a web frontend call an external AI API directly using an encrypted HTTPS connection, even if the API key is fetched on the fly and never saved to local storage?"*
+* **Wersja „Pro” (Do utrwalenia):**
+  > *"First of all, HTTPS only protects data **in transit**, not inside the user's device. Even if the browser doesn't save the key to disk, it still has to decrypt it into **volatile memory (RAM)** for a split second to build a new request to the AI server, where anyone can inspect it via DevTools. Moreover, relying on client-side **obfuscation** does not solve this problem. Therefore, I keep the API key on a **server-side proxy** like Make.com so that nobody can see it in the browser, which significantly reduces our **attack surface**. Does that make sense?"*
+* **Słownictwo i zwroty do utrwalenia (Feedback Loop):**
+  - `so that nobody can see it` — bez podwójnego przeczenia (po `nobody` używamy `can` / `could`, zamiast *nobody couldn't*)
+  - `on the Make server` / `in the browser` — przedimek określony `the` przed pojedynczymi rzeczownikami policzalnymi
+  - `in transit vs at rest` — w przesyle (w sieci) vs w spoczynku (na dysku/w bazie)
+  - `volatile memory (RAM)` — pamięć ulotna / operacyjna
+  - `attack surface` — powierzchnia ataku (punkty podatne na podejrzenie lub naruszenie bezpieczeństwa)
+  - `obfuscation` — zaciemnianie kodu (ukrycie logiki lub klucza po stronie klienta)
+  - `server-side proxy` — pośrednik po stronie serwera chroniący klucze API i logikę biznesową

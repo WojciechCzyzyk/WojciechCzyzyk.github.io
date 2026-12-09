@@ -2251,3 +2251,17 @@ Wariant B (świąteczny): Zabawny Turniej Mikołajkowy dla całej klasy.
 
 2. **Status Pacjenta & Regeneracja (Wałbrzych — Oddział Hematologii):**
    * Zakończenie wieczornej sesji koncepcyjnej; przejście w tryb odpoczynku nocnego na płasko (odciążenie odcinka `Th6–Th8`, gorset ortopedyczny przy każdej pionizacji oraz dalsza profilaktyka śluzówek i wkłucia `CVC` w fazie regeneracji po cyklu `CLAG-M`).
+
+#### 📅 Wpis: 09.12.2026 (Poranek — Pełna Pula Dotacji PFRON v32, Uzasadnienie Bezpieczeństwa Make.com dla Bartka & Przespana Noc)
+
+1. **Aktualizacja Teczki Kosztorysowo-Ofertowej PFRON (`Kompletna_Teczka_Kosztorys_i_Oferty_PFRON_APEX-v32.pdf`):**
+   * Przeliczono cały wniosek pod pełną ustawową pulę **139 755,15 zł brutto** (15× przeciętne wynagrodzenie GUS `9 317,01 zł` przy zobowiązaniu 24 mies.):
+     * **Pozycja nr 1 (Samochód osobowy SUV/MPV):** podniesiona z `45 260,00 zł` do **`68 000,00 zł`** (**48,66%** budżetu — bezpiecznie poniżej niepodważalnego przez komisje PUP progu 50%).
+     * **Pozycja nr 11 (Rezerwa rozwojowa):** wyodrębniono **`17 015,15 zł`** (co wraz z Poz. 2–10 daje **51,34%** udziału sprzętu merytorycznego) wraz z katalogiem 6 pozycji do rozważenia przed złożeniem wniosku w 2027 r. (priorytet: zestaw **Smart School UHF RFID + NFC**, dodatkowe laptopy uczniowskie, oscyloskop + zasilacz laboratoryjny, podajnik kolorów AMS do druku 3D, zestawy AI Vision & Edge Computing oraz mobilna stacja zasilania LiFePO4).
+   * **Zabezpieczenie umowy (blokada 120% = `167 706,18 zł`):** Pokrycie z lokaty Mamy (`150 000,00 zł`) + własne środki z wypłaty Cardif (`17 706,18 zł` z otrzymanych `22 537,76 zł`), bez zrywania lokat i bez dodatkowych poręczycieli.
+
+2. **Przygotowanie Prezentacji Bartka (`APEX Quiz` — Architektura Bezpieczeństwa):**
+   * Opracowano proste wyjaśnienie roli serwera **Make.com** jako warstwy pośredniej chroniącej tajny klucz API Gemini oraz system prompt przed podejrzeniem w pamięci przeglądarki ucznia (`F12` / pamięć RAM między dwoma tunelami HTTPS) — wraz z gotowymi odpowiedziami na ewentualne pytania nauczycielki informatyki.
+
+3. **Status Pacjenta & Regeneracja (Wałbrzych — Oddział Hematologii):**
+   * Cała noc przespana spokojnie do rana; oczekiwanie na poranną morfologię, wynik wymazu i obchód lekarski. Utrzymywany reżim ochrony odcinka `Th6–Th8` (odpoczynek na płasko bez gorsetu, sztywny gorset przy każdej pionizacji) oraz łagodna pielęgnacja śluzówek i wkłucia `CVC` w fazie regeneracji po cyklu `CLAG-M`.

@@ -314,3 +314,17 @@
   - `attack surface` — powierzchnia ataku (punkty podatne na podejrzenie lub naruszenie bezpieczeństwa)
   - `obfuscation` — zaciemnianie kodu (ukrycie logiki lub klucza po stronie klienta)
   - `server-side proxy` — pośrednik po stronie serwera chroniący klucze API i logikę biznesową
+
+---
+
+### Sesja #20 (12.12.2026) — Additive Manufacturing, CoreXY Kinematics & Rapid Prototyping (Bambu Lab P1S)
+* **Wynik KPI słownictwa:** 5 / 5 pojęć (**100%** — zaliczone wszystkie: `CoreXY kinematics`, `enclosed chamber`, `warping`, `bed adhesion`, `rapid prototyping` + bonus: `inertia`).
+* **Pytanie rekrutacyjne / B2B:** *"In your APEX R&D lab and school workshops, you chose an enclosed CoreXY 3D printer with an automatic multi-material system (AMS) instead of an open bed-slinger printer. How does this hardware architecture improve print speed, reliability, and rapid prototyping across different materials like PLA and PETG?"*
+* **Wersja „Pro” (Do utrwalenia):**
+  > *"First of all, our 3D printer uses a **CoreXY kinematics** system. There are two main ways a 3D printer builds a model. In traditional designs, the **print bed** moves back and forth, which creates high **inertia** because the bed is heavy. Every movement of a heavy bed generates vibrations that can spoil the printed part. In our printer, only the lightweight **printhead** moves quickly in X and Y, while the bed moves slowly on a single Z axis. Moreover, the printer has an **enclosed chamber** that protects the print against temperature drops—which in turn improves **bed adhesion** and prevents **warping**. In the end, the lightweight printhead moves much faster, ensuring reliable quality and **rapid prototyping**. Does that make sense?"*
+* **Słownictwo i zwroty do utrwalenia (Feedback Loop):**
+  - `improves bed adhesion and prevents warping` — poprawia przyczepność do stołu i zapobiega podwijaniu się rogów (pamiętaj: *bed adhesion* to zaleta, więc ją *poprawiamy*, a *warping* to wada, więc jej *zapobiegamy*)
+  - `print bed` / `printhead` — stół roboczy / głowica drukująca (zamiast ogólnego *table* / *head*)
+  - `Moreover` — ponadto / co więcej (pisownia przez `eo`, zamiast *Morover*)
+  - `vibrations` / `shakes` — wibracje / wstrząsy (pisownia *shakes*, zamiast *shaeks*)
+  - `heavy` — ciężki (pisownia przez `y`, zamiast *heave*)

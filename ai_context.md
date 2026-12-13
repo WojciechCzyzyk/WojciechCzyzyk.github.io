@@ -2283,3 +2283,14 @@ Wariant B (świąteczny): Zabawny Turniej Mikołajkowy dla całej klasy.
 
 4. **Status Pacjenta & Regeneracja (Wałbrzych — Oddział Hematologii):**
    * Sesja prowadzona w spokojnym trybie *light* z łóżka w trakcie regeneracji parametrów krwi po cyklu `CLAG-M`; utrzymywany stały reżim odciążania kręgosłupa `Th6–Th8` na płasko (sztywny gorset ortopedyczny przy każdej pionizacji).
+
+#### 📅 Uzupełnienie wieczorne: 13.12.2026 (17:45 — Zestawy Treningowe Tech English w APEX Quiz & Walidacja Rynkowa u Lekarza Prowadzącego)
+
+1. **Trening Językowy (`APEX Quiz` + `tech_english_log.md`):**
+   * Przygotowano 2 dedykowane 10-pytaniowe zestawy treningowe (Seria 1: czasowniki i kolokacje z sesji #21–#23 pod ofertę RITS; Seria 2: czasowniki inżynierskie *Action Verbs* z sesji #1–#20) do przećwiczenia bezpośrednio w aplikacji `APEX Quiz`.
+
+2. **Walidacja Rynkowa (Customer Discovery — Szpital Wałbrzych):**
+   * Przekazano kolejną wizytówkę lekarzowi prowadzącemu (posiadającemu dzieci w wieku szkolnym zbliżonym do Baty i Krzysia) w celu przetestowania w praktyce generatora `APEX Quiz` na realnym materiale szkolnym.
+
+3. **Status Pacjenta & Regeneracja (Wałbrzych — Oddział Hematologii):**
+   * Zakończenie sesji przy komputerze przed kolacją; przejście w tryb odpoczynku na płasko (odciążenie odcinka `Th6–Th8`, sztywny gorset ortopedyczny przy każdej pionizacji).

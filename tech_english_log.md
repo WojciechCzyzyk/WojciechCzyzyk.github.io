@@ -340,3 +340,14 @@
   - `perform root-cause analysis (RCA)` — przeprowadzić analizę przyczyny źródłowej (zamiast *make*)
   - `in a real-time system` / `in an older system` — przedimki `a` / `an` przed pojedynczymi rzeczownikami policzalnymi
   - `where these issues exist` (lub `where this issue exists`) — końcówka `-s` w 3. osobie l.poj.
+### Sesja #22 (13.12.2026) — SQL High Concurrency, Write Queues & Production Telemetry (RITS Senior C++ Benchmark)
+* **Wynik KPI słownictwa:** 5 / 5 pojęć (**100%** — zaliczone wszystkie: `high throughput`, `high concurrency`, `ACID transactions`, `row-level locking`, `deadlocked`, `telemetry and logs` + własny argument o kolejce zapisu `write queue`).
+* **Pytanie rekrutacyjne:** *"Our post-trade workflows process thousands of transactions in real time and store them in a relational SQL database. How do you ensure data integrity under high concurrency without causing database deadlocks, and how do you approach troubleshooting a critical production incident?"*
+* **Wersja „Pro” (Do utrwalenia):**
+  > *"First of all, when you have to handle multiple transactions at the same time while ensuring data integrity, your system needs to support **high throughput** and **high concurrency**. To achieve that, I choose a reliable **SQL database** and implement a **write queue** before the database layer so that no queries are lost during traffic spikes. Moreover, all database operations must be wrapped in **ACID transactions** using **row-level locking**. As a result, any error during reading or writing will not corrupt data integrity, and these mechanisms prevent threads from becoming **deadlocked**. In the end, I always implement detailed **telemetry and logs** to ensure all transactions are processed correctly and to quickly diagnose any production anomalies. Does that make sense?"*
+* **Słownictwo i zwroty do utrwalenia (Feedback Loop):**
+  - `database` / `system` / `writing` — pisownia (zamiast *databese*, *sytem*, *writting*)
+  - `some kind of queue` / `write queue` — pewnego rodzaju kolejka / kolejka zapisu (zamiast *same kind*)
+  - `no queries are lost` / `no queries will be lost` — żadne zapytania nie giną (zamiast *don't will be lost*)
+  - `to ensure` (lub `to be sure`) — zapewnić (bez `be` przed czasownikiem `ensure`)
+  - `This ensures...` — końcówka `-s` w 3. osobie l.poj.

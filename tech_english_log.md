@@ -328,3 +328,15 @@
   - `Moreover` — ponadto / co więcej (pisownia przez `eo`, zamiast *Morover*)
   - `vibrations` / `shakes` — wibracje / wstrząsy (pisownia *shakes*, zamiast *shaeks*)
   - `heavy` — ciężki (pisownia przez `y`, zamiast *heave*)
+
+### Sesja #21 (13.12.2026) — Deterministic Memory Management, Concurrency & RCA (RITS Senior C++ Benchmark)
+* **Wynik KPI słownictwa:** 5 / 5 pojęć (**100%** — zaliczone wszystkie: `pre-allocate memory`, `memory fragmentation`, `race condition`, `root-cause analysis (RCA)`, `modernize legacy code` + pełny szkielet `First of all`, `Moreover`, `In the end`, `Does that make sense?`).
+* **Pytanie rekrutacyjne:** *"In a low-latency trading or real-time system, dynamic memory allocation at runtime and poorly isolated threads can cause unpredictable spikes in latency. Based on your C++ experience, how do you manage memory and concurrency to keep performance deterministic and avoid production bottlenecks?"*
+* **Wersja „Pro” (Do utrwalenia):**
+  > *"First of all, to keep performance deterministic when designing a system, I must predict in advance how threads will compete for shared resources. If you **pre-allocate memory** using a dedicated **memory pool**, you completely avoid **memory fragmentation** in a real-time system. Moreover, by isolating those buffers per thread, you also eliminate **race conditions** over shared resources. In the end, in an older system where these issues exist, you can perform **root-cause analysis (RCA)** and gradually **modernize legacy code** to improve overall stability. Does that make sense?"*
+* **Słownictwo i zwroty do utrwalenia (Feedback Loop):**
+  - `If you pre-allocate memory...` — tryb warunkowy 0 (ogólna prawda techniczna: czas teraźniejszy bez `-d`)
+  - `you also avoid / eliminate` — przysłówek `also` stawiamy przed czasownikiem głównym + przecinek po `Moreover,`
+  - `perform root-cause analysis (RCA)` — przeprowadzić analizę przyczyny źródłowej (zamiast *make*)
+  - `in a real-time system` / `in an older system` — przedimki `a` / `an` przed pojedynczymi rzeczownikami policzalnymi
+  - `where these issues exist` (lub `where this issue exists`) — końcówka `-s` w 3. osobie l.poj.

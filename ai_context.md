@@ -2294,3 +2294,17 @@ Wariant B (świąteczny): Zabawny Turniej Mikołajkowy dla całej klasy.
 
 3. **Status Pacjenta & Regeneracja (Wałbrzych — Oddział Hematologii):**
    * Zakończenie sesji przy komputerze przed kolacją; przejście w tryb odpoczynku na płasko (odciążenie odcinka `Th6–Th8`, sztywny gorset ortopedyczny przy każdej pionizacji).
+
+
+#### 🎯 PUNKT WZNOWIENIA NA KOLEJNĄ SESJĘ (Poniedziałek, 14.12.2026)
+1. **Priorytet #1 (Rano): Niskopoziomowe „tajemnice sieci” w C++ pod ofertę Senior C++ RITS (`50–65 USD/h B2B`, termin zgłoszenia do `02.01.2027`):**
+   * Dlaczego wyłącza się **algorytm Nagle’a** flagą **`TCP_NODELAY`** (`setsockopt`) w systemach niskich opóźnień.
+   * Jak działają notowania giełdowe po **`UDP Multicast`** i jak odtwarza się zgubione pakiety po numerach sekwencyjnych (*Gap Fill / Replay*).
+   * Buforowanie gniazd (*Socket Buffers*) i unikanie ukrytych opóźnień po stronie OS.
+2. **Priorytet #2: Trening Tech English (`tech_english_log.md`):**
+   * **Runda #24** (kolejki *lock-free* z `alignas(64)`, dwuetapowy przepływ *STP / Post-Trade* i rola Pythona w testach integracyjnych) + kolejna runda po omówieniu sieci.
+3. **Priorytet #3: Praktyka Python + C++20:**
+   * Napisanie pierwszego lekkiego skryptu testowego w **Pythonie** do symulacji i testów E2E/HIL sterownika rolet **`esp32-smart-blinds`**.
+4. **Kontekst bieżący (zdrowie i dom):**
+   * **Wałbrzych (Oddział Hematologii):** Regeneracja parametrów krwi po cyklu `CLAG-M` + stały reżim ochrony odcinka `Th6–Th8` (odpoczynek na płasko bez gorsetu, sztywny gorset ortopedyczny przy każdej pionizacji).
+   * **Dom / Rodzina:** Relacja z prezentacji Bartka z informatyki w SP nr 2 (`APEX Quiz` + `nslookup` / `tracert` / `F12`) oraz ewentualny feedback lekarza prowadzącego z testów `APEX Quiz` z dziećmi.

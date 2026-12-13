@@ -2265,3 +2265,21 @@ Wariant B (świąteczny): Zabawny Turniej Mikołajkowy dla całej klasy.
 
 3. **Status Pacjenta & Regeneracja (Wałbrzych — Oddział Hematologii):**
    * Cała noc przespana spokojnie do rana; oczekiwanie na poranną morfologię, wynik wymazu i obchód lekarski. Utrzymywany reżim ochrony odcinka `Th6–Th8` (odpoczynek na płasko bez gorsetu, sztywny gorset przy każdej pionizacji) oraz łagodna pielęgnacja śluzówek i wkłucia `CVC` w fazie regeneracji po cyklu `CLAG-M`.
+
+#### 📅 Wpis: 13.12.2026 (Analiza Oferty Senior C++ RITS, Plan Przygotowań do 02.01.2027, 3 Sesje Tech English #21–#23 & Zimowy Komiks Ekipy)
+
+1. **Strategia Rekrutacyjna & Benchmark Rynkowy (`Senior C++ Developer — RITS`):**
+   * Przeanalizowano zdalną ofertę B2B (`50–65 USD/h netto`, ważna do `02.01.2027`) w obszarze systemów transakcyjnych niskich opóźnień (*Real-Time Trading, STP, Post-Trade, FIX Protocol, C++11–20, SQL, Python*).
+   * Potwierdzono **85–90% dopasowania merytorycznego** na bazie doświadczenia w deterministycznym ARM7 (własne pule pamięci, separacja Top-Half/Bottom-Half), C++/MFC (Visual Studio, modernizacja legacy C, wielowątkowość), SQL (ACID, blokady wierszy/tabel) oraz narzędzi AI.
+   * **Plan do końca roku (bez presji, z ciekawości rynkowej):** Do `02.01.2027` przerobienie kluczowych zagadnień z oferty w języku angielskim (w tym kolejki *lock-free* z `alignas(64)`, *STP / Post-Trade* i *idempotency*), napisanie automatycznych skryptów testowych w **Pythonie** do projektu **`esp32-smart-blinds`** (praktyczny dowód użycia Pythona do symulacji ruchu i testów E2E/HIL) oraz wysłanie zgłoszenia.
+
+2. **Trening Tech English — Zaliczone 3 Sesje na 100% KPI (`tech_english_log.md`):**
+   * **Sesja #21 (`100% KPI`):** *Deterministic Memory Management, Concurrency & RCA* (`pre-allocate memory`, `memory fragmentation`, `race condition`, `root-cause analysis (RCA)`, `modernize legacy code`).
+   * **Sesja #22 (`100% KPI`):** *SQL High Concurrency, Write Queues & Production Telemetry* (`high throughput`, `high concurrency`, `ACID transactions`, `row-level locking`, `deadlocked`, `telemetry and logs` + kolejka zapisu `write queue`).
+   * **Sesja #23 (`100% KPI`):** *Low-Latency C++, Kernel Bypass & Zero-Copy Parsing* (`kernel bypass`, `context switching`, `busy polling`, `critical path`, `zero-copy parsing` + `std::string_view`, `std::from_chars`).
+
+3. **Ekosystem Rodzinny & Grafika (`ola/`):**
+   * Wygenerowano zimową ilustrację **`Operacja: Odśnieżanie Podjazdu v1.0`** oraz **4-kadrowy komiks** z udziałem ekipy R&D (`Bata`, `Ys`, `CEO Olusia` z różową łopatką oraz koci dział QA `Szczerbi i Banan`) — do dopisania w `mapa_projektow.md` po zapisaniu w repozytorium.
+
+4. **Status Pacjenta & Regeneracja (Wałbrzych — Oddział Hematologii):**
+   * Sesja prowadzona w spokojnym trybie *light* z łóżka w trakcie regeneracji parametrów krwi po cyklu `CLAG-M`; utrzymywany stały reżim odciążania kręgosłupa `Th6–Th8` na płasko (sztywny gorset ortopedyczny przy każdej pionizacji).

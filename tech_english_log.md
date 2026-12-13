@@ -351,3 +351,13 @@
   - `no queries are lost` / `no queries will be lost` — żadne zapytania nie giną (zamiast *don't will be lost*)
   - `to ensure` (lub `to be sure`) — zapewnić (bez `be` przed czasownikiem `ensure`)
   - `This ensures...` — końcówka `-s` w 3. osobie l.poj.
+### Sesja #23 (13.12.2026) — Low-Latency C++, Kernel Bypass & Zero-Copy Parsing (RITS Senior C++ Benchmark)
+* **Wynik KPI słownictwa:** 5 / 5 pojęć (**100%** — zaliczone wszystkie: `kernel bypass`, `context switching`, `busy polling`, `critical path`, `zero-copy parsing` + konkretne narzędzia C++17/20: `std::string_view`, `std::from_chars`).
+* **Pytanie rekrutacyjne:** *"In a low-latency trading backend handling FIX protocol messages over TCP, the standard operating system network stack and dynamic memory allocations introduce unacceptable latency spikes. Based on your low-level C++ and hardware background, how would you minimize packet-processing latency on the critical path?"*
+* **Wersja „Pro” (Do utrwalenia):**
+  > *"First of all, instead of relying on the standard OS network stack, we use **kernel bypass**. This allows us to pin our **thread** to a dedicated CPU core so no other threads can run there. This ensures that we avoid **context switching** and save precious microseconds. That single thread operates using **busy polling**—continuously reading a ring **buffer** to check if new data has arrived, which is much faster than handling OS **interrupts**. Moreover, on the **critical path**, we apply **zero-copy parsing** using modern C++ features like `std::string_view` and `std::from_chars`. In this way, we avoid dynamically allocating memory, which would add unpredictable latency. Does that make sense?"*
+* **Słownictwo i zwroty do utrwalenia (Feedback Loop):**
+  - `thread` vs `threat` — wątek (`thread` przez `d`) vs zagrożenie (`threat` przez `t`)
+  - `processor` / `dedicated` / `buffer` / `faster than` — pisownia do utrwalenia
+  - `instead of handling` / `avoid allocating` — forma `-ing` po `instead of` oraz po `avoid`
+  - `OS interrupts` — przerwania sprzętowe/systemowe (zamiast *interruptions*)

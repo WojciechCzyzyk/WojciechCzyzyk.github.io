@@ -2308,3 +2308,25 @@ Wariant B (świąteczny): Zabawny Turniej Mikołajkowy dla całej klasy.
 4. **Kontekst bieżący (zdrowie i dom):**
    * **Wałbrzych (Oddział Hematologii):** Regeneracja parametrów krwi po cyklu `CLAG-M` + stały reżim ochrony odcinka `Th6–Th8` (odpoczynek na płasko bez gorsetu, sztywny gorset ortopedyczny przy każdej pionizacji).
    * **Dom / Rodzina:** Relacja z prezentacji Bartka z informatyki w SP nr 2 (`APEX Quiz` + `nslookup` / `tracert` / `F12`) oraz ewentualny feedback lekarza prowadzącego z testów `APEX Quiz` z dziećmi.
+#### 📅 Wpis: 14.12.2026 (Poniedziałek — Renta ZUS do 31.12.2027, Morfologia w 9. Dniu po CLAG-M, Komplet Sieciowy dla Bartka & Niskopoziomowe Sieci w C++)
+
+1. **Status Medyczny & Przełom Formalno-Finansowy (Wałbrzych — Oddział Hematologii):**
+   * **Morfologia w 9. dniu po cyklu `CLAG-M`:** Płytki `PLT 49 tys.` (po wczorajszym toczeniu — bezpiecznie, bez potrzeby kolejnego przetaczania dziś), hemoglobina `HGB 11,0 g/dl`, białe krwinki `WBC 0,0` (planowy dołek / *nadir* przed odbiciem szpiku w oknie 12–18. dnia); wyraźnie lepsze samopoczucie ogólne. Utrzymywany reżim ochrony odcinka `Th6–Th8` (odpoczynek na płasko bez gorsetu, sztywny gorset ortopedyczny przy każdej pionizacji).
+   * **Przyznana Renta ZUS do `31.12.2027`:** Po porannej konsultacji telefonicznej z ZUS potwierdzono orzeczenie o **całkowitej niezdolności do pracy do `31.12.2027`** (komisja zaoczna z `13.12.2026`, oczekiwanie na doręczenie / skan na eZUS, 14 dni na uprawomocnienie, a następnie wypłata z wyrównaniem wstecz od złożenia wniosku). Status rencisty niezdolnego do pracy w pełni uprawnia do rejestracji w PUP Jelenia Góra jako osoba poszukująca pracy niepozostająca w zatrudnieniu i ubiegania się o pełną dotację **PFRON (`139 755,15 zł`)** na Akademię APEX w 2027 r.
+
+2. **Komplet Materiałów na Prezentację Bartka z Informatyki (SP nr 2 — Klasa 5):**
+   * Przeprojektowano i wygenerowano poziomą planszę ze schematem sieciowym **`Schemat_Siec_Bartek_A4_Poziomo.pdf`** (2 komputery w sieci lokalnej `255.255.255.0`, rozróżnianie aplikacji po portach `WWW :230` i `Roblox :231`, zintegrowany blok **Router + Szkolny Firewall** z pełną **Tablicą NAT**, serwer DNS, chmura Cloudflare Pages i repozytorium GitHub).
+   * Przygotowano 2 warianty jednostronicowej ściągawki A4 (Strona 2 do kompletu): metaforyczny (`Sciagawka_Do_Schematu_Bartek_Strona2.pdf`) oraz docelowy techniczny **`Sciagawka_Techniczna_Do_Schematu_Bartek_Strona2-v2.pdf`** (uzupełniony o budowę adresu IPv4: 4 liczby 8-bitowe w zakresie `0–255`, \(2^8 = 256\) wartości z czasów komputerów 8-bitowych) + gotowy prompt do 8-pytaniowego quizu w **APEX Quiz**.
+   * *(Do dopisania w `mapa_projektow.md` po zapisaniu w repozytorium: `inne/bartek/Schemat_Siec_Bartek_A4_Poziomo.pdf` oraz `inne/bartek/Sciagawka_Techniczna_Do_Schematu_Bartek_Strona2-v2.pdf`).*
+
+3. **Przygotowania pod Ofertę Senior C++ RITS (`02.01.2027`) & Tech English (`tech_english_log.md`):**
+   * **Niskopoziomowe sieci w C++ (Low-Latency Trading):** Rozpracowano algorytm Nagle’a i wyłączanie go flagą **`TCP_NODELAY`** (`setsockopt`), przewagę **`UDP Multicast`** nad TCP dla notowań rynkowych (brak *head-of-line blocking* + wykrywanie luk po `SeqNum` i odtwarzanie *Gap Fill*), oraz strojenie buforów gniazd (**`SO_RCVBUF`** vs **`SO_SNDBUF`**).
+   * **Trening Tech English — Sesja #24 (`100% KPI`):** Zaliczono rundę sprawdzającą z sieci w tradingu (`Nagle's algorithm`, `TCP_NODELAY`, `UDP Multicast`, `sequence number`, `head-of-line blocking`, `socket buffers`) oraz dobrano kanały YouTube do biernego osłuchiwania się ze słownictwem (**Hussein Nasser — Network Engineering**, **ByteByteGo**, **Low Level**, **CppCon**).
+
+#### 🎯 PUNKT WZNOWIENIA NA JUTRO (Wtorek, 15.12.2026)
+1. **Priorytet #1: Praktyka Python + C++20 na poligonie `esp32-smart-blinds`:**
+   * Napisanie pierwszego lekkiego, automatycznego skryptu testowego w **Pythonie** (symulacja ruchu i weryfikacja budżetu prądowego 1 przekaźnika naraz oraz obliczeń procentowych w sterowniku rolet) jako żywy dowód praktyczny do CV i na rozmowę w RITS.
+2. **Priorytet #2: Trening Tech English (`tech_english_log.md`):**
+   * **Sesja #25** (kolejki *lock-free* z `alignas(64)`, przepływ *STP / Post-Trade* i rola Pythona w testach integracyjnych).
+3. **Kontekst bieżący:**
+   * Regeneracja po cyklu `CLAG-M` (10. dzień po wlewach) + stała ochrona odcinka `Th6–Th8` na płasko.

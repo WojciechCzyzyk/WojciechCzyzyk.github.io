@@ -361,3 +361,15 @@
   - `processor` / `dedicated` / `buffer` / `faster than` — pisownia do utrwalenia
   - `instead of handling` / `avoid allocating` — forma `-ing` po `instead of` oraz po `avoid`
   - `OS interrupts` — przerwania sprzętowe/systemowe (zamiast *interruptions*)
+
+### Sesja #24 (14.12.2026) — Low-Latency Networking: TCP_NODELAY, UDP Multicast & Socket Buffers (RITS Benchmark)
+* **Wynik KPI słownictwa:** 5 / 5 pojęć (**100%** — zaliczone wszystkie: `Nagle's algorithm`, `TCP_NODELAY`, `UDP Multicast`, `sequence number`, `head-of-line blocking`, `socket buffers` + pełny szkielet `First of all`, `Moreover`, `Furthermore`, `In the end`, `Does that make sense?`).
+* **Pytanie rekrutacyjne:** *"In a low-latency trading system, why do we disable Nagle's algorithm on TCP order-entry sockets, why do we prefer UDP Multicast for market data feeds, and how do we tune OS socket buffers to handle traffic bursts?"*
+* **Wersja „Pro” (Do utrwalenia):**
+  > *"First of all, in a low-latency trading system, we tune every single component of our software to ensure maximum efficiency. One of these mechanisms is **Nagle's algorithm**, which normally groups small packets into a larger one before sending. While this avoids clogging the network with small chunks of data, it introduces unacceptable latency. Therefore, we disable **Nagle's algorithm** by setting the **`TCP_NODELAY`** flag when creating a TCP socket. Moreover, trading systems use **UDP Multicast** for market data—meaning all data is sent once by the exchange so everyone receives it at the exact same time. Adding a **sequence number** to every UDP packet allows us to detect any lost packets immediately. Furthermore, if we used TCP instead of UDP, a single lost packet would cause **head-of-line blocking**. In the end, we tune **socket buffers** by increasing the receive buffer to prevent packet drops during traffic bursts, while keeping the send buffer small so large queues cannot form. Does that make sense?"*
+* **Słownictwo i zwroty do utrwalenia (Feedback Loop):**
+  - `data` vs `date` — dane (`data`) vs data w kalendarzu (`date`)
+  - `receive` — pisownia przez `ei` po literze `c` (zamiast *recieve*)
+  - `instead of UDP` — zawsze z przyimkiem `of`
+  - `when creating a TCP socket` — forma `-ing` po `when`
+  - `all data is sent` / `everyone receives` — strona bierna (`is sent`) oraz końcówka `-s` po `everyone`

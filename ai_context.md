@@ -2330,3 +2330,30 @@ Wariant B (świąteczny): Zabawny Turniej Mikołajkowy dla całej klasy.
    * **Sesja #25** (kolejki *lock-free* z `alignas(64)`, przepływ *STP / Post-Trade* i rola Pythona w testach integracyjnych).
 3. **Kontekst bieżący:**
    * Regeneracja po cyklu `CLAG-M` (10. dzień po wlewach) + stała ochrona odcinka `Th6–Th8` na płasko.
+
+#### 📅 Wpis: 15.12.2026 (Wtorek — Morfologia w 10. Dniu po CLAG-M, Komplet Sieciowy + Matematyka Binarna dla Bartka, PFRON V38 & Pierwsze Testy HIL w Pythonie dla esp32-smart-blinds)
+
+1. **Status Medyczny (Wałbrzych — Oddział Hematologii):**
+   * **Morfologia w 10. dniu po cyklu `CLAG-M`:** Płytki `PLT 39 tys.` (stabilny, bezpieczny poziom — bez potrzeby kolejnego przetaczania KKP dziś; planowy środek aplazji przed odbiciem szpiku w oknie 12.–18. dnia). Utrzymywany reżim ochrony odcinka `Th6–Th8` (odpoczynek na płasko po obiedzie bez gorsetu, sztywny gorset ortopedyczny przy każdej pionizacji).
+
+2. **Przygotowanie Prezentacji Bartka z Informatyki + Matematyka (SP nr 2 w Jeleniej Górze — Klasa 5):**
+   * Wygenerowano ostateczny, spójny adresowo komplet A4 do druku:
+     * **`Schemat_Siec_Bartek_A4_Poziomo-v3.pdf`** (`192.168.1.2` komputer Bartka z portami `WWW :230` i `Roblox :231`, `192.168.1.3` drugi komputer, zintegrowana brama **Router [`IP wewn.: 192.168.1.1` / `IP zewn.: 83.10.20.30`] + Szkolny Firewall** z **Tablicą NAT**, DNS, Cloudflare Pages i GitHub).
+     * **`Sciagawka_Techniczna_Do_Schematu_Bartek_Strona2-v3.pdf`** (przewodnik techniczny obejmujący budowę adresu IPv4 `0–255` na 8 bitach, pulę prywatną RFC 1918 + DHCP, NAT, DNS, Firewall oraz SNI / nagłówek `:authority`).
+     * **`Matematyka_System_Dwojkowy_IP_Maska_Bartek.pdf`** (tabela wag bitów `128..1`, kodowanie liczb `192`, `15`, `255`, maska `255.255.255.0` vs poszerzenie sieci na 500 urządzeń maską `255.255.254.0` i adres rozgłoszeniowy `192.168.1.255`) + gotowy prompt do 6-pytaniowego quizu w **APEX Quiz**.
+   * Potwierdzono zapisanie Bartka na bezpłatne 4-dniowe warsztaty NASK **„Klub Cyfrowych Możliwości”** w SP nr 2 w Jeleniej Górze (`26–29.01.2027`) — doskonały dowód otwartości szkoły na projekty edukacji cyfrowej i AI do wniosku PFRON.
+
+3. **Kosztorys Inwestycyjny PFRON — Wersja V38 (`Kompletna_Teczka_Kosztorys_i_Oferty_PFRON_APEX-v38.pdf`):**
+   * Utrzymano pełny bilans dotacji **`139 755,15 zł brutto`** (udział wyposażenia `51,34%` vs pojazd `48,66%`): dopisano **analizator/miernik mocy USB-C/USB-A 100 Hz z interfejsem PC/Python (FNIRSI FNB58 / FNB48)** w Poz. 5, **mobilną tablicę suchościeralno-magnetyczną 120×90 cm** (`450 zł`) w Poz. 4 oraz podniesiono system **2× mikroport bezprzewodowy 2,4 GHz USB-C/Jack** (`550 zł`) w Poz. 6 (korekta puli rezerwowej Poz. 12 do `10 346,15 zł`).
+
+4. **Przygotowania pod Ofertę Senior C++ RITS (`02.01.2027`) — Praktyka Python HIL + Tech English #25:**
+   * **Pierwszy skrypt testowy HIL w Pythonie (`test_blinds_hil.py`) dla `esp32-smart-blinds`:** Zbudowano i uruchomiono na laptopie symulator sprzętowy odwzorowujący `BlindsManager` i `BlindsSequencer` z 3 automatycznymi testami (`Test 1 PASS`: budżet USB max 1 przekaźnik / 150 mA przy `openAll()`; `Test 2 PASS`: matematyka `float` 50%; `Test 3 WARN`: wykrycie przełączenia `PIN_DIR` pod obciążeniem przy `emergencyStopAll()` ➔ zaprojektowano poprawkę kolejności odłączania pinów w `BlindsManager::writeHardwarePins`).
+   * **Trening Tech English — Sesja #25 (`100% KPI`):** Zaliczono rundę sprawdzającą z kolejek bez blokad i architektury backendowej (`lock-free ring buffer`, `false sharing / cache line` z `alignas(64)`, `Straight-Through Processing (STP)`, `idempotency`, `integration tests` w Pythonie) oraz przeanalizowano problem wyczerpania portów efemerycznych TCP (*ephemeral ports / connection pooling* wg Husseina Nassera).
+
+#### 🎯 PUNKT WZNOWIENIA NA KOLEJNĄ SESJĘ (Środa, 16.12.2026)
+1. **Priorytet #1: Praktyka Python + C++20 (`esp32-smart-blinds`):**
+   * Wprowadzenie poprawki `writeHardwarePins` (kolejność odłączania `PIN_PWR` przed `PIN_DIR`) w `BlindsManager.cpp` i `test_blinds_hil.py` (uzyskanie `3/3 PASS`) oraz dopisanie prostego parsera komend `Serial` (UART) w `main.cpp` pod komunikację z Pythonem (`pyserial`).
+2. **Priorytet #2: Przygotowania pod RITS (`02.01.2027`):**
+   * Runda #26 Tech English (np. bezpieczne odłączanie sprzętu, *graceful shutdown* i weryfikacja regresyjna w CI/CD) + przegląd akcentów w CV pod ofertę RITS.
+3. **Kontekst bieżący:**
+   * Regeneracja po cyklu `CLAG-M` (11. dzień po wlewach) + stała ochrona odcinka `Th6–Th8` na płasko.

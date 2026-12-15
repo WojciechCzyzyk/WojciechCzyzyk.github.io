@@ -373,3 +373,15 @@
   - `instead of UDP` — zawsze z przyimkiem `of`
   - `when creating a TCP socket` — forma `-ing` po `when`
   - `all data is sent` / `everyone receives` — strona bierna (`is sent`) oraz końcówka `-s` po `everyone`
+
+### Sesja #25 (15.12.2026) — Lock-Free Queues (alignas(64)), STP / Post-Trade & Python Integration Tests (RITS Benchmark)
+* **Wynik KPI słownictwa:** 5 / 5 pojęć (**100%** — zaliczone wszystkie: `lock-free ring buffer`, `false sharing / cache line`, `Straight-Through Processing (STP)`, `idempotency`, `integration tests`, `simulate traffic` + pełny szkielet `First of all`, `Moreover`, `Furthermore`, `Finally`, `Does that make sense?`).
+* **Pytanie rekrutacyjne:** *"In a real-time trading system, how do you separate ultra-fast order execution on the hot path from slower post-trade database workflows without blocking threads, and how do you use Python to validate your C++ services?"*
+* **Wersja „Pro” (Do utrwalenia):**
+  > *"First of all, I divide our system into two separate blocks. The first one is designed for ultra-fast execution of high-priority tasks using **lock-free ring buffers**. These buffers are protected against **false sharing** between the reader and writer threads by using the **`alignas(64)`** directive, which prevents the read and write indices from sharing the same **cache line**. Moreover, we introduce **idempotency** into the system to avoid processing duplicate messages. Furthermore, tasks with lower time-priority requirements are moved to a second thread or process. There, operations are recorded in the database and additional transaction details are enriched as part of **Straight-Through Processing (STP)**. Finally, we build **integration tests** using a lightweight testing application written in **Python** to **simulate traffic** and verify edge cases. Does that make sense?"*
+* **Słownictwo i zwroty do utrwalenia (Feedback Loop):**
+  - `alignas(64)` & `cache line` — dyrektywa C++11/17 rozdzielająca indeksy na osobne linie pamięci podręcznej Cache (zamiast *register* / *align(64)*)
+  - `protected against false sharing` — zabezpieczony przed czymś = `against` (zamiast *before*, które oznacza tylko kolejność w czasie)
+  - `additional` vs `addictional` — dodatkowy (`additional`, bez `c` — *addiction* to uzależnienie!)
+  - `These buffers are...` — liczba mnoga (`these` + `-s` + `are`)
+  - `system` — pisownia przez `s` (zamiast *sytem*)

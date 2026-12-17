@@ -385,3 +385,16 @@
   - `additional` vs `addictional` — dodatkowy (`additional`, bez `c` — *addiction* to uzależnienie!)
   - `These buffers are...` — liczba mnoga (`these` + `-s` + `are`)
   - `system` — pisownia przez `s` (zamiast *sytem*)
+
+
+### Sesja #26 (17.12.2026) — Explaining Security Risks & Trade-Offs to Non-Technical Clients (Luke's English Podcast #946)
+* **Wynik KPI słownictwa:** 5 / 5 pojęć (**100%** — zaliczone: `in layman's terms`, `the stakes are high`, `weigh up`, `opt out of`, `data leak`).
+* **Pytanie rekrutacyjne:** *"When you explain a security or reliability bug to a non-technical client, how do you describe the risk and the engineering decision you made?"*
+* **Wersja „Pro” (Do utrwalenia):**
+  > *"First of all, I explain complex IT issues **in layman's terms** to non-technical clients. They need to understand that **the stakes are high**, because the security and reliability of an IT system are critical. Moreover, you have to **weigh up** the pros and cons of different security options. If you oversimplify a system and **opt out of** some safeguards, a **data leak** can occur. Finally, if you add too many features to make it more reliable, you usually complicate the workflow, and users may reject it right away. Does that make sense?"*
+* **Słownictwo i zwroty do utrwalenia (Feedback Loop):**
+  - `you have to weigh up` — po `have` („musieć”) zawsze dodajemy `to`
+  - `pros and cons of security options` — relacja dopełniacza przez `of`
+  - `opt out of some features` — `some` (niektóre) zamiast `same` (takie same)
+  - `a data leak can occur` — po `can` zawsze bezokolicznik `occur` (bez `-s`)
+  - `to make it more reliable` — cel wyrażamy przez `to + czasownik`

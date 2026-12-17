@@ -2357,3 +2357,25 @@ Wariant B (świąteczny): Zabawny Turniej Mikołajkowy dla całej klasy.
    * Runda #26 Tech English (np. bezpieczne odłączanie sprzętu, *graceful shutdown* i weryfikacja regresyjna w CI/CD) + przegląd akcentów w CV pod ofertę RITS.
 3. **Kontekst bieżący:**
    * Regeneracja po cyklu `CLAG-M` (11. dzień po wlewach) + stała ochrona odcinka `Th6–Th8` na płasko.
+
+#### 📅 Wpis: 16–17.12.2026 (Środa–Czwartek — 12. Dzień po CLAG-M, Podwójny NAT / CGNAT, Zakresy IP dla Bartka, Testy HIL 3/3 PASS & Tech English #26)
+
+1. **Status Medyczny (Wałbrzych — Oddział Hematologii):**
+   * **17.12.2026 (12. dzień po zakończeniu cyklu `CLAG-M`):** Zaplanowane przetoczenie płytek krwi (KKP) na dnie aplazji przed spodziewanym odbiciem parametrów szpiku (dokładne wartości płytek z 16.12 i 17.12 do uzupełnienia po uzyskaniu wyniku od zespołu). Utrzymywany stały reżim ochrony odcinka `Th6–Th8` (odpoczynek na płasko bez gorsetu, sztywny gorset ortopedyczny przy każdej pionizacji).
+
+2. **Materiały Edukacyjne dla Bartka (Sieci Komputerowe — Prezentacja SP nr 2):**
+   * Wygenerowano jednostronicową ściągawkę A4 **`Zakresy_Adresow_IP_Prywatne_Publiczne_Bartek.pdf`** (pule prywatne RFC 1918: `10.x.x.x`, `172.16–31.x.x`, `192.168.x.x`; zakresy specjalne: `Loopback 127.x.x.x`, `APIPA 169.254.x.x`, `Multicast 224–239.x.x`; adresy publiczne).
+   * Zweryfikowano w praktyce na domowym routerze **Huawei B535-232** w sieci T-Mobile mechanizm **podwójnego NAT-u (CGNAT)**: LAN `192.168.8.1` ➔ WAN routera `10.182.225.28` (pula prywatna klasy A) ➔ publiczny adres wyjściowy operatora `37.30.14.5` (potwierdzony przez `ifconfig.me`), a także przeanalizowano rzeczywisty zrzut `netstat` (`127.0.0.1:5939` TeamViewer, stany `TIME_WAIT` portów efemerycznych, połączenia `192.168.8.114` na porty `443` i `5938`).
+   * Przygotowano ćwiczeniową wersję schematu sieciowego z pustymi polami adresów IP do samodzielnego uzupełnienia przez Bartka (pozostawiono adres sieci `192.168.1.0`, maskę `255.255.255.0`, porty oraz wpisy `192.168.1.2:230` i `192.168.1.3:130` w Tablicy NAT; wygenerowana w osobnej sesji).
+
+3. **Projekt `esp32-smart-blinds` (C++20 + Python HIL) & Sprzęt:**
+   * Zamówiono części do domowej skrzynki elektrycznej pod montaż sterownika rolet po powrocie ze szpitala.
+   * Zaktualizowano logikę `write_hardware_pins` w symulatorze **`test_blinds_hil.py`** (przy wyłączaniu `power_active == False` najpierw natychmiastowe odcięcie `PIN_PWR`, `50 ms` przerwy i dopiero reset `PIN_DIR`) — wszystkie 3 testy HIL przechodzą ze statusem **`3/3 PASS`**.
+
+4. **Trening Tech English (`tech_english_log.md`):**
+   * **Sesja #26 (`17.12.2026`, `100% KPI`):** Omówienie ryzyka bezpieczeństwa i kompromisów architektonicznych dla nietechnicznego klienta na bazie podcastu *Luke's English Podcast #946* (`in layman's terms`, `the stakes are high`, `weigh up`, `opt out of`, `data leak`).
+
+#### 🎯 PUNKT WZNOWIENIA — CZYSTA SESJA (`esp32-smart-blinds`, 17.12.2026)
+1. Przeniesienie poprawki `writeHardwarePins` (odcinanie `PIN_PWR` przed `PIN_DIR` przy zatrzymaniu) do kodu produkcyjnego C++20 w **`BlindsManager.cpp`**.
+2. Dopisanie lekkiego parsera komend `Serial` (UART) w **`main.cpp`** pod komunikację z testami w Pythonie (`pyserial`) i docelową integrację z zamówionymi elementami skrzynki elektrycznej.
+3. Ewentualne omówienie wybranych fragmentów składni Pythona z `test_blinds_hil.py`.

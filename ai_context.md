@@ -2379,3 +2379,22 @@ Wariant B (świąteczny): Zabawny Turniej Mikołajkowy dla całej klasy.
 1. Przeniesienie poprawki `writeHardwarePins` (odcinanie `PIN_PWR` przed `PIN_DIR` przy zatrzymaniu) do kodu produkcyjnego C++20 w **`BlindsManager.cpp`**.
 2. Dopisanie lekkiego parsera komend `Serial` (UART) w **`main.cpp`** pod komunikację z testami w Pythonie (`pyserial`) i docelową integrację z zamówionymi elementami skrzynki elektrycznej.
 3. Ewentualne omówienie wybranych fragmentów składni Pythona z `test_blinds_hil.py`.
+
+#### 📅 Wpis: 23.12.2026 (Wieczór — Regeneracja po CLAG-M bez nawrotu dreszczy, Sprawa Bartka z Wychowawcą, Skrypty Python HIL & Analiza Protokołu FIX pod RITS)
+
+1. **Status Medyczny (Wałbrzych — Oddział Hematologii, 18. dzień po cyklu `CLAG-M`):**
+   * **Morfologia krwi:** Płytki `PLT 24 tys./µl` (stabilny poziom po poniedziałkowym przetoczeniu KKP z `21.12.2026` przy `10 tys.`), hemoglobina `HGB 8,3 g/dl` (tłumaczy utrzymujące się osłabienie), krwinki białe `WBC ~0,03 × 10⁹/l` (planowa aplazja w oczekiwaniu na regenerację szpiku).
+   * **Objawy kliniczne:** Brak nawrotu napadów dreszczy i gorączki od 2 dni (skuteczna antybiotykoterapia po weekendowych skokach do `40°C`); zachowany reżim oszczędzania sił, pozycja na płasko bez gorsetu dla odcinka `Th6–Th8` oraz sztywny gorset ortopedyczny przy każdej pionizacji.
+
+2. **Ekosystem Rodzinny & Sukcesy Dzieci (`Bartek` i `Krzyś`):**
+   * **Prezentacja Bartka z informatyki (`SP nr 2`, klasa 5B):** Bartek zdobył **dwie oceny celujące (`6`)** — za prezentację o sieciach komputerowych (`Schemat_Siec_Bartek_A4_Poziomo-v3.pdf`, `Instrukcja_Prezentacji_Sieci_Bata.pdf`, quiz klasowy) oraz za własną stronę internetową (pewna `6` na półrocze). Po przykrej reakcji części klasy dotyczącej skrócenia czasu na gry pod koniec lekcji, sprawę zgłosiła wychowawcy Natalia — wychowawca mocno się zaangażował i zapowiedział omówienie zasad kultury oraz szacunku podczas prezentacji rówieśników po przerwie świątecznej.
+   * **Krzyś (`Ys`):** Występ reprezentacyjny grupy tanecznej ze szkoły w filharmonii (`21.12.2026`).
+
+3. **Postęp Techniczny — `esp32-smart-blinds` (C++20 + Modułowe Testy Python HIL):**
+   * **`BlindsManager.cpp`:** Ujednolicono `stopPulse()` przez wywołanie `writeHardwarePins(false, false)` (odcięcie `_pinPower` przed resetem `_pinDirection` po `50 ms` — gwarantowane `0 mA` poboru z USB na obu cewkach po impulsie `1 s`) oraz poprawiono kolejność `update()` przed `writeHardwarePins` w `stop()`.
+   * **`main.cpp`:** Wdrożono nieblokujący parser komend UART (`115200 8N1` na stałym buforze `char`: `UP`, `DOWN`, `STOP`, `OPEN_ALL`, `CLOSE_ALL`, `ZONE_UP`, `ZONE_DOWN`, `ESTOP`, `STATUS`, `HELP`) oraz bezpieczną tymczasową mapę pinów (`GPIO 16, 17, 18, 19, 21, 22, 23, 25, 26, 27`, bez `GPIO 28` i boot-pinu `GPIO 12`).
+   * **Architektura 3-plikowa testów HIL w Pythonie (`Separation of Concerns`):** Wydzielono warstwę transportu UART (`uart_transport.py`), symulator C++ z wirtualnym zegarem i kontrolą kolejności pinów/budżetu USB (`esp32_sim.py`) oraz czysty plik testowy z przełącznikiem `MODE = "sim" / "uart"` (`test_blinds.py`). Zainstalowano lekkie środowisko **Thonny** pod szybkie ćwiczenia z kursu Udacity (`ud1110`).
+   * *(Nowe / zaktualizowane pliki do dopisania w `mapa_projektow.md`: `esp32-smart-blinds/tests/hil/uart_transport.py`, `esp32-smart-blinds/tests/hil/esp32_sim.py`, `esp32-smart-blinds/tests/hil/test_blinds.py` oraz `inne/bartek/Instrukcja_Prezentacji_Sieci_Bata.pdf`).*
+
+4. **Przygotowania pod Ofertę Senior C++ Developer — RITS (`50–65 USD/h B2B`, termin `02.01.2027`):**
+   * Przeanalizowano strukturę i warstwę sesyjną protokołu **`FIX`** (`tag=value` z separatorem `SOH 0x01`, `10=Checksum`, binarne `SBE`, odtwarzanie sesji po luce `ResendRequest` / `GapFill`, tryby `Recoverable` vs `Idempotent` w `FIXP`) oraz zasady **testów regresyjnych `FIX`** (walidacja formatu, symulacja przepływu, testy negatywne i pomiar opóźnień w `CI/CD`) — potwierdzono, że wymagania `FIX` należą wyłącznie do sekcji *Nice to have*, a kluczowy rdzeń oferty (`C++11–20`, niskie opóźnienia, wielowątkowość, `SQL`, `Python`, modernizacja *legacy*) pokrywa się z doświadczeniem użytkownika.

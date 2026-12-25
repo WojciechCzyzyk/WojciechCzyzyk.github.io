@@ -398,3 +398,15 @@
   - `opt out of some features` — `some` (niektóre) zamiast `same` (takie same)
   - `a data leak can occur` — po `can` zawsze bezokolicznik `occur` (bez `-s`)
   - `to make it more reliable` — cel wyrażamy przez `to + czasownik`
+
+### Sesja #27 (25.12.2026) — FIX Protocol, Session Recovery & Regression Safety Net (RITS Senior C++ Benchmark)
+* **Wynik KPI słownictwa:** 5 / 5 pojęć (**100%** — zaliczone wszystkie: `tag-value encoding`, `session recovery`, `sequence gap`, `negative testing`, `regression safety net` + opis stopniowego przełączania ruchu *Strangler Fig* / router i pełny szkielet `First of all`, `Moreover`, `In the end`, `Does that make sense?`).
+* **Pytanie rekrutacyjne:** *"Imagine you are maintaining a legacy C++ trading service that parses incoming FIX messages and forwards orders downstream. How would you handle a dropped connection without losing messages, and how would you make sure your code changes don't break existing behavior?"*
+* **Wersja „Pro” (Do utrwalenia):**
+  > *"First of all, the FIX protocol provides **some mechanisms** that help you **handle lost messages**, but this does not happen automatically—you have to **trigger session recovery yourself**. You need to **keep track of message sequence numbers** and detect any **sequence gap**. If a gap appears, you send a dedicated message with the appropriate **tag-value encoding** to request retransmission. Moreover, to make sure your code changes don't break existing **behavior**, you should build a **regression safety net** including **negative testing**. In the end, if you introduce new features gradually, you can place a lightweight routing layer in front of the service that switches traffic between the old and the new implementation, keeping the entire system operational throughout the migration. Does that make sense?"*
+* **Słownictwo i zwroty do utrwalenia (Feedback Loop):**
+  - `some mechanisms that help` — `some` (pewne/kilka) zamiast `same` (taki sam), pisownia `mechanism` oraz brak `-s` po liczbie mnogiej (`help`)
+  - `handle lost messages` — czasownik `handle` łączy się bezpośrednio z dopełnieniem (bez `with`)
+  - `trigger session recovery yourself` — `yourself` („samemu”) zamiast `themselves` („oni sami”)
+  - `keep track of message sequence numbers` — śledzić numery sekwencyjne wiadomości (pisownia `message`, `retransmission`, `behavior`)
+  - `Does that make sense?` — naturalne zamknięcie wypowiedzi (pisownia `Does` przez `o`)

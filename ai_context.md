@@ -2398,3 +2398,16 @@ Wariant B (świąteczny): Zabawny Turniej Mikołajkowy dla całej klasy.
 
 4. **Przygotowania pod Ofertę Senior C++ Developer — RITS (`50–65 USD/h B2B`, termin `02.01.2027`):**
    * Przeanalizowano strukturę i warstwę sesyjną protokołu **`FIX`** (`tag=value` z separatorem `SOH 0x01`, `10=Checksum`, binarne `SBE`, odtwarzanie sesji po luce `ResendRequest` / `GapFill`, tryby `Recoverable` vs `Idempotent` w `FIXP`) oraz zasady **testów regresyjnych `FIX`** (walidacja formatu, symulacja przepływu, testy negatywne i pomiar opóźnień w `CI/CD`) — potwierdzono, że wymagania `FIX` należą wyłącznie do sekcji *Nice to have*, a kluczowy rdzeń oferty (`C++11–20`, niskie opóźnienia, wielowątkowość, `SQL`, `Python`, modernizacja *legacy*) pokrywa się z doświadczeniem użytkownika.
+
+#### 📅 Wpis: 25.12.2026 (Boże Narodzenie — Sesja Tech English #27, Gotowy Pitch Rekrutacyjny RITS & Nowy Atut Domenowy GPW/Forex)
+
+1. **Status Medyczny (Wałbrzych — Oddział Hematologii):**
+   * Dobre samopoczucie ogólne w Boże Narodzenie po wczorajszym przetoczeniu płytek krwi (`24.12.2026`); pełny odpoczynek świąteczny od pisania kodu (zachowany reżim pozycji na płasko bez gorsetu dla `Th6–Th8` oraz sztywny gorset ortopedyczny przy każdej pionizacji).
+
+2. **Trening Tech English — Sesja #27 (`100% KPI` — zapisane w `tech_english_log.md`):**
+   * **Temat:** *FIX Protocol, Session Recovery & Regression Safety Net* (`RITS Senior C++ Benchmark`).
+   * **Wynik KPI:** **5 / 5 (100%)** (`tag-value encoding`, `session recovery`, `sequence gap`, `negative testing`, `regression safety net` + opis wzorca stopniowego przełączania ruchu *Strangler Fig* / routing layer) oraz przygotowany prompt na 8-pytaniowy quiz utrwalający do `APEX Quiz`.
+
+3. **Przygotowania pod Ofertę Senior C++ Developer — RITS (`02.01.2027`):**
+   * **Ujawniony atut domenowy (Finanse / Trading):** 5 lat aktywnego inwestowania na własnym rachunku na **GPW** oraz rynku **Forex** — praktyczne zrozumienie typów zleceń (*limit/market*), realizacji transakcji oraz krytycznej roli niskich opóźnień (*latency*) i unikania poślizgu cenowego (*slippage*).
+   * **Dopracowany Elevator Pitch (`Tell me about yourself`):** Zredagowano kompletną, anglojęzyczną autoprezentację łączącą 10 lat deterministycznego C/C++ na ARM7, aplikacje wielowątkowe C++ w Visual Studio, wysoką współbieżność i transakcje ACID z wyróżnionej jako najlepsza na roku pracy magisterskiej (system telekomunikacyjny), współczesny C++20/ESP32/Python HIL/AI oraz 5-letnie doświadczenie inwestycyjne na GPW i Forex.

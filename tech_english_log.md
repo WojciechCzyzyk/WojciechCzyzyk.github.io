@@ -485,3 +485,35 @@
 * **`initial ramp-up`** — początkowy rozruch / czas wejścia w nowe zadanie.
 * **`avoid coding blindly`** — unikać kodowania na ślepo.
 * **`that habit pays off`** — ten nawyk się opłaca / procentuje.
+
+---
+
+## ✉️ List Motywacyjny & Wiadomość do Rekrutera (Cover Letter — Senior C++ Developer / RITS)
+
+### 1. Pełny list motywacyjny (do e-maila lub załącznika PDF)
+
+> **Subject:** Application for Senior C++ Developer (B2B / Remote) — Wojciech Czyżyk
+>
+> Dear Hiring Team,
+>
+> I am writing to express my strong interest in the **Senior C++ Developer** position at RITS. With over 10 years of commercial experience building **deterministic, low-latency, and multi-threaded software** in C and C++, I am excited by the opportunity to contribute to your real-time trading, STP, and post-trade backend systems.
+>
+> Throughout my career, I have delivered full-lifecycle engineering solutions where reliability, predictability, and performance are critical:
+>
+> * **Low-Latency & Deterministic C++:** For a decade, I architected and maintained a real-time sports timing system on bare-metal ARM7 microcontrollers. I modernized its legacy C firmware codebase into clean, object-oriented C++, implemented custom memory pools to eliminate heap fragmentation, and isolated interrupt handlers to prevent race conditions.
+> * **Multi-Threaded Backend & High-Concurrency SQL:** On the desktop side, I developed multi-threaded C++ applications in Visual Studio on Windows, building custom zero-copy style message parsers and integrating SQL databases. Earlier, for my Master's thesis (awarded best thesis of my graduating year), I designed a real-time telecommunications backend focused on high-concurrency SQL databases, ACID transactions, and deadlock prevention.
+> * **Modern Tooling & Automated Testing:** More recently, I have been developing C++20 firmware on ESP32, writing automated hardware-in-the-loop (HIL) test suites in Python, and using Git, CI/CD pipelines, and AI development tools to accelerate code reviews and regression testing.
+> * **Practical Understanding of Trading Workflows:** Alongside my engineering background, I spent five years actively trading on my own account on the Warsaw Stock Exchange (GPW) and Forex markets. This gave me a solid grasp of order types, execution mechanics, and why minimizing latency and slippage is crucial in fast-moving markets.
+>
+> I thrive in small, focused engineering teams where clean architecture, thorough root-cause analysis, and automated testing go hand in hand. I would welcome the opportunity to discuss how my C++ background and domain awareness can support your team at RITS.
+>
+> Best regards,
+>
+> **Wojciech Czyżyk**  
+> M.Sc. Eng. in Electronics & Telecommunications  
+> Tel: +48 [Twój numer] | E-mail: wojciechczyzyk@gmail.com  
+> Portfolio: wojciechczyzyk.github.io | LinkedIn: linkedin.com
+
+### 2. Krótka wiadomość do formularza (5 zdań — Just Join IT / LinkedIn)
+
+> Hi, I'm applying for the **Senior C++ Developer** role at RITS. I bring over 10 years of commercial experience building **deterministic, low-latency, and multi-threaded C/C++ software**—including modernizing a bare-metal ARM7 legacy C codebase into object-oriented C++, designing custom memory pools, and developing multi-threaded C++ desktop applications with SQL integration in Visual Studio. My background also includes deep work with **high-concurrency SQL databases and ACID transactions** (awarded best Master's thesis of my graduating year), as well as modern **C++20, Python automated HIL testing, Git, and CI/CD**. On the domain side, five years of active trading on my own account (GPW and Forex) gave me a solid grasp of order types, execution workflows, and why minimizing latency and slippage matters. I'd be glad to discuss how my C++ experience can support your team—feel free to review my attached CV and portfolio at `wojciechczyzyk.github.io`.

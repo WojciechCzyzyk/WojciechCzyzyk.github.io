@@ -2411,3 +2411,17 @@ Wariant B (świąteczny): Zabawny Turniej Mikołajkowy dla całej klasy.
 3. **Przygotowania pod Ofertę Senior C++ Developer — RITS (`02.01.2027`):**
    * **Ujawniony atut domenowy (Finanse / Trading):** 5 lat aktywnego inwestowania na własnym rachunku na **GPW** oraz rynku **Forex** — praktyczne zrozumienie typów zleceń (*limit/market*), realizacji transakcji oraz krytycznej roli niskich opóźnień (*latency*) i unikania poślizgu cenowego (*slippage*).
    * **Dopracowany Elevator Pitch (`Tell me about yourself`):** Zredagowano kompletną, anglojęzyczną autoprezentację łączącą 10 lat deterministycznego C/C++ na ARM7, aplikacje wielowątkowe C++ w Visual Studio, wysoką współbieżność i transakcje ACID z wyróżnionej jako najlepsza na roku pracy magisterskiej (system telekomunikacyjny), współczesny C++20/ESP32/Python HIL/AI oraz 5-letnie doświadczenie inwestycyjne na GPW i Forex.
+
+#### 📅 Wpis: 26.12.2026 (Drugi Dzień Świąt — Sesja Tech English #28, Korekta Elevator Pitchu, Odpowiedź o Słabościach & Szkic Listu Motywacyjnego RITS)
+
+1. **Trening Tech English — Sesja #28 (`100% KPI` — zapisane w `tech_english_log.md`):**
+   * **Temat:** *Migrating Legacy C to Object-Oriented C++ on Bare-Metal ARM7* (`RITS Follow-Up`).
+   * **Wynik KPI:** **5 / 5 (100%)** (`procedural code`, `encapsulation`, `overloading the new operator`, `regression tests`, `maintainability` + argument o binarnej serializacji stanu obiektów do pamięci nieulotnej po zaniku zasilania).
+
+2. **Dopracowanie Materiałów Rekrutacyjnych pod RITS (`Senior C++ Developer`, termin `02.01.2027`):**
+   * **Korekta precyzji faktograficznej w `Elevator Pitch`:** Przeniesiono wzmiankę o modernizacji *legacy C* do obiektowego C++ bezpośrednio do części sprzętowej **ARM7** (odcinając błędne skojarzenie z aplikacją desktopową C++/Visual Studio + SQL).
+   * **Moduł *Strengths & Weaknesses* (`tech_english_log.md`):** Opracowano anglojęzyczną odpowiedź na pytanie o słabości (ciągłe szlifowanie płynności mówionego angielskiego oraz głęboką analizę architektury/protokołu przed napisaniem kodu zamiast kodowania na ślepo, obróconą w ochronę przed błędami na produkcji).
+   * **Szkice *Cover Letter* (`tech_english_log.md`):** Przygotowano pełną wersję listu motywacyjnego oraz 5-zdaniową wiadomość do formularza Just Join IT (odłożone na 2 dni do spokojnego przejrzenia na świeżo przed wysyłką z CV).
+
+3. **Status Pacjenta & Regeneracja (Wałbrzych — Oddział Hematologii):**
+   * Świąteczny tryb *light* bez programowania

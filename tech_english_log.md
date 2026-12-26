@@ -457,3 +457,31 @@
   - `make the code more maintainable` — uczynić kod łatwiejszym w utrzymaniu (przymiotnik `maintainable`, podczas gdy `maintainability` to rzeczownik)
   - `crucial` & `why those changes were introduced` — pisownia `crucial` przez `c`, `why` (dlaczego) zamiast `way` oraz liczba mnoga `changes were`
   - `preserving existing behavior` — zachowanie dotychczasowego działania (naturalniejszy czasownik zamiast rzeczownikowego *preservation of functionality*)
+
+---
+
+## 🎯 Największe Słabości / Obszary Rozwoju (Strengths & Weaknesses — RITS)
+
+* **Pytanie rekrutera:** *"What would you say are your greatest weaknesses?"*
+* **Czas wypowiedzi:** ok. 45–60 sekund (czytaj jako 3 krótkie klocki).
+
+### Wersja „Pro” (Do utrwalenia i czytania na głos)
+
+> **1. Szczery wstęp i obszar komunikacyjny (Angielski):**
+> "To be completely honest, I can point to two areas I actively work on.
+> First, on the communication side, English is not my native language, so my **spoken fluency** isn't at a native-speaker level yet. However, I treat it just like any engineering skill—I practice it daily, listen to technical talks, and make sure I **clarify requirements up front** so there is never any ambiguity in the team."
+>
+> **2. Obszar inżynierski (Głęboka analiza przed napisaniem kodu):**
+> "Second, on the engineering side, I tend to spend extra time upfront **digging into how a protocol, hardware layer, or business workflow works under the hood** before I write the first line of code. Sometimes that makes my **initial ramp-up** a bit slower compared to jumping straight into coding, because I **avoid coding blindly**."
+>
+> **3. Obrócenie w zaletę pod systemy krytyczne + Zamknięcie:**
+> "On the other hand, in critical, low-latency systems, that habit **pays off**—it prevents hidden edge cases, keeps the architecture clean, and saves a lot of debugging time later in production. Does that make sense?"
+
+### 🔑 Kluczowe zwroty do szybkiego utrwalenia
+* **`To be completely honest...`** — Będąc zupełnie szczerym... (naturalny, spokojny wstęp).
+* **`spoken fluency`** — płynność w mowie.
+* **`clarify requirements up front`** — doprecyzować wymagania z góry / na samym początku.
+* **`dig into how something works under the hood`** — wgryźć się w to, jak coś działa „pod maską”.
+* **`initial ramp-up`** — początkowy rozruch / czas wejścia w nowe zadanie.
+* **`avoid coding blindly`** — unikać kodowania na ślepo.
+* **`that habit pays off`** — ten nawyk się opłaca / procentuje.

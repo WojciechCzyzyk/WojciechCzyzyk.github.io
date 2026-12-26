@@ -511,8 +511,8 @@
 >
 > **Wojciech Czyżyk**  
 > M.Sc. Eng. in Electronics & Telecommunications  
-> Tel: +48 [Twój numer] | E-mail: wojciechczyzyk@gmail.com  
-> Portfolio: wojciechczyzyk.github.io | LinkedIn: linkedin.com
+> Tel: +48 608 102 990 | E-mail: wojciechczyzyk@gmail.com  
+> Portfolio: wojciechczyzyk.github.io | LinkedIn: https://www.linkedin.com/in/wojciech-czyzyk/
 
 ### 2. Krótka wiadomość do formularza (5 zdań — Just Join IT / LinkedIn)
 

@@ -447,3 +447,13 @@
 * **`minimizing latency and slippage`** — minimalizowanie opóźnień i poślizgu cenowego.
 * **`dive deeper into...`** — zagłębić się w jakiś temat (naturalne oddanie głosu rekruterowi na koniec).
 
+### Sesja #28 (26.12.2026) — Migrating Legacy C to Object-Oriented C++ on Bare-Metal ARM7 (RITS Follow-Up)
+* **Wynik KPI słownictwa:** 5 / 5 pojęć (**100%** — zaliczone wszystkie: `procedural code`, `encapsulation`, `overloading the new operator`, `regression tests`, `maintainability` + własny argument o zrzucie obiektów do pamięci nieulotnej po zaniku zasilania i pełny szkielet `First of all`, `Moreover`, `In the end`, `Does that make sense?`).
+* **Pytanie rekrutacyjne:** *"You mentioned modernizing a legacy C firmware codebase into object-oriented C++ on ARM7. What were the biggest risks of bringing C++ into a bare-metal microcontroller project, and how did you make sure you didn't break existing functionality during that migration?"*
+* **Wersja „Pro” (Do utrwalenia):**
+  > *"First of all, I'd like to explain the reason for migrating from **procedural code** to object-oriented code. I wanted to make memory management deterministic by **overloading the `new` operator** with a custom memory pool. Grouping data and methods into classes gave me clean **encapsulation** and made it easy to place large objects at fixed memory locations. Consequently, this simplified binary serialization—dumping object states directly to non-volatile memory—so the device could immediately recover after a power loss or failure. Moreover, this architecture made the codebase much more **maintainable**. Finally, to answer your main question: the biggest risk of introducing C++ into a bare-metal microcontroller project was preserving all existing behavior while avoiding hidden heap allocations. That required building a solid suite of **regression tests** and verifying each migrated module step by step. Does that make sense?"*
+* **Słownictwo i zwroty do utrwalenia (Feedback Loop):**
+  - `reason for migrating from ... to ...` — powód migracji z ... do ...
+  - `make the code more maintainable` — uczynić kod łatwiejszym w utrzymaniu (przymiotnik `maintainable`, podczas gdy `maintainability` to rzeczownik)
+  - `crucial` & `why those changes were introduced` — pisownia `crucial` przez `c`, `why` (dlaczego) zamiast `way` oraz liczba mnoga `changes were`
+  - `preserving existing behavior` — zachowanie dotychczasowego działania (naturalniejszy czasownik zamiast rzeczownikowego *preservation of functionality*)

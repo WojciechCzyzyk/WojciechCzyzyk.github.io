@@ -423,8 +423,9 @@
 > **1. Kim jestem i główny profil (10+ lat C++ / Embedded):**
 > "Hi, I'm Wojciech, a Senior C++ and Embedded Systems Engineer with over 10 years of commercial experience building **deterministic, low-latency, and multi-threaded software** from the ground up."
 >
-> **2. Dekada praktyki C/C++ (ARM7 + Visual Studio + Modernizacja Legacy):**
-> "For a decade, I led the **full software development lifecycle** of a real-time sports timing ecosystem. On the hardware side, I worked with bare-metal ARM7 microcontrollers where microsecond precision and **deterministic memory management** were critical—for example, I designed **custom memory pools** to eliminate **heap fragmentation** and split interrupt handlers to prevent **race conditions**. On the desktop side, I built multi-threaded Windows applications in C++ and Visual Studio, integrating SQL databases and writing custom **zero-copy style message parsers**, while also **modernizing a legacy C codebase** into clean, object-oriented C++."
+> **2. Dekada praktyki C/C++ (ARM7 + Modernizacja Legacy C + Visual Studio):**
+> "For a decade, I led the **full software development lifecycle** of a real-time sports timing ecosystem. On the hardware side, I worked with bare-metal ARM7 microcontrollers where microsecond precision and **deterministic memory management** were critical—I **modernized a legacy C firmware codebase** into clean, object-oriented C++, designed **custom memory pools** to eliminate **heap fragmentation**, and split interrupt handlers to prevent **race conditions**. On the desktop side, I built multi-threaded Windows applications in C++ and Visual Studio, integrating SQL databases and writing custom **zero-copy style message parsers**."
+
 >
 > **3. Współbieżność SQL, transakcje ACID i wyróżniona praca magisterska:**
 > "I also explored **high-concurrency SQL databases** and **ACID transactions** in depth when I designed and built a real-time telecommunications system for my Master's thesis—a project that was **awarded best thesis of my graduating year**—where handling simultaneous call traffic without **deadlocks** or data corruption was essential."

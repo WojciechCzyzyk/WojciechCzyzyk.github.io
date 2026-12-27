@@ -412,6 +412,43 @@
   - `Does that make sense?` — naturalne zamknięcie wypowiedzi (pisownia `Does` przez `o`)
 
 ---
+---
+
+## 🎤 Autoprezentacja Rekrutacyjna (Elevator Pitch — Senior C++ Developer / RITS)
+
+* **Pytanie rekrutera:** *"Tell me a bit about yourself in the context of this role."*
+* **Czas wypowiedzi:** ok. 75–90 sekund (czytaj po jednym akapicie jako 5 logicznych klocków).
+
+### Wersja „Pro” (Do utrwalenia i czytania na głos)
+
+> **1. Kim jestem i główny profil (10+ lat C++ / Embedded):**
+> "Hi, I'm Wojciech, a Senior C++ and Embedded Systems Engineer with over 10 years of commercial experience building **deterministic, low-latency, and multi-threaded software** from the ground up."
+>
+> **2. Dekada praktyki C/C++ (ARM7, Parsers, Synchronizacja Czasu & Visual Studio):**
+> "For a decade, I led the **full software development lifecycle** of a real-time sports timing ecosystem. On the hardware side, I worked with bare-metal ARM7 microcontrollers where microsecond precision and **deterministic memory management** were critical—I **modernized a legacy C firmware** into clean, object-oriented C++, designed **custom memory pools** to eliminate **heap fragmentation**, split interrupt handlers to prevent **race conditions**, and wrote **zero-copy style frame parsers** for LED displays and RFID readers. I also designed and implemented a **custom protocol between the ARM7 hardware and the Windows application for high-precision time synchronization** across devices. On the desktop side, I built multi-threaded Windows applications in C++ and Visual Studio, integrating SQL databases and writing a custom lightweight **JSON parser**."
+>
+> **3. Współbieżność SQL, transakcje ACID i wyróżniona praca magisterska:**
+> "I also explored **high-concurrency SQL databases** and **ACID transactions** in depth when I designed and built a real-time telecommunications system for my Master's thesis—a project that was **awarded best thesis of my graduating year**—where handling simultaneous call traffic without **deadlocks** or data corruption was essential."
+>
+> **4. Nowoczesny stos (C++20, Python HIL, Git, CI/CD, AI):**
+> "More recently, I have been architecting **C++20** solutions on ESP32, building automated **hardware-in-the-loop (HIL) test suites** in Python, and using Git, **CI/CD pipelines**, and AI development tools to speed up code reviews and prototyping."
+>
+> **5. Kontekst domenowy (5 lat tradingu na GPW i Forex) + Zamknięcie:**
+> "On the domain side, I also spent about five years actively trading on my own account on both the Warsaw Stock Exchange (GPW) and Forex markets. That hands-on trading experience gave me a solid grasp of **order types**, **execution workflows**, and why **minimizing latency and slippage** is so critical when placing orders in fast-moving markets.
+>
+> What really drew me to this role at RITS is your focus on high-performance, low-latency C++ backend services, modernizing legacy code, and reliable automated testing—which brings together both my engineering background and my practical understanding of trading workflows. Does that give you a good overview, or would you like me to dive deeper into any part of my experience?"
+
+### 🔑 Kluczowe zwroty z pitchu (do szybkiego utrwalenia)
+* **`from the ground up`** — od samych podstaw / od zera.
+* **`full software development lifecycle (SDLC)`** — pełny cykl życia oprogramowania (od projektu po produkcję).
+* **`high-precision time synchronization`** — precyzyjna synchronizacja czasu między urządzeniami.
+* **`zero-copy style frame parsers`** — parsery ramek działające w stylu bez kopiowania pamięci.
+* **`simultaneous call traffic`** — jednoczesny ruch połączeń (wymowa: *saj-mol-tej-njes*).
+* **`awarded best thesis of my graduating year`** — nagrodzona jako najlepsza praca magisterska na roku (wymowa *thesis*: *fi-sis*).
+* **`minimizing latency and slippage`** — minimalizowanie opóźnień i poślizgu cenowego.
+* **`dive deeper into...`** — zagłębić się w jakiś temat (naturalne oddanie głosu rekruterowi na koniec).
+
+
 
 ## 🎤 Autoprezentacja Rekrutacyjna (Elevator Pitch — Senior C++ Developer / RITS)
 

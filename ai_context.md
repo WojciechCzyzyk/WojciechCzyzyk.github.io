@@ -2425,3 +2425,16 @@ Wariant B (świąteczny): Zabawny Turniej Mikołajkowy dla całej klasy.
 
 3. **Status Pacjenta & Regeneracja (Wałbrzych — Oddział Hematologii):**
    * Świąteczny tryb *light* bez programowania
+
+
+#### 📅 Wpis: 29.12.2026 (Wieczór — Pierwsze Odbicie WBC 0,25 po CLAG-M & Strategia Konsultacji w Katowicach)
+
+1. **Status Medyczny (Wałbrzych — Oddział Hematologii, 24. dzień po cyklu `CLAG-M`):**
+   * **Morfologia krwi:** Białe krwinki **`WBC 0,25 × 10⁹/l`** (pierwszy wyraźny sygnał startu regeneracji szpiku z dna aplazji `0,02–0,03`), płytki **`PLT 54 tys./µl`** (po wczorajszym przetoczeniu KKP z `28.12.2026` — wyraźnie wyższy skok niż wcześniejsze okolice `39 tys.`), hemoglobina **`HGB 7,7 g/dl`** (w oczekiwaniu na odbicie czerwonokrwinkowe po leukocytach i płytkach).
+   * **Wstępny plan medyczny & preferencje pacjenta (do podjęcia po badaniach szpiku i obrazowych):**
+     * Po wypisie ok. **2 tygodnie regeneracji w domu**, następnie powrót do Wałbrzycha na **leczenie konsolidujące** oraz konsultacja w ośrodku transplantacyjnym w **Katowicach**.
+     * **Punkt wyjścia i priorytety:** Pierwszy przeszczep od brata przebiegł bardzo dobrze i bez większych powikłań (`GvHD`), a przed cyklem `CLAG-M` szpik był w czystej remisji (`MRD-`) z izolowaną wznową w kręgosłupie (`Th6–Th8`). Z uwagi na obciążenie organizmu drugim pełnym przeszczepem pacjent preferuje w pierwszej kolejności sprawdzenie bezpieczniejszych opcji podtrzymujących remisję: **leczenia celowanego / podtrzymującego** (zależnego od profilu molekularnego/cytogenetycznego) lub **infuzji limfocytów dawcy (`DLI` od brata)** po zakończeniu konsolidacji. *(Wątek wstrzymany do czasu wykonania badań szpiku/MRD i badań obrazowych po cyklu).*
+   * **Reżim kręgosłupa (`Th6–Th8`):** Odpoczynek na płasko bez gorsetu oraz sztywny gorset ortopedyczny przy każdej pionizacji.
+
+2. **Strategia Rekrutacyjna B2B (`RITS — Senior C++ Developer`, termin `02.01.2027`):**
+   * Przeanalizowano harmonogram rekrutacji (rozmowy wstępne *rolling* od początku stycznia, standardowy czas procesu `2–5 tygodni`, najczęstszy komunikator: **Microsoft Teams**) oraz bezpieczny sposób komunikacji dostępności B2B na **czerwiec–lipiec 2027** (z zachowaniem wymogu braku rejestracji CEIDG przed podpisaniem umowy o dotację PFRON/PUP).

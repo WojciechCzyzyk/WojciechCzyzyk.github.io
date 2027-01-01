@@ -2438,3 +2438,17 @@ Wariant B (świąteczny): Zabawny Turniej Mikołajkowy dla całej klasy.
 
 2. **Strategia Rekrutacyjna B2B (`RITS — Senior C++ Developer`, termin `02.01.2027`):**
    * Przeanalizowano harmonogram rekrutacji (rozmowy wstępne *rolling* od początku stycznia, standardowy czas procesu `2–5 tygodni`, najczęstszy komunikator: **Microsoft Teams**) oraz bezpieczny sposób komunikacji dostępności B2B na **czerwiec–lipiec 2027** (z zachowaniem wymogu braku rejestracji CEIDG przed podpisaniem umowy o dotację PFRON/PUP).
+
+#### 📅 Wpis: 01.01.2027 (Nowy Rok — Wysłanie Aplikacji Senior C++ Developer do RITS & Domknięcie Dokumentacji US)
+
+1. **Kariera & Rekrutacja B2B (`Senior C++ Developer — RITS`):**
+   * **Aplikacja wysłana (`01.01.2027`):** Złożono kompletne zgłoszenie (anglojęzyczne CV w `.pdf` + dopracowane odpowiedzi w formularzu) przed terminem zamknięcia ogłoszenia (`02.01.2027`).
+   * **Parametry oferty w formularzu:** Stawka `210 PLN/h netto B2B` (w widełkach `209,11 – 271,84 PLN/h`), dostępność zadeklarowana na `3 miesiące` (w razie powodzenia dalsza rozmowa o przesunięciu startu po akceptacji wniosku PFRON/PUP), standardy `C++11, C++14, C++17, C++20`, doświadczenie `10+ years` (`ARM7/ESP32`, `Visual Studio`, `MySQL`, autorski protokół synchronizacji czasu `ARM7 ⇄ Windows`, własne parsery `LED/RFID/JSON` oraz `5 lat` tradingu na `GPW` i `Forex`).
+   * **Gotowość do rozmów:** Pełny zestaw odpowiedzi (5-blokowy *Elevator Pitch*, *Strengths & Weaknesses*, odpowiedź uzupełniająca o *zero-copy style parsers*) utrwalony w `tech_english_log.md` oraz w aplikacji **Memorize By Heart**.
+
+2. **Sprawy Formalne & Rodzinne:**
+   * **Urząd Skarbowy w Jeleniej Górze (sprawa VAT Natalki — `10 888,00 zł`):** Złożono pełnomocnictwo szczególne `PPS-1` podpisane przez Natalkę (w odpowiedzi na wezwanie dotyczące postępowania o rozłożenie zaległości na raty).
+   * **Allegro / Remanent 2023:** W kolejce do przygotowania arkusz `.xlsx` z pozycjami raportu Allegro na potrzeby remanentu początkowego i końcowego za 2023 r. (po przesłaniu raportu i docelowych kwot).
+
+3. **Status Zdrowotny (Wałbrzych — Oddział Hematologii):**
+   * Utrzymywany reżim ochrony odcinka `Th6–Th8` (odpoczynek na płasko bez gorsetu, sztywny gorset ortopedyczny przy każdej pionizacji) w trakcie dalszej regeneracji szpiku po cyklu `CLAG-M`.
